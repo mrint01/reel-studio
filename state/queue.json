@@ -7526,10 +7526,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: flowers meadow background, Arabic/English clean, refs match",
       "created": "2026-12-10T02:57:59+00:00",
-      "reviewed": "2026-12-10T03:38:29+00:00"
+      "reviewed": "2026-12-10T03:38:29+00:00",
+      "posted": "2026-12-12T23:03:42+00:00",
+      "ig_media_id": "18095292905243676",
+      "permalink": "https://www.instagram.com/reel/Dg3cB6nBCv7/"
     },
     {
       "id": "20261210-025849-dua",
@@ -9176,6 +9179,18 @@
       "at": "2026-12-12T21:00:00+01:00",
       "reason": null,
       "posted": "2026-12-12T20:03:38+00:00",
+      "late_min": 3
+    },
+    "2026-12-13 00:00": {
+      "kind": "ayah",
+      "status": "posted",
+      "id": "20261210-025737-ayah",
+      "title": "Surah Al-Baqarah 2:152-157 · Maher Al-Muaiqly",
+      "tries": 1,
+      "started": "2026-12-12T23:00:20+00:00",
+      "at": "2026-12-13T00:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-12T23:03:42+00:00",
       "late_min": 3
     }
   },
