@@ -7658,10 +7658,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: answer frame green C Al-Infitar, layout clean",
       "created": "2026-12-10T03:01:36+00:00",
-      "reviewed": "2026-12-10T03:38:29+00:00"
+      "reviewed": "2026-12-10T03:38:29+00:00",
+      "posted": "2026-12-12T20:03:38+00:00",
+      "ig_media_id": "18135080066482599",
+      "permalink": "https://www.instagram.com/reel/Dg3HbnGykYA/"
     },
     {
       "id": "20261211-024832-ayah",
@@ -9161,6 +9164,18 @@
       "at": "2026-12-12T18:00:00+01:00",
       "reason": null,
       "posted": "2026-12-12T17:03:03+00:00",
+      "late_min": 3
+    },
+    "2026-12-12 21:00": {
+      "kind": "quiz",
+      "status": "posted",
+      "id": "20261210-030122-quiz",
+      "title": "Guess the surah · easy · Al-Balad, At-Takathur, Al-Humazah, Al-Infitar, At-Tariq",
+      "tries": 1,
+      "started": "2026-12-12T20:00:18+00:00",
+      "at": "2026-12-12T21:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-12T20:03:38+00:00",
       "late_min": 3
     }
   },
