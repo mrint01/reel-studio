@@ -3199,10 +3199,13 @@
       },
       "cover": true,
       "reciter": "Mishary Alafasy",
-      "status": "approved",
+      "status": "posted",
       "review": "approved by the owner in chat",
       "created": "2026-11-27T12:50:39+00:00",
-      "reviewed": "2026-11-27T14:04:30+00:00"
+      "reviewed": "2026-11-27T14:04:30+00:00",
+      "posted": "2026-12-12T14:06:46+00:00",
+      "ig_media_id": "17994542093872063",
+      "permalink": "https://www.instagram.com/reel/Dg2ehqjMVqM/"
     },
     {
       "id": "20261127-130221-story",
@@ -9132,6 +9135,18 @@
       "reason": null,
       "posted": "2026-12-12T11:02:33+00:00",
       "late_min": 2
+    },
+    "2026-12-12 15:00": {
+      "kind": "story",
+      "status": "posted",
+      "id": "20261127-125008-story",
+      "title": "Stories of the Prophets 4/25 · Hud · Part 1 of 2 · The people of 'Ad",
+      "tries": 1,
+      "started": "2026-12-12T14:00:24+00:00",
+      "at": "2026-12-12T15:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-12T14:06:46+00:00",
+      "late_min": 6
     }
   },
   "last_auto": "2026-12-12"
