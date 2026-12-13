@@ -7827,10 +7827,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: dots, timer, A-D boxes and answer frames all correct",
       "created": "2026-12-11T02:52:11+00:00",
-      "reviewed": "2026-12-11T03:38:36+00:00"
+      "reviewed": "2026-12-11T03:38:36+00:00",
+      "posted": "2026-12-13T20:07:57+00:00",
+      "ig_media_id": "18127487156317077",
+      "permalink": "https://www.instagram.com/reel/Dg5stFhSyTc/"
     },
     {
       "id": "20261212-024929-ayah",
@@ -9422,6 +9425,18 @@
       "reason": null,
       "posted": "2026-12-13T17:03:13+00:00",
       "late_min": 3
+    },
+    "2026-12-13 21:00": {
+      "kind": "quiz",
+      "status": "posted",
+      "id": "20261211-025159-quiz",
+      "title": "Guess the surah · hard · Al-Kafirun, At-Tur, Al-Ma'arij, An-Najm, Az-Zalzalah",
+      "tries": 1,
+      "started": "2026-12-13T20:00:16+00:00",
+      "at": "2026-12-13T21:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-13T20:07:57+00:00",
+      "late_min": 7
     }
   },
   "last_auto": "2026-12-13"
