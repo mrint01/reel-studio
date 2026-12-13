@@ -7773,10 +7773,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: countdown decreases 30 to 1, Kaaba and Arabic render fine",
       "created": "2026-12-11T02:50:41+00:00",
-      "reviewed": "2026-12-11T03:38:36+00:00"
+      "reviewed": "2026-12-11T03:38:36+00:00",
+      "posted": "2026-12-13T17:03:13+00:00",
+      "ig_media_id": "18141400033649106",
+      "permalink": "https://www.instagram.com/reel/Dg5XjFKvAKX/"
     },
     {
       "id": "20261211-025159-quiz",
@@ -9406,6 +9409,18 @@
       "at": "2026-12-13T12:00:00+01:00",
       "reason": null,
       "posted": "2026-12-13T11:03:15+00:00",
+      "late_min": 3
+    },
+    "2026-12-13 18:00": {
+      "kind": "tasbih",
+      "status": "posted",
+      "id": "20261211-025031-tasbih",
+      "title": "33× Allahu Akbar",
+      "tries": 1,
+      "started": "2026-12-13T17:00:21+00:00",
+      "at": "2026-12-13T18:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-13T17:03:13+00:00",
       "late_min": 3
     }
   },
