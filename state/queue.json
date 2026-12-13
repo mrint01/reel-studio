@@ -7747,10 +7747,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: dark green design, 18/99 dots correct, Arabic fine",
       "created": "2026-12-11T02:49:46+00:00",
-      "reviewed": "2026-12-11T03:38:36+00:00"
+      "reviewed": "2026-12-11T03:38:36+00:00",
+      "posted": "2026-12-13T11:03:15+00:00",
+      "ig_media_id": "18006016668012999",
+      "permalink": "https://www.instagram.com/reel/Dg4uaGjhzne/"
     },
     {
       "id": "20261211-025031-tasbih",
@@ -9392,6 +9395,18 @@
       "reason": null,
       "posted": "2026-12-13T05:02:44+00:00",
       "late_min": 2
+    },
+    "2026-12-13 12:00": {
+      "kind": "asma",
+      "status": "posted",
+      "id": "20261211-024941-asma",
+      "title": "Name 18 of 99 · Al Fattaah · The Opener",
+      "tries": 1,
+      "started": "2026-12-13T11:00:24+00:00",
+      "at": "2026-12-13T12:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-13T11:03:15+00:00",
+      "late_min": 3
     }
   },
   "last_auto": "2026-12-13"
