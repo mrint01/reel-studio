@@ -7861,10 +7861,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: nature bg (rain, leaves, rose), Arabic and text clean",
       "created": "2026-12-12T02:49:44+00:00",
-      "reviewed": "2026-12-12T03:33:34+00:00"
+      "reviewed": "2026-12-12T03:33:34+00:00",
+      "posted": "2026-12-13T23:03:59+00:00",
+      "ig_media_id": "18129412921713562",
+      "permalink": "https://www.instagram.com/reel/Dg6A3ixBvY-/"
     },
     {
       "id": "20261212-025250-ayah",
@@ -9437,6 +9440,18 @@
       "reason": null,
       "posted": "2026-12-13T20:07:57+00:00",
       "late_min": 7
+    },
+    "2026-12-14 00:00": {
+      "kind": "ayah",
+      "status": "posted",
+      "id": "20261212-024929-ayah",
+      "title": "Surah Al-Muzzammil 73:1-11 · Ahmed Al-Ajamy",
+      "tries": 1,
+      "started": "2026-12-13T23:00:21+00:00",
+      "at": "2026-12-14T00:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-13T23:03:59+00:00",
+      "late_min": 3
     }
   },
   "last_auto": "2026-12-13"
