@@ -8034,9 +8034,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-13T02:49:29+00:00"
+      "status": "approved",
+      "review": "Claude routine: render clean, text inside bounds, checks pass",
+      "created": "2026-12-13T02:49:29+00:00",
+      "reviewed": "2026-12-13T03:33:39+00:00"
     },
     {
       "id": "20261213-025245-ayah",
@@ -8064,9 +8065,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-13T02:53:03+00:00"
+      "status": "approved",
+      "review": "Claude routine: render clean, text inside bounds, checks pass",
+      "created": "2026-12-13T02:53:03+00:00",
+      "reviewed": "2026-12-13T03:33:39+00:00"
     },
     {
       "id": "20261213-025325-dua",
@@ -8088,9 +8090,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-13T02:53:31+00:00"
+      "status": "approved",
+      "review": "Claude routine: render clean, text inside bounds, checks pass",
+      "created": "2026-12-13T02:53:31+00:00",
+      "reviewed": "2026-12-13T03:33:39+00:00"
     },
     {
       "id": "20261213-025344-asma",
@@ -8111,9 +8114,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-13T02:53:49+00:00"
+      "status": "approved",
+      "review": "Claude routine: render clean, text inside bounds, checks pass",
+      "created": "2026-12-13T02:53:49+00:00",
+      "reviewed": "2026-12-13T03:33:39+00:00"
     },
     {
       "id": "20261213-025426-tasbih",
@@ -8133,9 +8137,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-13T02:54:33+00:00"
+      "status": "approved",
+      "review": "Claude routine: render clean, text inside bounds, checks pass",
+      "created": "2026-12-13T02:54:33+00:00",
+      "reviewed": "2026-12-13T03:33:39+00:00"
     },
     {
       "id": "20261213-025528-quiz",
@@ -8183,9 +8188,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-13T02:55:38+00:00"
+      "status": "approved",
+      "review": "Claude routine: render clean, text inside bounds, checks pass",
+      "created": "2026-12-13T02:55:38+00:00",
+      "reviewed": "2026-12-13T03:33:39+00:00"
     }
   ],
   "slots": {
