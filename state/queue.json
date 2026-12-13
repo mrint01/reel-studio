@@ -8007,6 +8007,185 @@
       "review": "Claude routine: all 6 frames clean, answer frame correct",
       "created": "2026-12-12T03:02:15+00:00",
       "reviewed": "2026-12-12T03:33:34+00:00"
+    },
+    {
+      "id": "20261213-024915-ayah",
+      "kind": "ayah",
+      "caption": "And We had certainly given Luqmān wisdom [and said], Be grateful to Allāh.\n\nSurah Luqman (Luqman) · 31:12-15\nRecited by Maher Al-Muaiqly\n\nListen till the end and share it with someone who needs it today 🤍\n\n#quran #quranrecitation #islam #luqman #almuaiqly",
+      "duration": 70.4,
+      "passage": [
+        31,
+        12
+      ],
+      "ref": "31:12-15",
+      "whole_surah": false,
+      "surah": "Luqman",
+      "reciter": "Maher Al-Muaiqly",
+      "title": "Surah Luqman 31:12-15 · Maher Al-Muaiqly",
+      "background": "sunset sky",
+      "cover": true,
+      "size_mb": 36.2,
+      "mean_volume_db": -17.1,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_60_90s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-13T02:49:29+00:00"
+    },
+    {
+      "id": "20261213-025245-ayah",
+      "kind": "ayah",
+      "caption": "And the servants of the Most Merciful are those who walk upon the earth easily, and when the ignorant address them [harshly], they say [words of] peace.\n\nSurah Al-Furqan (The Criterion) · 25:63-68\nRecited by Mishary Alafasy\n\nListen till the end and share it with someone who needs it today 🤍\n\n#quran #quranrecitation #islam #alfurqan #alafasy",
+      "duration": 80.8,
+      "passage": [
+        25,
+        63
+      ],
+      "ref": "25:63-68",
+      "whole_surah": false,
+      "surah": "Al-Furqan",
+      "reciter": "Mishary Alafasy",
+      "title": "Surah Al-Furqan 25:63-68 · Mishary Alafasy",
+      "background": "misty forest",
+      "cover": true,
+      "size_mb": 43.8,
+      "mean_volume_db": -20.8,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_60_90s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-13T02:53:03+00:00"
+    },
+    {
+      "id": "20261213-025325-dua",
+      "kind": "dua",
+      "caption": "Start your morning with this dhikr 🤍\n\nI take refuge in Allah's perfect words from the evil He has created.\n\nSay it 3 times.\n\nSahih Muslim\n\nSave it and send it to someone you love 🤍\n\n#morningadhkar #adhkar #dua #dhikr #islam",
+      "duration": 35.2,
+      "category": "morning",
+      "dua_id": 97,
+      "source": "Sahih Muslim",
+      "title": "Morning adhkar · I take refuge in Allah's perfect words from…",
+      "cover": true,
+      "size_mb": 1.9,
+      "mean_volume_db": -21.6,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_10_60s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-13T02:53:31+00:00"
+    },
+    {
+      "id": "20261213-025344-asma",
+      "kind": "asma",
+      "caption": "الْقَابِضُ · Al Qaabid\nThe Constrictor\n\nName 20 of 99. Follow so you don't miss the next one 🤍\n\n\"Who is it that would loan Allāh a goodly loan so He may multiply it for him many times over? And it is Allāh who withholds and grants abundance, and to Him you will be returned.\" (Al-Baqarah 2:245)\n\nThe Prophet ﷺ said: Allah has ninety-nine names; whoever learns them will enter Paradise (Bukhari & Muslim).\n\n#asmaulhusna #99namesofallah #allah #islam #quran",
+      "duration": 24.0,
+      "number": 20,
+      "reciter": "Ahmed Al-Ajamy",
+      "title": "Name 20 of 99 · Al Qaabid · The Constrictor",
+      "cover": true,
+      "size_mb": 1.5,
+      "mean_volume_db": -16.6,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_8_75s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-13T02:53:49+00:00"
+    },
+    {
+      "id": "20261213-025426-tasbih",
+      "kind": "tasbih",
+      "caption": "33 Allahu Akbar after your salah. One minute with your Lord 🤍\n\n33× Allahu Akbar. Count along with the beads and send it to someone you love.\n\nComment \"الحمد لله\" when you finish 🤍\n\n#allahuakbar #dhikr #tasbih #aftersalah #islam",
+      "duration": 60.0,
+      "set": "allahuakbar",
+      "title": "33× Allahu Akbar",
+      "cover": true,
+      "size_mb": 4.8,
+      "mean_volume_db": -40.6,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_60s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-13T02:54:33+00:00"
+    },
+    {
+      "id": "20261213-025528-quiz",
+      "kind": "quiz",
+      "caption": "Guess the surah 🤍 5 questions, level: easy.\n\nListen to the ayah and pick before the timer ends. How many did you get? Comment your score!\n\nAnswers: 1) Al-'Alaq · 2) Al-Layl · 3) An-Nasr · 4) Al-Buruj · 5) Al-Ma'un\n\nFollow for a new quiz every night.\n\n#quranquiz #guessthesurah #quran #islamicquiz #islam",
+      "duration": 102.4,
+      "level": "easy",
+      "questions": [
+        [
+          96,
+          11,
+          13
+        ],
+        [
+          92,
+          6,
+          8
+        ],
+        [
+          110,
+          1,
+          2
+        ],
+        [
+          85,
+          13,
+          14
+        ],
+        [
+          107,
+          1,
+          2
+        ]
+      ],
+      "reciter": "Mishary Alafasy",
+      "title": "Guess the surah · easy · Al-'Alaq, Al-Layl, An-Nasr, Al-Buruj, Al-Ma'un",
+      "cover": true,
+      "size_mb": 3.5,
+      "mean_volume_db": -23.9,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_50_150s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-13T02:55:38+00:00"
     }
   ],
   "slots": {
@@ -9194,5 +9373,5 @@
       "late_min": 3
     }
   },
-  "last_auto": "2026-12-12"
+  "last_auto": "2026-12-13"
 }
