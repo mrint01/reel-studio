@@ -7947,10 +7947,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: dark green design, 19/99, dots correct",
       "created": "2026-12-12T02:59:31+00:00",
-      "reviewed": "2026-12-12T03:33:34+00:00"
+      "reviewed": "2026-12-12T03:33:34+00:00",
+      "posted": "2026-12-14T11:02:14+00:00",
+      "ig_media_id": "18131335340512762",
+      "permalink": "https://www.instagram.com/reel/Dg7TGAdsMpX/"
     },
     {
       "id": "20261212-030009-tasbih",
@@ -9621,6 +9624,18 @@
       "reason": null,
       "posted": "2026-12-14T07:03:08+00:00",
       "late_min": 123
+    },
+    "2026-12-14 12:00": {
+      "kind": "asma",
+      "status": "posted",
+      "id": "20261212-025927-asma",
+      "title": "Name 19 of 99 · Al 'Aleem · The Knower of all",
+      "tries": 1,
+      "started": "2026-12-14T11:00:20+00:00",
+      "at": "2026-12-14T12:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-14T11:02:14+00:00",
+      "late_min": 2
     }
   },
   "last_auto": "2026-12-14"
