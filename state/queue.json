@@ -7920,10 +7920,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: text inside arch, Arabic renders correctly",
       "created": "2026-12-12T02:53:36+00:00",
-      "reviewed": "2026-12-12T03:33:34+00:00"
+      "reviewed": "2026-12-12T03:33:34+00:00",
+      "posted": "2026-12-14T07:03:08+00:00",
+      "ig_media_id": "18346006321276889",
+      "permalink": "https://www.instagram.com/reel/Dg63vJbhpY3/"
     },
     {
       "id": "20261212-025927-asma",
@@ -9609,13 +9612,15 @@
     },
     "2026-12-14 06:00": {
       "kind": "dua",
-      "status": "failed",
+      "status": "posted",
       "id": "20261212-025329-dua",
       "title": "Morning adhkar · We rise upon the fitrah of Islam, and the…",
-      "tries": 3,
-      "started": "2026-12-14T06:02:12+00:00",
+      "tries": 4,
+      "started": "2026-12-14T07:01:04+00:00",
       "at": "2026-12-14T06:00:00+01:00",
-      "reason": "Posting failed: see the run on GitHub"
+      "reason": null,
+      "posted": "2026-12-14T07:03:08+00:00",
+      "late_min": 123
     }
   },
   "last_auto": "2026-12-14"
