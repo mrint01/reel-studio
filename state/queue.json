@@ -8234,9 +8234,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-14T02:49:29+00:00"
+      "status": "approved",
+      "review": "Claude routine: ocean waves background, Arabic and English render cleanly, refs match",
+      "created": "2026-12-14T02:49:29+00:00",
+      "reviewed": "2026-12-14T03:33:32+00:00"
     },
     {
       "id": "20261214-024952-dua",
@@ -8258,9 +8259,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-14T02:49:59+00:00"
+      "status": "approved",
+      "review": "Claude routine: text inside arch, Arabic correct",
+      "created": "2026-12-14T02:49:59+00:00",
+      "reviewed": "2026-12-14T03:33:32+00:00"
     },
     {
       "id": "20261214-025016-asma",
@@ -8281,9 +8283,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-14T02:50:22+00:00"
+      "status": "approved",
+      "review": "Claude routine: dark green design, 21/99, dots and ayah fine",
+      "created": "2026-12-14T02:50:22+00:00",
+      "reviewed": "2026-12-14T03:33:32+00:00"
     },
     {
       "id": "20261214-025109-tasbih",
@@ -8303,9 +8306,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-14T02:51:19+00:00"
+      "status": "approved",
+      "review": "Claude routine: countdown 30 to 1 decreasing, Kaaba and ring fine",
+      "created": "2026-12-14T02:51:19+00:00",
+      "reviewed": "2026-12-14T03:33:33+00:00"
     },
     {
       "id": "20261214-025226-quiz",
@@ -8353,9 +8357,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-14T02:52:38+00:00"
+      "status": "approved",
+      "review": "Claude routine: answer boxes, green answer frame and timers correct",
+      "created": "2026-12-14T02:52:38+00:00",
+      "reviewed": "2026-12-14T03:33:33+00:00"
     }
   ],
   "slots": {
