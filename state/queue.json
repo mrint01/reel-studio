@@ -8207,6 +8207,155 @@
       "review": "Claude routine: render clean, text inside bounds, checks pass",
       "created": "2026-12-13T02:55:38+00:00",
       "reviewed": "2026-12-13T03:33:39+00:00"
+    },
+    {
+      "id": "20261214-024904-ayah",
+      "kind": "ayah",
+      "caption": "Blessed is He in whose hand is dominion, and He is over all things competent.\n\nSurah Al-Mulk (The Sovereignty) · 67:1-7\nRecited by Yasser Al-Dosari\n\nListen till the end and share it with someone who needs it today 🤍\n\n#quran #quranrecitation #islam #almulk #aldosari",
+      "duration": 77.6,
+      "passage": [
+        67,
+        1
+      ],
+      "ref": "67:1-7",
+      "whole_surah": false,
+      "surah": "Al-Mulk",
+      "reciter": "Yasser Al-Dosari",
+      "title": "Surah Al-Mulk 67:1-7 · Yasser Al-Dosari",
+      "background": "ocean waves",
+      "cover": true,
+      "size_mb": 76.2,
+      "mean_volume_db": -16.4,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_60_90s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-14T02:49:29+00:00"
+    },
+    {
+      "id": "20261214-024952-dua",
+      "kind": "dua",
+      "caption": "Say this after your salah 🤍\n\nO Allah, I take refuge in You from the punishment of the grave, from the torment of the Fire, from the trials and tribulations of life and death and from the evil affliction of Al-Maseeh Ad-Dajjal.\n\nHisn al-Muslim\n\nSave it and send it to someone you love 🤍\n\n#afterSalah #dua #adhkar #salah #islam",
+      "duration": 26.8,
+      "category": "after_salah",
+      "dua_id": 55,
+      "source": "Hisn al-Muslim",
+      "title": "Dua after salah · O Allah, I take refuge in You from the…",
+      "cover": true,
+      "size_mb": 1.7,
+      "mean_volume_db": -23.2,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_10_60s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-14T02:49:59+00:00"
+    },
+    {
+      "id": "20261214-025016-asma",
+      "kind": "asma",
+      "caption": "الْبَاسِطُ · Al Baasit\nThe Reliever\n\nName 21 of 99. Follow so you don't miss the next one 🤍\n\n\"Who is it that would loan Allāh a goodly loan so He may multiply it for him many times over? And it is Allāh who withholds and grants abundance, and to Him you will be returned.\" (Al-Baqarah 2:245)\n\nThe Prophet ﷺ said: Allah has ninety-nine names; whoever learns them will enter Paradise (Bukhari & Muslim).\n\n#asmaulhusna #99namesofallah #allah #islam #quran",
+      "duration": 24.0,
+      "number": 21,
+      "reciter": "Ahmed Al-Ajamy",
+      "title": "Name 21 of 99 · Al Baasit · The Reliever",
+      "cover": true,
+      "size_mb": 1.5,
+      "mean_volume_db": -16.6,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_8_75s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-14T02:50:22+00:00"
+    },
+    {
+      "id": "20261214-025109-tasbih",
+      "kind": "tasbih",
+      "caption": "Say it 100 times and your sins are wiped away, even if they are like the foam of the sea (Bukhari). Repeat this 3 times 🤍\n\n33× SubhanAllahi wa bihamdihi. Count along with the beads and send it to someone you love.\n\nComment \"الحمد لله\" when you finish 🤍\n\n#dhikr #subhanallah #tasbih #islam #sunnah",
+      "duration": 60.0,
+      "set": "wabihamdihi",
+      "title": "33× SubhanAllahi wa bihamdihi",
+      "cover": true,
+      "size_mb": 4.9,
+      "mean_volume_db": -40.5,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_60s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-14T02:51:19+00:00"
+    },
+    {
+      "id": "20261214-025226-quiz",
+      "kind": "quiz",
+      "caption": "Guess the surah 🤍 5 questions, level: easy.\n\nListen to the ayah and pick before the timer ends. How many did you get? Comment your score!\n\nAnswers: 1) Al-Layl · 2) Al-'Alaq · 3) Az-Zalzalah · 4) Ad-Duhaa · 5) Al-Fatihah\n\nFollow for a new quiz every night.\n\n#quranquiz #guessthesurah #quran #islamicquiz #islam",
+      "duration": 90.6,
+      "level": "easy",
+      "questions": [
+        [
+          92,
+          3,
+          4
+        ],
+        [
+          96,
+          10,
+          12
+        ],
+        [
+          99,
+          1,
+          2
+        ],
+        [
+          93,
+          10,
+          11
+        ],
+        [
+          1,
+          4,
+          5
+        ]
+      ],
+      "reciter": "Mishary Alafasy",
+      "title": "Guess the surah · easy · Al-Layl, Al-'Alaq, Az-Zalzalah, Ad-Duhaa, Al-Fatihah",
+      "cover": true,
+      "size_mb": 3.1,
+      "mean_volume_db": -23.8,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_50_150s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-14T02:52:38+00:00"
     }
   ],
   "slots": {
@@ -9454,5 +9603,5 @@
       "late_min": 3
     }
   },
-  "last_auto": "2026-12-13"
+  "last_auto": "2026-12-14"
 }
