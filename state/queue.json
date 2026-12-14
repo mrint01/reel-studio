@@ -3271,10 +3271,13 @@
       },
       "cover": true,
       "reciter": "Mishary Alafasy",
-      "status": "approved",
+      "status": "posted",
       "review": "approved by the owner in chat",
       "created": "2026-11-27T13:04:32+00:00",
-      "reviewed": "2026-11-27T14:04:30+00:00"
+      "reviewed": "2026-11-27T14:04:30+00:00",
+      "posted": "2026-12-14T14:05:09+00:00",
+      "ig_media_id": "18044134802849997",
+      "permalink": "https://www.instagram.com/reel/Dg7n61ssKab/"
     },
     {
       "id": "20261127-142642-story",
@@ -9636,6 +9639,18 @@
       "reason": null,
       "posted": "2026-12-14T11:02:14+00:00",
       "late_min": 2
+    },
+    "2026-12-14 15:00": {
+      "kind": "story",
+      "status": "posted",
+      "id": "20261127-130407-story",
+      "title": "Stories of the Prophets 4/25 · Hud · Part 2 of 2 · The wind",
+      "tries": 1,
+      "started": "2026-12-14T14:00:20+00:00",
+      "at": "2026-12-14T15:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-14T14:05:09+00:00",
+      "late_min": 5
     }
   },
   "last_auto": "2026-12-14"
