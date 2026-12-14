@@ -9612,8 +9612,8 @@
       "status": "failed",
       "id": "20261212-025329-dua",
       "title": "Morning adhkar · We rise upon the fitrah of Islam, and the…",
-      "tries": 2,
-      "started": "2026-12-14T05:58:14+00:00",
+      "tries": 3,
+      "started": "2026-12-14T06:02:12+00:00",
       "at": "2026-12-14T06:00:00+01:00",
       "reason": "Posting failed: see the run on GitHub"
     }
