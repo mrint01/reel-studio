@@ -8150,10 +8150,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: render clean, text inside bounds, checks pass",
       "created": "2026-12-13T02:53:49+00:00",
-      "reviewed": "2026-12-13T03:33:39+00:00"
+      "reviewed": "2026-12-13T03:33:39+00:00",
+      "posted": "2026-12-15T11:02:25+00:00",
+      "ig_media_id": "17878369461649748",
+      "permalink": "https://www.instagram.com/reel/Dg936mkIwuC/"
     },
     {
       "id": "20261213-025426-tasbih",
@@ -9864,6 +9867,18 @@
       "at": "2026-12-15T06:00:00+01:00",
       "reason": null,
       "posted": "2026-12-15T05:02:25+00:00",
+      "late_min": 2
+    },
+    "2026-12-15 12:00": {
+      "kind": "asma",
+      "status": "posted",
+      "id": "20261213-025344-asma",
+      "title": "Name 20 of 99 · Al Qaabid · The Constrictor",
+      "tries": 1,
+      "started": "2026-12-15T11:00:23+00:00",
+      "at": "2026-12-15T12:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-15T11:02:25+00:00",
       "late_min": 2
     }
   },
