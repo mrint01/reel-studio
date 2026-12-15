@@ -8379,6 +8379,155 @@
       "review": "Claude routine: answer boxes, green answer frame and timers correct",
       "created": "2026-12-14T02:52:38+00:00",
       "reviewed": "2026-12-14T03:33:33+00:00"
+    },
+    {
+      "id": "20261215-024832-ayah",
+      "kind": "ayah",
+      "caption": "Say, O My servants who have transgressed against themselves [by sinning], do not despair of the mercy of Allāh.\n\nSurah Az-Zumar (The Troops) · 39:53-58\nRecited by Maher Al-Muaiqly\n\nListen till the end and share it with someone who needs it today 🤍\n\n#quran #quranrecitation #islam #azzumar #almuaiqly",
+      "duration": 74.7,
+      "passage": [
+        39,
+        53
+      ],
+      "ref": "39:53-58",
+      "whole_surah": false,
+      "surah": "Az-Zumar",
+      "reciter": "Maher Al-Muaiqly",
+      "title": "Surah Az-Zumar 39:53-58 · Maher Al-Muaiqly",
+      "background": "sunset sky",
+      "cover": true,
+      "size_mb": 26.5,
+      "mean_volume_db": -16.5,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_60_90s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-15T02:48:44+00:00"
+    },
+    {
+      "id": "20261215-024858-dua",
+      "kind": "dua",
+      "caption": "Start your morning with this dhikr 🤍\n\nO Ever Living, O Self-Subsisting and Supporter of all, by Your mercy I seek assistance, rectify for me all of my affairs and do not leave me to myself, even for the blink of an eye.\n\nal-Hakim\n\nSave it and send it to someone you love 🤍\n\n#morningadhkar #adhkar #dua #dhikr #islam",
+      "duration": 17.8,
+      "category": "morning",
+      "dua_id": 88,
+      "source": "al-Hakim",
+      "title": "Morning adhkar · O Ever Living, O Self-Subsisting and…",
+      "cover": true,
+      "size_mb": 1.4,
+      "mean_volume_db": -21.0,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_10_60s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-15T02:49:02+00:00"
+    },
+    {
+      "id": "20261215-024912-asma",
+      "kind": "asma",
+      "caption": "الْخَافِضُ · Al Khaafid\nThe Abaser\n\nName 22 of 99. Follow so you don't miss the next one 🤍\n\n\"And to Allāh belong the best names, so invoke Him by them. And leave [the company of] those who practice deviation concerning His names. They will be recompensed for what they have been doing.\" (Al-A'raf 7:180)\n\nThe Prophet ﷺ said: Allah has ninety-nine names; whoever learns them will enter Paradise (Bukhari & Muslim).\n\n#asmaulhusna #99namesofallah #allah #islam #quran",
+      "duration": 18.0,
+      "number": 22,
+      "reciter": "Ahmed Al-Ajamy",
+      "title": "Name 22 of 99 · Al Khaafid · The Abaser",
+      "cover": true,
+      "size_mb": 1.3,
+      "mean_volume_db": -19.0,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_8_75s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-15T02:49:16+00:00"
+    },
+    {
+      "id": "20261215-024951-tasbih",
+      "kind": "tasbih",
+      "caption": "The best dhikr is La ilaha illallah (Tirmidhi). Count down with me 🤍\n\n33× La ilaha illallah. Count along with the beads and send it to someone you love.\n\nComment \"الحمد لله\" when you finish 🤍\n\n#dhikr #tawheed #tasbih #islam #reminder",
+      "duration": 60.0,
+      "set": "tahlil",
+      "title": "33× La ilaha illallah",
+      "cover": true,
+      "size_mb": 4.9,
+      "mean_volume_db": -40.6,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_60s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-15T02:49:58+00:00"
+    },
+    {
+      "id": "20261215-025131-quiz",
+      "kind": "quiz",
+      "caption": "Guess the surah 🤍 5 questions, level: medium.\n\nListen to the ayah and pick before the timer ends. How many did you get? Comment your score!\n\nAnswers: 1) Al-Insan · 2) Al-Waqi'ah · 3) Al-Muzzammil · 4) As-Sajdah · 5) Ar-Rahman\n\nFollow for a new quiz every night.\n\n#quranquiz #guessthesurah #quran #islamicquiz #islam",
+      "duration": 109.0,
+      "level": "medium",
+      "questions": [
+        [
+          76,
+          23,
+          24
+        ],
+        [
+          56,
+          55,
+          56
+        ],
+        [
+          73,
+          12,
+          13
+        ],
+        [
+          32,
+          1,
+          2
+        ],
+        [
+          55,
+          8,
+          9
+        ]
+      ],
+      "reciter": "Mishary Alafasy",
+      "title": "Guess the surah · medium · Al-Insan, Al-Waqi'ah, Al-Muzzammil, As-Sajdah, Ar-Rahman",
+      "cover": true,
+      "size_mb": 3.7,
+      "mean_volume_db": -23.8,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_50_150s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-15T02:51:41+00:00"
     }
   ],
   "slots": {
@@ -9698,5 +9847,5 @@
       "late_min": 3
     }
   },
-  "last_auto": "2026-12-14"
+  "last_auto": "2026-12-15"
 }
