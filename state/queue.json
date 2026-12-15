@@ -8230,10 +8230,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: render clean, text inside bounds, checks pass",
       "created": "2026-12-13T02:55:38+00:00",
-      "reviewed": "2026-12-13T03:33:39+00:00"
+      "reviewed": "2026-12-13T03:33:39+00:00",
+      "posted": "2026-12-15T20:04:06+00:00",
+      "ig_media_id": "18294623821293964",
+      "permalink": "https://www.instagram.com/reel/Dg-1z4iIcFY/"
     },
     {
       "id": "20261214-024904-ayah",
@@ -9895,6 +9898,18 @@
       "reason": null,
       "posted": "2026-12-15T17:02:56+00:00",
       "late_min": 2
+    },
+    "2026-12-15 21:00": {
+      "kind": "quiz",
+      "status": "posted",
+      "id": "20261213-025528-quiz",
+      "title": "Guess the surah · easy · Al-'Alaq, Al-Layl, An-Nasr, Al-Buruj, Al-Ma'un",
+      "tries": 1,
+      "started": "2026-12-15T20:00:20+00:00",
+      "at": "2026-12-15T21:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-15T20:04:06+00:00",
+      "late_min": 4
     }
   },
   "last_auto": "2026-12-15"
