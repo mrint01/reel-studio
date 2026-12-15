@@ -8098,10 +8098,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: render clean, text inside bounds, checks pass",
       "created": "2026-12-13T02:53:03+00:00",
-      "reviewed": "2026-12-13T03:33:39+00:00"
+      "reviewed": "2026-12-13T03:33:39+00:00",
+      "posted": "2026-12-15T23:04:04+00:00",
+      "ig_media_id": "18030828560937707",
+      "permalink": "https://www.instagram.com/reel/Dg_Kc9FB3nc/"
     },
     {
       "id": "20261213-025325-dua",
@@ -9909,6 +9912,18 @@
       "at": "2026-12-15T21:00:00+01:00",
       "reason": null,
       "posted": "2026-12-15T20:04:06+00:00",
+      "late_min": 4
+    },
+    "2026-12-16 00:00": {
+      "kind": "ayah",
+      "status": "posted",
+      "id": "20261213-025245-ayah",
+      "title": "Surah Al-Furqan 25:63-68 · Mishary Alafasy",
+      "tries": 1,
+      "started": "2026-12-15T23:00:22+00:00",
+      "at": "2026-12-16T00:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-15T23:04:04+00:00",
       "late_min": 4
     }
   },
