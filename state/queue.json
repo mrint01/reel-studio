@@ -8123,10 +8123,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: render clean, text inside bounds, checks pass",
       "created": "2026-12-13T02:53:31+00:00",
-      "reviewed": "2026-12-13T03:33:39+00:00"
+      "reviewed": "2026-12-13T03:33:39+00:00",
+      "posted": "2026-12-15T05:02:25+00:00",
+      "ig_media_id": "17992571370093235",
+      "permalink": "https://www.instagram.com/reel/Dg9Otzbzxll/"
     },
     {
       "id": "20261213-025344-asma",
@@ -9850,6 +9853,18 @@
       "reason": null,
       "posted": "2026-12-14T23:03:35+00:00",
       "late_min": 3
+    },
+    "2026-12-15 06:00": {
+      "kind": "dua",
+      "status": "posted",
+      "id": "20261213-025325-dua",
+      "title": "Morning adhkar · I take refuge in Allah's perfect words from…",
+      "tries": 1,
+      "started": "2026-12-15T05:00:25+00:00",
+      "at": "2026-12-15T06:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-15T05:02:25+00:00",
+      "late_min": 2
     }
   },
   "last_auto": "2026-12-15"
