@@ -8406,9 +8406,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-15T02:48:44+00:00"
+      "status": "approved",
+      "review": "Claude routine: sunset/sea background clean, Arabic and layout correct in all frames",
+      "created": "2026-12-15T02:48:44+00:00",
+      "reviewed": "2026-12-15T03:33:37+00:00"
     },
     {
       "id": "20261215-024858-dua",
@@ -8430,9 +8431,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-15T02:49:02+00:00"
+      "status": "approved",
+      "review": "Claude routine: text inside arch, Arabic renders correctly",
+      "created": "2026-12-15T02:49:02+00:00",
+      "reviewed": "2026-12-15T03:33:38+00:00"
     },
     {
       "id": "20261215-024912-asma",
@@ -8453,9 +8455,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-15T02:49:16+00:00"
+      "status": "rejected",
+      "review": "Claude routine: name renders as الحافض - the dot on khaa is missing in the large gold Arabic name (all frames); wrong letter",
+      "created": "2026-12-15T02:49:16+00:00",
+      "reviewed": "2026-12-15T03:33:38+00:00"
     },
     {
       "id": "20261215-024951-tasbih",
@@ -8475,9 +8478,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-15T02:49:58+00:00"
+      "status": "approved",
+      "review": "Claude routine: countdown 30 to 1 decreases, Kaaba and beads fine",
+      "created": "2026-12-15T02:49:58+00:00",
+      "reviewed": "2026-12-15T03:33:38+00:00"
     },
     {
       "id": "20261215-025131-quiz",
@@ -8525,9 +8529,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-15T02:51:41+00:00"
+      "status": "approved",
+      "review": "Claude routine: dots, timer, 4 answer boxes and Arabic render correctly",
+      "created": "2026-12-15T02:51:41+00:00",
+      "reviewed": "2026-12-15T03:33:38+00:00"
     }
   ],
   "slots": {
