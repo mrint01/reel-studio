@@ -8345,10 +8345,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: countdown 30 to 1 decreasing, Kaaba and ring fine",
       "created": "2026-12-14T02:51:19+00:00",
-      "reviewed": "2026-12-14T03:33:33+00:00"
+      "reviewed": "2026-12-14T03:33:33+00:00",
+      "posted": "2026-12-16T17:03:20+00:00",
+      "ig_media_id": "18137734484508460",
+      "permalink": "https://www.instagram.com/reel/DhBF9thiBCN/"
     },
     {
       "id": "20261214-025226-quiz",
@@ -10148,6 +10151,18 @@
       "reason": null,
       "posted": "2026-12-16T14:04:53+00:00",
       "late_min": 4
+    },
+    "2026-12-16 18:00": {
+      "kind": "tasbih",
+      "status": "posted",
+      "id": "20261214-025109-tasbih",
+      "title": "33× SubhanAllahi wa bihamdihi",
+      "tries": 1,
+      "started": "2026-12-16T17:00:30+00:00",
+      "at": "2026-12-16T18:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-16T17:03:20+00:00",
+      "late_min": 3
     }
   },
   "last_auto": "2026-12-16"
