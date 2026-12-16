@@ -8270,10 +8270,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: ocean waves background, Arabic and English render cleanly, refs match",
       "created": "2026-12-14T02:49:29+00:00",
-      "reviewed": "2026-12-14T03:33:32+00:00"
+      "reviewed": "2026-12-14T03:33:32+00:00",
+      "posted": "2026-12-16T23:05:16+00:00",
+      "ig_media_id": "18003572930827462",
+      "permalink": "https://www.instagram.com/reel/DhBvQ7LBF5K/"
     },
     {
       "id": "20261214-024952-dua",
@@ -10177,6 +10180,18 @@
       "at": "2026-12-16T21:00:00+01:00",
       "reason": null,
       "posted": "2026-12-16T20:05:36+00:00",
+      "late_min": 5
+    },
+    "2026-12-17 00:00": {
+      "kind": "ayah",
+      "status": "posted",
+      "id": "20261214-024904-ayah",
+      "title": "Surah Al-Mulk 67:1-7 · Yasser Al-Dosari",
+      "tries": 1,
+      "started": "2026-12-16T23:00:21+00:00",
+      "at": "2026-12-17T00:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-16T23:05:16+00:00",
       "late_min": 5
     }
   },
