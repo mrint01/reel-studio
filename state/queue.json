@@ -8399,10 +8399,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: answer boxes, green answer frame and timers correct",
       "created": "2026-12-14T02:52:38+00:00",
-      "reviewed": "2026-12-14T03:33:33+00:00"
+      "reviewed": "2026-12-14T03:33:33+00:00",
+      "posted": "2026-12-16T20:05:36+00:00",
+      "ig_media_id": "18042377363899695",
+      "permalink": "https://www.instagram.com/reel/DhBajfFwSk-/"
     },
     {
       "id": "20261215-024832-ayah",
@@ -10163,6 +10166,18 @@
       "reason": null,
       "posted": "2026-12-16T17:03:20+00:00",
       "late_min": 3
+    },
+    "2026-12-16 21:00": {
+      "kind": "quiz",
+      "status": "posted",
+      "id": "20261214-025226-quiz",
+      "title": "Guess the surah · easy · Al-Layl, Al-'Alaq, Az-Zalzalah, Ad-Duhaa, Al-Fatihah",
+      "tries": 1,
+      "started": "2026-12-16T20:00:26+00:00",
+      "at": "2026-12-16T21:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-16T20:05:36+00:00",
+      "late_min": 5
     }
   },
   "last_auto": "2026-12-16"
