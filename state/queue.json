@@ -8548,6 +8548,178 @@
       "review": "Claude routine: dots, timer, 4 answer boxes and Arabic render correctly",
       "created": "2026-12-15T02:51:41+00:00",
       "reviewed": "2026-12-15T03:33:38+00:00"
+    },
+    {
+      "id": "20261216-024753-ayah",
+      "kind": "ayah",
+      "caption": "Those who have believed and whose hearts are assured by the remembrance of Allāh.\n\nSurah Ar-Ra'd (The Thunder) · 13:28-30\nRecited by Yasser Al-Dosari\n\nListen till the end and share it with someone who needs it today 🤍\n\n#quran #quranrecitation #islam #arrad #aldosari",
+      "duration": 62.9,
+      "passage": [
+        13,
+        28
+      ],
+      "ref": "13:28-30",
+      "whole_surah": false,
+      "surah": "Ar-Ra'd",
+      "reciter": "Yasser Al-Dosari",
+      "title": "Surah Ar-Ra'd 13:28-30 · Yasser Al-Dosari",
+      "background": "mountains",
+      "cover": true,
+      "size_mb": 39.3,
+      "mean_volume_db": -15.3,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_60_90s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-16T02:48:10+00:00"
+    },
+    {
+      "id": "20261216-024840-dua",
+      "kind": "dua",
+      "caption": "Start your morning with this dhikr 🤍\n\nO Allah, Knower of the unseen and the seen, Creator of the heavens and the Earth, Lord and Sovereign of all things, I bear witness that none has the right to be worshipped except You. I take refuge in You from the evil of my soul and from the evil and shirk of the devil, and from committing wrong against my soul or bringing such upon another Muslim.\n\nHisn al-Muslim\n\nSave it and send it to someone you love 🤍\n\n#morningadhkar #adhkar #dua #dhikr #islam",
+      "duration": 30.8,
+      "category": "morning",
+      "dua_id": 85,
+      "source": "Hisn al-Muslim",
+      "title": "Morning adhkar · O Allah, Knower of the unseen and the seen,…",
+      "cover": true,
+      "size_mb": 1.9,
+      "mean_volume_db": -20.3,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_10_60s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-16T02:48:48+00:00"
+    },
+    {
+      "id": "20261216-024903-asma",
+      "kind": "asma",
+      "caption": "الْخَافِضُ · Al Khaafid\nThe Abaser\n\nName 22 of 99. Follow so you don't miss the next one 🤍\n\n\"And to Allāh belong the best names, so invoke Him by them. And leave [the company of] those who practice deviation concerning His names. They will be recompensed for what they have been doing.\" (Al-A'raf 7:180)\n\nThe Prophet ﷺ said: Allah has ninety-nine names; whoever learns them will enter Paradise (Bukhari & Muslim).\n\n#asmaulhusna #99namesofallah #allah #islam #quran",
+      "duration": 22.0,
+      "number": 22,
+      "reciter": "Yasser Al-Dosari",
+      "title": "Name 22 of 99 · Al Khaafid · The Abaser",
+      "cover": true,
+      "size_mb": 1.4,
+      "mean_volume_db": -13.9,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_8_75s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-16T02:49:10+00:00"
+    },
+    {
+      "id": "20261216-024926-asma",
+      "kind": "asma",
+      "caption": "الرَّافِعُ · Ar Raafi'\nThe Exalter\n\nName 23 of 99. Follow so you don't miss the next one 🤍\n\n\"And to Allāh belong the best names, so invoke Him by them. And leave [the company of] those who practice deviation concerning His names. They will be recompensed for what they have been doing.\" (Al-A'raf 7:180)\n\nThe Prophet ﷺ said: Allah has ninety-nine names; whoever learns them will enter Paradise (Bukhari & Muslim).\n\n#asmaulhusna #99namesofallah #allah #islam #quran",
+      "duration": 18.4,
+      "number": 23,
+      "reciter": "Maher Al-Muaiqly",
+      "title": "Name 23 of 99 · Ar Raafi' · The Exalter",
+      "cover": true,
+      "size_mb": 1.4,
+      "mean_volume_db": -20.9,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_8_75s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-16T02:49:32+00:00"
+    },
+    {
+      "id": "20261216-025019-tasbih",
+      "kind": "tasbih",
+      "caption": "33 SubhanAllah after every salah. Count down with the beads 🤍\n\n33× SubhanAllah. Count along with the beads and send it to someone you love.\n\nComment \"الحمد لله\" when you finish 🤍\n\n#tasbih #dhikr #subhanallah #aftersalah #islam",
+      "duration": 60.0,
+      "set": "subhanallah",
+      "title": "33× SubhanAllah",
+      "cover": true,
+      "size_mb": 4.8,
+      "mean_volume_db": -40.6,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_60s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-16T02:50:29+00:00"
+    },
+    {
+      "id": "20261216-025207-quiz",
+      "kind": "quiz",
+      "caption": "Guess the surah 🤍 5 questions, level: medium.\n\nListen to the ayah and pick before the timer ends. How many did you get? Comment your score!\n\nAnswers: 1) Nuh · 2) Ar-Rahman · 3) Al-Insan · 4) Al-Muzzammil · 5) Al-Waqi'ah\n\nFollow for a new quiz every night.\n\n#quranquiz #guessthesurah #quran #islamicquiz #islam",
+      "duration": 103.8,
+      "level": "medium",
+      "questions": [
+        [
+          71,
+          14,
+          15
+        ],
+        [
+          55,
+          3,
+          4
+        ],
+        [
+          76,
+          23,
+          24
+        ],
+        [
+          73,
+          10,
+          11
+        ],
+        [
+          56,
+          26,
+          27
+        ]
+      ],
+      "reciter": "Mishary Alafasy",
+      "title": "Guess the surah · medium · Nuh, Ar-Rahman, Al-Insan, Al-Muzzammil, Al-Waqi'ah",
+      "cover": true,
+      "size_mb": 3.6,
+      "mean_volume_db": -23.5,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_50_150s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-16T02:52:21+00:00"
     }
   ],
   "slots": {
@@ -9927,5 +10099,5 @@
       "late_min": 4
     }
   },
-  "last_auto": "2026-12-15"
+  "last_auto": "2026-12-16"
 }
