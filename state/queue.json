@@ -8575,9 +8575,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-16T02:48:10+00:00"
+      "status": "approved",
+      "review": "Claude routine: 13:28-30 ref matches, mountain/snow-forest bg clean, Arabic fine",
+      "created": "2026-12-16T02:48:10+00:00",
+      "reviewed": "2026-12-16T03:33:45+00:00"
     },
     {
       "id": "20261216-024840-dua",
@@ -8599,9 +8600,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-16T02:48:48+00:00"
+      "status": "approved",
+      "review": "Claude routine: text inside arch, Arabic fine",
+      "created": "2026-12-16T02:48:48+00:00",
+      "reviewed": "2026-12-16T03:33:45+00:00"
     },
     {
       "id": "20261216-024903-asma",
@@ -8622,9 +8624,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-16T02:49:10+00:00"
+      "status": "rejected",
+      "review": "Claude routine: large Arabic name in all frames renders as الحافض - the dots of خ (and ض) are missing, so the name is wrong/broken",
+      "created": "2026-12-16T02:49:10+00:00",
+      "reviewed": "2026-12-16T03:33:46+00:00"
     },
     {
       "id": "20261216-024926-asma",
@@ -8645,9 +8648,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-16T02:49:32+00:00"
+      "status": "approved",
+      "review": "Claude routine: dark green design, name and dots correct",
+      "created": "2026-12-16T02:49:32+00:00",
+      "reviewed": "2026-12-16T03:33:45+00:00"
     },
     {
       "id": "20261216-025019-tasbih",
@@ -8667,9 +8671,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-16T02:50:29+00:00"
+      "status": "approved",
+      "review": "Claude routine: countdown decreases 30..1, Kaaba ok",
+      "created": "2026-12-16T02:50:29+00:00",
+      "reviewed": "2026-12-16T03:33:46+00:00"
     },
     {
       "id": "20261216-025207-quiz",
@@ -8717,9 +8722,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-16T02:52:21+00:00"
+      "status": "approved",
+      "review": "Claude routine: answers, timer, green answer frame ok",
+      "created": "2026-12-16T02:52:21+00:00",
+      "reviewed": "2026-12-16T03:33:46+00:00"
     }
   ],
   "slots": {
