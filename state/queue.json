@@ -8316,10 +8316,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: dark green design, 21/99, dots and ayah fine",
       "created": "2026-12-14T02:50:22+00:00",
-      "reviewed": "2026-12-14T03:33:32+00:00"
+      "reviewed": "2026-12-14T03:33:32+00:00",
+      "posted": "2026-12-16T11:03:44+00:00",
+      "ig_media_id": "18591555334073660",
+      "permalink": "https://www.instagram.com/reel/DhAc23IQ15Y/"
     },
     {
       "id": "20261214-025109-tasbih",
@@ -10118,6 +10121,18 @@
       "reason": null,
       "posted": "2026-12-16T05:02:21+00:00",
       "late_min": 2
+    },
+    "2026-12-16 12:00": {
+      "kind": "asma",
+      "status": "posted",
+      "id": "20261214-025016-asma",
+      "title": "Name 21 of 99 · Al Baasit · The Reliever",
+      "tries": 1,
+      "started": "2026-12-16T11:00:24+00:00",
+      "at": "2026-12-16T12:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-16T11:03:44+00:00",
+      "late_min": 3
     }
   },
   "last_auto": "2026-12-16"
