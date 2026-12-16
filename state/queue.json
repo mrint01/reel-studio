@@ -3373,10 +3373,13 @@
       },
       "cover": true,
       "reciter": "Mishary Alafasy",
-      "status": "approved",
+      "status": "posted",
       "review": "approved by the owner in chat",
       "created": "2026-11-27T14:42:18+00:00",
-      "reviewed": "2026-11-27T15:13:21+00:00"
+      "reviewed": "2026-11-27T15:13:21+00:00",
+      "posted": "2026-12-16T14:04:53+00:00",
+      "ig_media_id": "18103855130417042",
+      "permalink": "https://www.instagram.com/reel/DhAxhE6BivT/"
     },
     {
       "id": "20261127-152558-story",
@@ -10133,6 +10136,18 @@
       "reason": null,
       "posted": "2026-12-16T11:03:44+00:00",
       "late_min": 3
+    },
+    "2026-12-16 15:00": {
+      "kind": "story",
+      "status": "posted",
+      "id": "20261127-144151-story",
+      "title": "Stories of the Prophets 5/25 · Salih · Part 1 of 2 · The she-camel",
+      "tries": 1,
+      "started": "2026-12-16T14:00:22+00:00",
+      "at": "2026-12-16T15:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-16T14:04:53+00:00",
+      "late_min": 4
     }
   },
   "last_auto": "2026-12-16"
