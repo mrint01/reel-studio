@@ -8744,6 +8744,178 @@
       "review": "Claude routine: answers, timer, green answer frame ok",
       "created": "2026-12-16T02:52:21+00:00",
       "reviewed": "2026-12-16T03:33:46+00:00"
+    },
+    {
+      "id": "20261217-024716-ayah",
+      "kind": "ayah",
+      "caption": "Say, O Allāh, Owner of Sovereignty, You give sovereignty to whom You will and You take sovereignty away from whom You will.\n\nSurah Ali 'Imran (Family of Imran) · 3:26-27\nRecited by Mishary Alafasy\n\nListen till the end and share it with someone who needs it today 🤍\n\n#quran #quranrecitation #islam #aliimran #alafasy",
+      "duration": 64.0,
+      "passage": [
+        3,
+        26
+      ],
+      "ref": "3:26-27",
+      "whole_surah": false,
+      "surah": "Ali 'Imran",
+      "reciter": "Mishary Alafasy",
+      "title": "Surah Ali 'Imran 3:26-27 · Mishary Alafasy",
+      "background": "night sky stars",
+      "cover": true,
+      "size_mb": 18.8,
+      "mean_volume_db": -22.5,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_60_90s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-17T02:47:33+00:00"
+    },
+    {
+      "id": "20261217-024811-dua",
+      "kind": "dua",
+      "caption": "Start your morning with this dhikr 🤍\n\nO Allah, I ask You for pardon and well-being in this life and the next. O Allah, I ask You for pardon and well-being in my religious and worldly affairs, and my family and my wealth. O Allah, veil my weaknesses and set at ease my dismay. O Allah, preserve me from the front and from behind and on my right and on my left and from above, and I take refuge with You lest I be swallowed up by the earth.\n\nAbu Dawud & Ibn Majah\n\nSave it and send it to someone you love 🤍\n\n#morningadhkar #adhkar #dua #dhikr #islam",
+      "duration": 38.7,
+      "category": "morning",
+      "dua_id": 84,
+      "source": "Abu Dawud & Ibn Majah",
+      "title": "Morning adhkar · O Allah, I ask You for pardon and well-being…",
+      "cover": true,
+      "size_mb": 2.4,
+      "mean_volume_db": -19.7,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_10_60s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-17T02:48:22+00:00"
+    },
+    {
+      "id": "20261217-025324-asma",
+      "kind": "asma",
+      "caption": "الْمُعِزُّ · Al Mu'iz\nThe Bestower of Honour\n\nName 24 of 99. Follow so you don't miss the next one 🤍\n\n\"Say, \"O Allāh, Owner of Sovereignty, You give sovereignty to whom You will and You take sovereignty away from whom You will. You honor whom You will and You humble whom You will. In Your hand is [all] good. Indeed, You are over all things competent.\" (Ali 'Imran 3:26)\n\nThe Prophet ﷺ said: Allah has ninety-nine names; whoever learns them will enter Paradise (Bukhari & Muslim).\n\n#asmaulhusna #99namesofallah #allah #islam #quran",
+      "duration": 33.5,
+      "number": 24,
+      "reciter": "Maher Al-Muaiqly",
+      "title": "Name 24 of 99 · Al Mu'iz · The Bestower of Honour",
+      "cover": true,
+      "size_mb": 2.1,
+      "mean_volume_db": -16.6,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_8_75s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-17T02:53:33+00:00"
+    },
+    {
+      "id": "20261217-025402-asma",
+      "kind": "asma",
+      "caption": "المُذِلُّ · Al Mudhil\nThe Humiliator\n\nName 25 of 99. Follow so you don't miss the next one 🤍\n\n\"Say, \"O Allāh, Owner of Sovereignty, You give sovereignty to whom You will and You take sovereignty away from whom You will. You honor whom You will and You humble whom You will. In Your hand is [all] good. Indeed, You are over all things competent.\" (Ali 'Imran 3:26)\n\nThe Prophet ﷺ said: Allah has ninety-nine names; whoever learns them will enter Paradise (Bukhari & Muslim).\n\n#asmaulhusna #99namesofallah #allah #islam #quran",
+      "duration": 43.4,
+      "number": 25,
+      "reciter": "Mishary Alafasy",
+      "title": "Name 25 of 99 · Al Mudhil · The Humiliator",
+      "cover": true,
+      "size_mb": 2.7,
+      "mean_volume_db": -22.6,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_8_75s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-17T02:54:12+00:00"
+    },
+    {
+      "id": "20261217-025501-tasbih",
+      "kind": "tasbih",
+      "caption": "The Prophet ﷺ sought forgiveness more than 70 times a day. Repeat this 3 times for 100 🤍\n\n33× Astaghfirullah. Count along with the beads and send it to someone you love.\n\nComment \"الحمد لله\" when you finish 🤍\n\n#astaghfirullah #istighfar #dhikr #tasbih #islam",
+      "duration": 60.0,
+      "set": "astaghfirullah",
+      "title": "33× Astaghfirullah",
+      "cover": true,
+      "size_mb": 4.9,
+      "mean_volume_db": -40.5,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_60s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-17T02:55:14+00:00"
+    },
+    {
+      "id": "20261217-025645-quiz",
+      "kind": "quiz",
+      "caption": "Guess the surah 🤍 5 questions, level: hard.\n\nListen to the ayah and pick before the timer ends. How many did you get? Comment your score!\n\nAnswers: 1) Al-'Adiyat · 2) Al-Mursalat · 3) Ad-Duhaa · 4) Al-Humazah · 5) Al-Ghashiyah\n\nFollow for a new quiz every night.\n\n#quranquiz #guessthesurah #quran #islamicquiz #islam",
+      "duration": 98.4,
+      "level": "hard",
+      "questions": [
+        [
+          100,
+          7,
+          8
+        ],
+        [
+          77,
+          13,
+          15
+        ],
+        [
+          93,
+          4,
+          5
+        ],
+        [
+          104,
+          2,
+          3
+        ],
+        [
+          88,
+          3,
+          5
+        ]
+      ],
+      "reciter": "Mishary Alafasy",
+      "title": "Guess the surah · hard · Al-'Adiyat, Al-Mursalat, Ad-Duhaa, Al-Humazah, Al-Ghashiyah",
+      "cover": true,
+      "size_mb": 3.4,
+      "mean_volume_db": -23.5,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_50_150s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-17T02:57:02+00:00"
     }
   ],
   "slots": {
@@ -10195,5 +10367,5 @@
       "late_min": 5
     }
   },
-  "last_auto": "2026-12-16"
+  "last_auto": "2026-12-17"
 }
