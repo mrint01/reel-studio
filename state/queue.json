@@ -8298,10 +8298,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: text inside arch, Arabic correct",
       "created": "2026-12-14T02:49:59+00:00",
-      "reviewed": "2026-12-14T03:33:32+00:00"
+      "reviewed": "2026-12-14T03:33:32+00:00",
+      "posted": "2026-12-17T05:02:55+00:00",
+      "ig_media_id": "18135318382867017",
+      "permalink": "https://www.instagram.com/reel/DhCYUdRTO3D/"
     },
     {
       "id": "20261214-025016-asma",
@@ -10371,6 +10374,18 @@
       "reason": null,
       "posted": "2026-12-16T23:05:16+00:00",
       "late_min": 5
+    },
+    "2026-12-17 06:00": {
+      "kind": "dua",
+      "status": "posted",
+      "id": "20261214-024952-dua",
+      "title": "Dua after salah · O Allah, I take refuge in You from the…",
+      "tries": 1,
+      "started": "2026-12-17T05:00:25+00:00",
+      "at": "2026-12-17T06:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-17T05:02:55+00:00",
+      "late_min": 2
     }
   },
   "last_auto": "2026-12-17"
