@@ -8669,10 +8669,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: dark green design, name and dots correct",
       "created": "2026-12-16T02:49:32+00:00",
-      "reviewed": "2026-12-16T03:33:45+00:00"
+      "reviewed": "2026-12-16T03:33:45+00:00",
+      "posted": "2026-12-17T11:02:45+00:00",
+      "ig_media_id": "18380914933213924",
+      "permalink": "https://www.instagram.com/reel/DhDBfNdP0cd/"
     },
     {
       "id": "20261216-025019-tasbih",
@@ -10385,6 +10388,18 @@
       "at": "2026-12-17T06:00:00+01:00",
       "reason": null,
       "posted": "2026-12-17T05:02:55+00:00",
+      "late_min": 2
+    },
+    "2026-12-17 12:00": {
+      "kind": "asma",
+      "status": "posted",
+      "id": "20261216-024926-asma",
+      "title": "Name 23 of 99 · Ar Raafi' · The Exalter",
+      "tries": 1,
+      "started": "2026-12-17T11:00:20+00:00",
+      "at": "2026-12-17T12:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-17T11:02:45+00:00",
       "late_min": 2
     }
   },
