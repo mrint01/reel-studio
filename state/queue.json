@@ -8568,10 +8568,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: dots, timer, 4 answer boxes and Arabic render correctly",
       "created": "2026-12-15T02:51:41+00:00",
-      "reviewed": "2026-12-15T03:33:38+00:00"
+      "reviewed": "2026-12-15T03:33:38+00:00",
+      "posted": "2026-12-17T20:03:09+00:00",
+      "ig_media_id": "18463647787126697",
+      "permalink": "https://www.instagram.com/reel/DhD_VUkTdJb/"
     },
     {
       "id": "20261216-024753-ayah",
@@ -10416,6 +10419,18 @@
       "reason": null,
       "posted": "2026-12-17T17:20:27+00:00",
       "late_min": 20
+    },
+    "2026-12-17 21:00": {
+      "kind": "quiz",
+      "status": "posted",
+      "id": "20261215-025131-quiz",
+      "title": "Guess the surah · medium · Al-Insan, Al-Waqi'ah, Al-Muzzammil, As-Sajdah, Ar-Rahman",
+      "tries": 1,
+      "started": "2026-12-17T20:00:22+00:00",
+      "at": "2026-12-17T21:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-17T20:03:09+00:00",
+      "late_min": 3
     }
   },
   "last_auto": "2026-12-17"
