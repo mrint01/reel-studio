@@ -8514,10 +8514,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: countdown 30 to 1 decreases, Kaaba and beads fine",
       "created": "2026-12-15T02:49:58+00:00",
-      "reviewed": "2026-12-15T03:33:38+00:00"
+      "reviewed": "2026-12-15T03:33:38+00:00",
+      "posted": "2026-12-17T17:20:27+00:00",
+      "ig_media_id": "18138412897776857",
+      "permalink": "https://www.instagram.com/reel/DhDsuXyIEe-/"
     },
     {
       "id": "20261215-025131-quiz",
@@ -10401,6 +10404,18 @@
       "reason": null,
       "posted": "2026-12-17T11:02:45+00:00",
       "late_min": 2
+    },
+    "2026-12-17 18:00": {
+      "kind": "tasbih",
+      "status": "posted",
+      "id": "20261215-024951-tasbih",
+      "title": "33× La ilaha illallah",
+      "tries": 1,
+      "started": "2026-12-17T17:00:22+00:00",
+      "at": "2026-12-17T18:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-17T17:20:27+00:00",
+      "late_min": 20
     }
   },
   "last_auto": "2026-12-17"
