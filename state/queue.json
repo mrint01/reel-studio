@@ -8439,10 +8439,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: sunset/sea background clean, Arabic and layout correct in all frames",
       "created": "2026-12-15T02:48:44+00:00",
-      "reviewed": "2026-12-15T03:33:37+00:00"
+      "reviewed": "2026-12-15T03:33:37+00:00",
+      "posted": "2026-12-17T23:04:54+00:00",
+      "ig_media_id": "17919907716473812",
+      "permalink": "https://www.instagram.com/reel/DhEUJU4TQiB/"
     },
     {
       "id": "20261215-024858-dua",
@@ -10431,6 +10434,18 @@
       "reason": null,
       "posted": "2026-12-17T20:03:09+00:00",
       "late_min": 3
+    },
+    "2026-12-18 00:00": {
+      "kind": "ayah",
+      "status": "posted",
+      "id": "20261215-024832-ayah",
+      "title": "Surah Az-Zumar 39:53-58 · Maher Al-Muaiqly",
+      "tries": 1,
+      "started": "2026-12-17T23:00:44+00:00",
+      "at": "2026-12-18T00:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-17T23:04:54+00:00",
+      "late_min": 4
     }
   },
   "last_auto": "2026-12-17"
