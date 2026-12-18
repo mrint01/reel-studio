@@ -8838,10 +8838,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: all checks true, text and layout render cleanly in all 6 frames",
       "created": "2026-12-17T02:53:33+00:00",
-      "reviewed": "2026-12-17T03:33:38+00:00"
+      "reviewed": "2026-12-17T03:33:38+00:00",
+      "posted": "2026-12-18T11:04:27+00:00",
+      "ig_media_id": "18125568122290421",
+      "permalink": "https://www.instagram.com/reel/DhFmaHCQrCW/"
     },
     {
       "id": "20261217-025402-asma",
@@ -10615,6 +10618,18 @@
       "reason": null,
       "posted": "2026-12-18T05:03:30+00:00",
       "late_min": 3
+    },
+    "2026-12-18 12:00": {
+      "kind": "asma",
+      "status": "posted",
+      "id": "20261217-025324-asma",
+      "title": "Name 24 of 99 · Al Mu'iz · The Bestower of Honour",
+      "tries": 1,
+      "started": "2026-12-18T11:00:26+00:00",
+      "at": "2026-12-18T12:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-18T11:04:27+00:00",
+      "late_min": 4
     }
   },
   "last_auto": "2026-12-18"
