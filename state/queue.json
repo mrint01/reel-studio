@@ -8937,6 +8937,155 @@
       "review": "Claude routine: all checks true, text and layout render cleanly in all 6 frames",
       "created": "2026-12-17T02:57:02+00:00",
       "reviewed": "2026-12-17T03:33:38+00:00"
+    },
+    {
+      "id": "20261218-024827-ayah",
+      "kind": "ayah",
+      "caption": "Indeed, in the creation of the heavens and the earth and the alternation of the night and the day are signs for those of understanding.\n\nSurah Ali 'Imran (Family of Imran) · 3:190-193\nRecited by Ahmed Al-Ajamy\n\nListen till the end and share it with someone who needs it today 🤍\n\n#quran #quranrecitation #islam #aliimran #alajamy",
+      "duration": 75.1,
+      "passage": [
+        3,
+        190
+      ],
+      "ref": "3:190-193",
+      "whole_surah": false,
+      "surah": "Ali 'Imran",
+      "reciter": "Ahmed Al-Ajamy",
+      "title": "Surah Ali 'Imran 3:190-193 · Ahmed Al-Ajamy",
+      "background": "snow mountains",
+      "cover": true,
+      "size_mb": 36.3,
+      "mean_volume_db": -17.2,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_60_90s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-18T02:48:45+00:00"
+    },
+    {
+      "id": "20261218-024906-dua",
+      "kind": "dua",
+      "caption": "Say this after your salah 🤍\n\nO Allah, I take refuge in You from the punishment of the grave, and I take refuge in You from the temptation and trial of Al-Maseeh Ad-Dajjal, and I take refuge in You from the trials and tribulations of life and death. O Allah, I take refuge in You from sin and debt.\n\nHisn al-Muslim\n\nSave it and send it to someone you love 🤍\n\n#afterSalah #dua #adhkar #salah #islam",
+      "duration": 22.8,
+      "category": "after_salah",
+      "dua_id": 56,
+      "source": "Hisn al-Muslim",
+      "title": "Dua after salah · O Allah, I take refuge in You from the…",
+      "cover": true,
+      "size_mb": 1.6,
+      "mean_volume_db": -22.3,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_10_60s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-18T02:49:12+00:00"
+    },
+    {
+      "id": "20261218-025559-asma",
+      "kind": "asma",
+      "caption": "السَّمِيعُ · As Samee'\nThe Hearer of all\n\nName 26 of 99. Follow so you don't miss the next one 🤍\n\n\"And [mention] when Abraham was raising the foundations of the House and [with him] Ishmael, [saying], \"Our Lord, accept [this] from us. Indeed, You are the Hearing, the Knowing.\" (Al-Baqarah 2:127)\n\nThe Prophet ﷺ said: Allah has ninety-nine names; whoever learns them will enter Paradise (Bukhari & Muslim).\n\n#asmaulhusna #99namesofallah #allah #islam #quran",
+      "duration": 19.2,
+      "number": 26,
+      "reciter": "Maher Al-Muaiqly",
+      "title": "Name 26 of 99 · As Samee' · The Hearer of all",
+      "cover": true,
+      "size_mb": 1.4,
+      "mean_volume_db": -15.0,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_8_75s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-18T02:56:05+00:00"
+    },
+    {
+      "id": "20261218-025647-tasbih",
+      "kind": "tasbih",
+      "caption": "Alhamdulillah fills the scale (Muslim). 33 times, one minute 🤍\n\n33× Alhamdulillah. Count along with the beads and send it to someone you love.\n\nComment \"الحمد لله\" when you finish 🤍\n\n#alhamdulillah #dhikr #tasbih #gratitude #islam",
+      "duration": 60.0,
+      "set": "alhamdulillah",
+      "title": "33× Alhamdulillah",
+      "cover": true,
+      "size_mb": 4.8,
+      "mean_volume_db": -40.6,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_60s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-18T02:56:56+00:00"
+    },
+    {
+      "id": "20261218-025946-quiz",
+      "kind": "quiz",
+      "caption": "Guess the surah 🤍 5 questions, level: medium.\n\nListen to the ayah and pick before the timer ends. How many did you get? Comment your score!\n\nAnswers: 1) Nuh · 2) Al-Muzzammil · 3) Al-Waqi'ah · 4) Maryam · 5) Ar-Rahman\n\nFollow for a new quiz every night.\n\n#quranquiz #guessthesurah #quran #islamicquiz #islam",
+      "duration": 102.6,
+      "level": "medium",
+      "questions": [
+        [
+          71,
+          15,
+          16
+        ],
+        [
+          73,
+          6,
+          7
+        ],
+        [
+          56,
+          14,
+          15
+        ],
+        [
+          19,
+          87,
+          88
+        ],
+        [
+          55,
+          3,
+          4
+        ]
+      ],
+      "reciter": "Mishary Alafasy",
+      "title": "Guess the surah · medium · Nuh, Al-Muzzammil, Al-Waqi'ah, Maryam, Ar-Rahman",
+      "cover": true,
+      "size_mb": 3.5,
+      "mean_volume_db": -23.6,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_50_150s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-18T02:59:57+00:00"
     }
   ],
   "slots": {
@@ -10448,5 +10597,5 @@
       "late_min": 4
     }
   },
-  "last_auto": "2026-12-17"
+  "last_auto": "2026-12-18"
 }
