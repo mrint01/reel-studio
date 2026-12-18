@@ -8761,10 +8761,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: answers, timer, green answer frame ok",
       "created": "2026-12-16T02:52:21+00:00",
-      "reviewed": "2026-12-16T03:33:46+00:00"
+      "reviewed": "2026-12-16T03:33:46+00:00",
+      "posted": "2026-12-18T21:55:04+00:00",
+      "ig_media_id": "17980596069173452",
+      "permalink": "https://www.instagram.com/reel/DhGw6gDv0ST/"
     },
     {
       "id": "20261217-024716-ayah",
@@ -10645,6 +10648,18 @@
       "reason": null,
       "posted": "2026-12-18T17:42:32+00:00",
       "late_min": 42
+    },
+    "2026-12-18 21:00": {
+      "kind": "quiz",
+      "status": "posted",
+      "id": "20261216-025207-quiz",
+      "title": "Guess the surah · medium · Nuh, Ar-Rahman, Al-Insan, Al-Muzzammil, Al-Waqi'ah",
+      "tries": 1,
+      "started": "2026-12-18T21:52:07+00:00",
+      "at": "2026-12-18T21:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-18T21:55:04+00:00",
+      "late_min": 115
     }
   },
   "last_auto": "2026-12-18"
