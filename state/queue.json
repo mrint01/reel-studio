@@ -8630,10 +8630,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: text inside arch, Arabic fine",
       "created": "2026-12-16T02:48:48+00:00",
-      "reviewed": "2026-12-16T03:33:45+00:00"
+      "reviewed": "2026-12-16T03:33:45+00:00",
+      "posted": "2026-12-18T05:03:30+00:00",
+      "ig_media_id": "18438472453148902",
+      "permalink": "https://www.instagram.com/reel/DhE9Gh6l0Q1/"
     },
     {
       "id": "20261216-024903-asma",
@@ -10600,6 +10603,18 @@
       "reason": null,
       "posted": "2026-12-17T23:04:54+00:00",
       "late_min": 4
+    },
+    "2026-12-18 06:00": {
+      "kind": "dua",
+      "status": "posted",
+      "id": "20261216-024840-dua",
+      "title": "Morning adhkar · O Allah, Knower of the unseen and the seen,…",
+      "tries": 1,
+      "started": "2026-12-18T05:00:29+00:00",
+      "at": "2026-12-18T06:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-18T05:03:30+00:00",
+      "late_min": 3
     }
   },
   "last_auto": "2026-12-18"
