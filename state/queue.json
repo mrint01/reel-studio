@@ -9106,6 +9106,155 @@
       "review": "Claude routine: all frames correct, answers highlighted properly",
       "created": "2026-12-18T02:59:57+00:00",
       "reviewed": "2026-12-18T03:33:32+00:00"
+    },
+    {
+      "id": "20261219-073554-ayah",
+      "kind": "ayah",
+      "caption": "And your Lord has decreed that you worship not except Him, and to parents, good treatment.\n\nSurah Al-Isra (The Night Journey) · 17:23-27\nRecited by Ahmed Al-Ajamy\n\nListen till the end and share it with someone who needs it today 🤍\n\n#quran #quranrecitation #islam #alisra #alajamy",
+      "duration": 71.7,
+      "passage": [
+        17,
+        23
+      ],
+      "ref": "17:23-27",
+      "whole_surah": false,
+      "surah": "Al-Isra",
+      "reciter": "Ahmed Al-Ajamy",
+      "title": "Surah Al-Isra 17:23-27 · Ahmed Al-Ajamy",
+      "background": "waterfall",
+      "cover": true,
+      "size_mb": 55.4,
+      "mean_volume_db": -16.3,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_60_90s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-19T07:36:11+00:00"
+    },
+    {
+      "id": "20261219-073640-dua",
+      "kind": "dua",
+      "caption": "Start your morning with this dhikr 🤍\n\nO Allah, grant my body health, O Allah, grant my hearing health, O Allah, grant my sight health. None has the right to be worshipped except You. O Allah, I take refuge with You from disbelief and poverty, and I take refuge with You from the punishment of the grave. None has the right to be worshipped except You.\n\nSay it 3 times.\n\nHisn al-Muslim\n\nSave it and send it to someone you love 🤍\n\n#morningadhkar #adhkar #dua #dhikr #islam",
+      "duration": 34.8,
+      "category": "morning",
+      "dua_id": 82,
+      "source": "Hisn al-Muslim",
+      "title": "Morning adhkar · O Allah, grant my body health, O Allah, grant…",
+      "cover": true,
+      "size_mb": 2.3,
+      "mean_volume_db": -20.1,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_10_60s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-19T07:36:46+00:00"
+    },
+    {
+      "id": "20261219-073700-asma",
+      "kind": "asma",
+      "caption": "الْبَصِيرُ · Al Baseer\nThe Seer of all\n\nName 27 of 99. Follow so you don't miss the next one 🤍\n\n\"[He is] Creator of the heavens and the earth. He has made for you from yourselves, mates, and among the cattle, mates; He multiplies you thereby. There is nothing like unto Him, and He is the Hearing, the Seeing.\" (Ash-Shuraa 42:11)\n\nThe Prophet ﷺ said: Allah has ninety-nine names; whoever learns them will enter Paradise (Bukhari & Muslim).\n\n#asmaulhusna #99namesofallah #allah #islam #quran",
+      "duration": 23.5,
+      "number": 27,
+      "reciter": "Ahmed Al-Ajamy",
+      "title": "Name 27 of 99 · Al Baseer · The Seer of all",
+      "cover": true,
+      "size_mb": 1.6,
+      "mean_volume_db": -16.7,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_8_75s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-19T07:37:06+00:00"
+    },
+    {
+      "id": "20261219-073745-tasbih",
+      "kind": "tasbih",
+      "caption": "Send one salawat and Allah sends ten blessings upon you (Muslim). Here are 33 🤍\n\n33× Salawat upon the Prophet ﷺ. Count along with the beads and send it to someone you love.\n\nComment \"الحمد لله\" when you finish 🤍\n\n#salawat #durood #dhikr #prophetmuhammad #islam",
+      "duration": 60.0,
+      "set": "salawat",
+      "title": "33× Salawat upon the Prophet ﷺ",
+      "cover": true,
+      "size_mb": 5.0,
+      "mean_volume_db": -40.6,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_60s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-19T07:37:54+00:00"
+    },
+    {
+      "id": "20261219-073900-quiz",
+      "kind": "quiz",
+      "caption": "Guess the surah 🤍 5 questions, level: hard.\n\nListen to the ayah and pick before the timer ends. How many did you get? Comment your score!\n\nAnswers: 1) Al-Falaq · 2) Al-Muzzammil · 3) Al-Mursalat · 4) Taha · 5) Al-Layl\n\nFollow for a new quiz every night.\n\n#quranquiz #guessthesurah #quran #islamicquiz #islam",
+      "duration": 94.6,
+      "level": "hard",
+      "questions": [
+        [
+          113,
+          3,
+          4
+        ],
+        [
+          73,
+          8,
+          9
+        ],
+        [
+          77,
+          25,
+          26
+        ],
+        [
+          20,
+          8,
+          9
+        ],
+        [
+          92,
+          1,
+          2
+        ]
+      ],
+      "reciter": "Mishary Alafasy",
+      "title": "Guess the surah · hard · Al-Falaq, Al-Muzzammil, Al-Mursalat, Taha, Al-Layl",
+      "cover": true,
+      "size_mb": 3.2,
+      "mean_volume_db": -24.8,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_50_150s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-19T07:39:11+00:00"
     }
   ],
   "slots": {
@@ -10677,5 +10826,5 @@
       "late_min": 135
     }
   },
-  "last_auto": "2026-12-18"
+  "last_auto": "2026-12-19"
 }
