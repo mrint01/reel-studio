@@ -8880,10 +8880,14 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: all checks true, text and layout render cleanly in all 6 frames",
       "created": "2026-12-17T02:54:12+00:00",
-      "reviewed": "2026-12-17T03:33:38+00:00"
+      "reviewed": "2026-12-17T03:33:38+00:00",
+      "posted": "2026-12-19T23:34:40+00:00",
+      "ig_media_id": "18061908653577107",
+      "permalink": "https://www.instagram.com/reel/DhJhEN7BOyr/",
+      "made_up": "2026-12-19 12:00"
     },
     {
       "id": "20261217-025501-tasbih",
@@ -10851,9 +10855,14 @@
     },
     "2026-12-19 12:00": {
       "kind": "asma",
-      "status": "missed",
+      "status": "posted",
       "reason": "GitHub never started the posting run (its scheduler skipped it for 3 hours)",
-      "at": "2026-12-19T12:00:00+01:00"
+      "at": "2026-12-19T12:00:00+01:00",
+      "recovered": true,
+      "id": "20261217-025402-asma",
+      "title": "Name 25 of 99 · Al Mudhil · The Humiliator",
+      "posted": "2026-12-19T23:34:40+00:00",
+      "late_min": 754
     },
     "2026-12-19 15:00": {
       "kind": "story",
