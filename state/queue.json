@@ -8605,10 +8605,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: 13:28-30 ref matches, mountain/snow-forest bg clean, Arabic fine",
       "created": "2026-12-16T02:48:10+00:00",
-      "reviewed": "2026-12-16T03:33:45+00:00"
+      "reviewed": "2026-12-16T03:33:45+00:00",
+      "posted": "2026-12-19T01:15:27+00:00",
+      "ig_media_id": "18354701902285623",
+      "permalink": "https://www.instagram.com/reel/DhHH447h0zB/"
     },
     {
       "id": "20261216-024840-dua",
@@ -10660,6 +10663,18 @@
       "reason": null,
       "posted": "2026-12-18T21:55:04+00:00",
       "late_min": 115
+    },
+    "2026-12-19 00:00": {
+      "kind": "ayah",
+      "status": "posted",
+      "id": "20261216-024753-ayah",
+      "title": "Surah Ar-Ra'd 13:28-30 · Yasser Al-Dosari",
+      "tries": 1,
+      "started": "2026-12-19T01:11:57+00:00",
+      "at": "2026-12-19T00:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-19T01:15:27+00:00",
+      "late_min": 135
     }
   },
   "last_auto": "2026-12-18"
