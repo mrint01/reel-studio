@@ -8823,10 +8823,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: all checks true, text and layout render cleanly in all 6 frames",
       "created": "2026-12-17T02:48:22+00:00",
-      "reviewed": "2026-12-17T03:33:38+00:00"
+      "reviewed": "2026-12-17T03:33:38+00:00",
+      "posted": "2026-12-19T07:48:43+00:00",
+      "ig_media_id": "18223591516357484",
+      "permalink": "https://www.instagram.com/reel/DhH00xtJijt/"
     },
     {
       "id": "20261217-025324-asma",
@@ -10824,6 +10827,18 @@
       "reason": null,
       "posted": "2026-12-19T01:15:27+00:00",
       "late_min": 135
+    },
+    "2026-12-19 06:00": {
+      "kind": "dua",
+      "status": "posted",
+      "id": "20261217-024811-dua",
+      "title": "Morning adhkar · O Allah, I ask You for pardon and well-being…",
+      "tries": 1,
+      "started": "2026-12-19T07:45:47+00:00",
+      "at": "2026-12-19T06:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-19T07:48:43+00:00",
+      "late_min": 168
     }
   },
   "last_auto": "2026-12-19"
