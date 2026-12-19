@@ -192,10 +192,10 @@ export function AdminLayout({ children, email, name, onSignOut, badges = {}, ala
           {open && (
             <>
               <motion.div className="fixed inset-0 z-40 bg-black/50 lg:hidden" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} onClick={() => setOpen(false)} />
-              <motion.aside className="fixed inset-y-0 start-0 z-50 w-64 border-e border-paper-line bg-paper lg:hidden"
+              <motion.aside className="fixed inset-y-0 start-0 z-50 w-64 border-e border-paper-line bg-paper pt-[env(safe-area-inset-top)] pb-[env(safe-area-inset-bottom)] lg:hidden"
                 initial={{ x: '-100%' }} animate={{ x: 0 }} exit={{ x: '-100%' }} transition={{ type: 'spring', stiffness: 400, damping: 40 }}>
                 <button type="button" onClick={() => setOpen(false)} aria-label="Close menu"
-                  className="absolute end-2 top-2.5 flex h-10 w-10 cursor-pointer items-center justify-center rounded-lg text-ink-soft hover:bg-paper-alt">
+                  className="absolute end-2 top-[calc(0.625rem+env(safe-area-inset-top))] flex h-10 w-10 cursor-pointer items-center justify-center rounded-lg text-ink-soft hover:bg-paper-alt">
                   <X className="h-5 w-5" />
                 </button>
                 {sidebar(false)}
@@ -205,7 +205,7 @@ export function AdminLayout({ children, email, name, onSignOut, badges = {}, ala
         </AnimatePresence>
         <div className={cn('transition-[margin] duration-200', mini ? 'lg:ms-[60px]' : 'lg:ms-60')}>
           {/* Top bar: same solid colour as the sidebar. */}
-          <header className="sticky top-0 z-20 flex h-12 items-center gap-2 border-b border-paper-line bg-paper px-3 sm:px-5">
+          <header className="sticky top-0 z-20 flex h-[calc(3rem+env(safe-area-inset-top))] items-center gap-2 border-b border-paper-line bg-paper pt-[env(safe-area-inset-top)] ps-[max(0.75rem,env(safe-area-inset-left))] pe-[max(0.75rem,env(safe-area-inset-right))] sm:ps-5 sm:pe-5">
             <button type="button" onClick={() => setOpen(true)} aria-label="Open menu"
               className="flex h-9 w-9 cursor-pointer items-center justify-center rounded-md hover:bg-paper-alt lg:hidden">
               <Menu className="h-5 w-5" />
@@ -239,7 +239,7 @@ export function AdminLayout({ children, email, name, onSignOut, badges = {}, ala
             </button>
           </header>
           {/* Full width, no max-width container. */}
-          <main className="p-4 sm:p-5 lg:p-6">{children}</main>
+          <main className="p-4 pb-[calc(1rem+env(safe-area-inset-bottom))] sm:p-5 lg:p-6">{children}</main>
         </div>
       </div>
     </MotionConfig>
