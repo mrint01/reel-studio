@@ -1066,8 +1066,8 @@
     "2026-12-18": {
       "followers": 125,
       "posts_total": 153,
-      "views": 468,
-      "reach": 367,
+      "views": 477,
+      "reach": 372,
       "likes": 57,
       "comments": 0,
       "shares": 1,
@@ -1076,8 +1076,15 @@
     },
     "2026-12-19": {
       "followers": 127,
-      "posts_total": 154
+      "posts_total": 155,
+      "views": 10,
+      "reach": 8,
+      "likes": 0,
+      "comments": 0,
+      "shares": 1,
+      "saves": 0,
+      "total_interactions": 1
     }
   },
-  "updated": "2026-12-19T05:44:25+00:00"
+  "updated": "2026-12-19T12:46:29+00:00"
 }
