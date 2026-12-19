@@ -3307,10 +3307,13 @@
       },
       "cover": true,
       "reciter": "Mishary Alafasy",
-      "status": "approved",
+      "status": "posted",
       "review": "approved by the owner in chat",
       "created": "2026-11-27T14:27:07+00:00",
-      "reviewed": "2026-11-27T15:13:21+00:00"
+      "reviewed": "2026-11-27T15:13:21+00:00",
+      "posted": "2026-12-19T14:08:14+00:00",
+      "ig_media_id": "18150655060506421",
+      "permalink": "https://www.instagram.com/reel/DhIgEHswcPN/"
     },
     {
       "id": "20261127-142728-story",
@@ -10845,6 +10848,18 @@
       "status": "missed",
       "reason": "GitHub never started the posting run (its scheduler skipped it for 3 hours)",
       "at": "2026-12-19T12:00:00+01:00"
+    },
+    "2026-12-19 15:00": {
+      "kind": "story",
+      "status": "posted",
+      "id": "20261127-142642-story",
+      "title": "Stories of the Prophets 5/25 · Salih · Part 2 of 2 · The blast",
+      "tries": 1,
+      "started": "2026-12-19T14:01:59+00:00",
+      "at": "2026-12-19T15:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-19T14:08:14+00:00",
+      "late_min": 8
     }
   },
   "last_auto": "2026-12-19"
