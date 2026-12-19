@@ -89,7 +89,7 @@ jobs:
       - name: Save length, size and date
         if: steps.want.outputs.go
         run: |
-          git config user.name "tilawah-sakina-bot"
+          git config user.name "reel-studio-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           for n in 1 2 3 4 5; do
             git fetch -q origin main && git reset -q --hard origin/main

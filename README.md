@@ -1,6 +1,10 @@
-# Tilawah Sakina
+# Reel Studio
 
-Daily Quran recitation and tasbih Reels for Instagram **@tilawah.sakina**: generated, checked, then posted automatically.
+Makes, checks and posts Instagram Reels automatically, with a console to run it all.
+Panel: https://reel-studio-production.vercel.app
+
+Pages:
+- **@tilawah.sakina**: daily Quran recitation, dua, Asma al-Husna, tasbih, quiz, prophet stories and Friday Al-Kahf.
 
 ## How it works
 1. `pipeline.py generate`: renders reels (`make_reel.py` = ayahs + recitation, `make_tasbih.py` = dhikr counter) into `staging/`, runs automatic checks, and writes a contact sheet per reel.
@@ -21,10 +25,10 @@ A password-protected dashboard: review reels, see what posts next, posted reels 
 
 Deploy (once, about 5 minutes):
 1. **GitHub token for the panel:** github.com → Settings → Developer settings → Fine-grained tokens → Generate new token
-   - Repository access: *Only select repositories* → `tilawah-sakina`
+   - Repository access: *Only select repositories* → `reel-studio`
    - Permissions: **Contents: Read and write**, **Actions: Read and write** (Metadata read-only is added automatically)
    - Expiration: up to 1 year. Copy the token.
-2. **vercel.com** → Add New → Project → import `mrint01/tilawah-sakina`
+2. **vercel.com** → Add New → Project → import `mrint01/reel-studio`
    - **Root Directory: `panel`** (Framework is detected as Vite)
    - Environment Variables:
      - `PANEL_PASSWORD`: the password you will sign in with
@@ -39,6 +43,6 @@ Run it locally: `cd panel && npm install`, then `GITHUB_TOKEN=... PANEL_PASSWORD
 | UTC | Tunisia | What |
 |---|---|---|
 | 05:00 | 06:00 | `generate.yml` tops the queue up to `buffer` reels (status *pending*) |
-| 06:00 | 07:00 | Claude routine "Tilawah Sakina – review reels" looks at each preview, approves or rejects |
+| 06:00 | 07:00 | Claude routine "Reel Studio – review reels" looks at each preview, approves or rejects |
 | 08:00 | 09:00 | `post.yml` posts the next approved reel |
 | 18:00 | 19:00 | `post.yml` posts the next approved reel |

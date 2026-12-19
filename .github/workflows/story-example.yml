@@ -56,7 +56,7 @@ jobs:
         run: |
           f=reels/story_${{ inputs.prophet }}_${{ inputs.part }}.mp4
           python3 pipeline.py addstory "${{ inputs.prophet }}" "${{ inputs.part }}" --file "$f"
-          git config user.name "tilawah-sakina-bot"
+          git config user.name "reel-studio-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           # main may have moved meanwhile: take the latest queue and append only the new story
           cp state/queue.json /tmp/mine.json

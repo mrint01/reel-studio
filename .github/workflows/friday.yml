@@ -63,7 +63,7 @@ jobs:
             # the grid cover (title centred), if this video has one
             gh release download weekly -p "$id-cover.jpg" -D site/w || true
           done
-          echo '<!doctype html><title>Tilawah Sakina</title><p>Reel hosting for @tilawah.sakina</p>' > site/index.html
+          echo '<!doctype html><title>Reel Studio</title><p>Reel hosting for Reel Studio</p>' > site/index.html
 
       - name: Convert to Instagram's standard format
         if: steps.pick.outputs.ids != ''
@@ -122,7 +122,7 @@ jobs:
             echo "::warning::Instagram is not connected yet: post ${{ steps.pick.outputs.ids }} by hand."
             exit 0
           fi
-          git config user.name "tilawah-sakina-bot"
+          git config user.name "reel-studio-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           # started early by the cron: be ready, then post at 14:00 on the minute
           [ "$MANUAL" = true ] || python3 weekly.py wait

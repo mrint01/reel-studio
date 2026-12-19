@@ -178,7 +178,7 @@ export function AdminLayout({ children, email, name, onSignOut, badges = {}, ala
       {!compact && (
         <p className="flex shrink-0 flex-wrap gap-x-1.5 border-t border-paper-line px-4 py-2.5 text-[10.5px] text-ink-mute">
           <a href="https://www.instagram.com/tilawah.sakina/" target="_blank" rel="noreferrer" className="hover:text-ink-soft">Instagram</a>·
-          <a href="https://github.com/mrint01/tilawah-sakina" target="_blank" rel="noreferrer" className="hover:text-ink-soft">GitHub</a>
+          <a href="https://github.com/mrint01/reel-studio" target="_blank" rel="noreferrer" className="hover:text-ink-soft">GitHub</a>
         </p>
       )}
     </div>

@@ -38,7 +38,7 @@ def available():
 def _get(url, dest):
     if not dest.exists():
         dest.parent.mkdir(parents=True, exist_ok=True)
-        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (tilawah-sakina reel maker)"})
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (reel-studio reel maker)"})
         with urllib.request.urlopen(req, timeout=120) as r:
             dest.write_bytes(r.read())
     return dest

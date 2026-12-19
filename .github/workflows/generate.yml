@@ -73,7 +73,7 @@ jobs:
 
       - name: Save the queue
         run: |
-          git config user.name "tilawah-sakina-bot"
+          git config user.name "reel-studio-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           # main may have moved while rendering (panel approvals, other runs): take the latest queue
           # and append only our new reels, instead of a text merge that can conflict.

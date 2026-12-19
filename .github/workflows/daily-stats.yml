@@ -31,7 +31,7 @@ jobs:
         run: python3 pipeline.py daily --back "${{ inputs.back || '3' }}"
       - name: Save
         run: |
-          git config user.name "tilawah-sakina-bot"
+          git config user.name "reel-studio-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add state/daily.json
           git diff --cached --quiet && exit 0

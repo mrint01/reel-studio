@@ -1,4 +1,4 @@
-"""Tilawah Sakina pipeline: generate -> check -> review -> post.
+"""Reel Studio pipeline (Instagram page @tilawah.sakina): generate -> check -> review -> post.
 
   python3 pipeline.py generate --ayah 2 --tasbih 1   # render reels into staging/ as "pending"
   python3 pipeline.py approve <id> [--note "..."]    # mark OK and upload video to the 'queue' release

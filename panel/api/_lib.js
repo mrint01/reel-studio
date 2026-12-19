@@ -1,7 +1,7 @@
 // Shared helpers for the panel's serverless functions (files starting with _ are not routes on Vercel).
 import crypto from 'node:crypto';
 
-export const REPO = process.env.GITHUB_REPO || 'mrint01/tilawah-sakina';
+export const REPO = process.env.GITHUB_REPO || 'mrint01/reel-studio';
 export const ASSETS = `https://github.com/${REPO}/releases/download/queue/`;
 const COOKIE = 'ts_session';
 const MAX_AGE = 30 * 24 * 3600;
