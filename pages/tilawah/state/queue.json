@@ -8998,10 +8998,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: snow mountain bg clean, Arabic/English fit, ref matches",
       "created": "2026-12-18T02:48:45+00:00",
-      "reviewed": "2026-12-18T03:33:31+00:00"
+      "reviewed": "2026-12-18T03:33:31+00:00",
+      "posted": "2026-12-20T23:03:54+00:00",
+      "ig_media_id": "18116080298238254",
+      "permalink": "https://www.instagram.com/reel/DhMCapIyiKG/"
     },
     {
       "id": "20261218-024906-dua",
@@ -11133,6 +11136,18 @@
       "reason": null,
       "posted": "2026-12-20T20:04:31+00:00",
       "late_min": 4
+    },
+    "2026-12-21 00:00": {
+      "kind": "ayah",
+      "status": "posted",
+      "id": "20261218-024827-ayah",
+      "title": "Surah Ali 'Imran 3:190-193 · Ahmed Al-Ajamy",
+      "tries": 1,
+      "started": "2026-12-20T23:00:30+00:00",
+      "at": "2026-12-21T00:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-20T23:03:54+00:00",
+      "late_min": 3
     }
   },
   "last_auto": "2026-12-20"
