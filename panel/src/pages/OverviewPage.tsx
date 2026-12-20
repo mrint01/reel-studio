@@ -1,7 +1,10 @@
 import { useNavigate } from 'react-router-dom';
 import { Hand, CheckCircle2, Clock3, Inbox, Instagram, Play, Power, RefreshCw, Send, Users, CalendarX2 } from 'lucide-react';
 import { cn } from '../admin/cn';
-import { notPosted, slotText, upcoming } from '../admin/api';
+import { notPosted, PAGE, REVIEW_TIME, slotText, upcoming } from '../admin/api';
+
+/** posts a day on this page (the story slot is extra, 3 days a week) */
+const PER_DAY = PAGE.slots.filter((s) => !s.days).length;
 import { DailyPlan } from '../admin/DailyPlan';
 import { PublishProgress } from '../admin/PublishProgress';
 import { NotPostedBar } from '../admin/NotPostedBar';
@@ -21,7 +24,7 @@ export default function OverviewPage() {
   const header = (
     <PageHeader
       title="Overview"
-      text="Your reels: surah, dua, Asma al-Husna, tasbih and quiz. What is waiting, what posts next, what went out."
+      text={PAGE.id === 'yourturn' ? 'YourTurn reels for restaurants: what is waiting, what posts next, what went out.' : 'Your reels: surah, dua, Asma al-Husna, tasbih and quiz. What is waiting, what posts next, what went out.'}
       actions={
         <button type="button" onClick={() => void state.refetch()} className="flex h-9 cursor-pointer items-center gap-2 rounded-lg border border-paper-line bg-paper px-3 text-sm font-medium hover:bg-paper-alt">
           <RefreshCw className={cn('h-4 w-4', state.isFetching && 'animate-spin')} aria-hidden="true" /> Refresh
@@ -70,9 +73,9 @@ export default function OverviewPage() {
         <KpiCard icon={Send} label="Posted" value={posted.length} tone="blue" delay={0.05}
           footer={posted[0]?.posted ? <>Last {ago(posted[0].posted)}</> : 'Nothing posted yet'} onClick={() => navigate('/posted')} />
         <KpiCard icon={CheckCircle2} label="Ready to post" value={approved} tone="green" delay={0.05}
-          footer={<>≈ {Math.floor(approved / 5)} {Math.floor(approved / 5) === 1 ? 'day' : 'days'} at 5 a day</>} onClick={() => navigate('/queue')} />
+          footer={<>≈ {Math.floor(approved / PER_DAY)} {Math.floor(approved / PER_DAY) === 1 ? 'day' : 'days'} at {PER_DAY} a day</>} onClick={() => navigate('/queue')} />
         <KpiCard icon={Inbox} label="Waiting for review" value={pending} tone="orange" delay={0.1}
-          footer={`Claude checks them at 04:30 and 13:30`} onClick={() => navigate('/review')} />
+          footer={PAGE.id === 'yourturn' ? `Claude checks them at ${REVIEW_TIME}` : `Claude checks them at 04:30 and 13:30`} onClick={() => navigate('/review')} />
         <KpiCard icon={CalendarX2} label="Not posted" value={missed.length} tone={missed.length ? 'red' : 'green'} delay={0.1}
           footer={missed.length ? `${missed[0].entry.reason ?? 'See why'}` : 'Every slot of the last 7 days went out'} onClick={() => navigate('/not-posted')} />
       </div>
@@ -91,9 +94,9 @@ export default function OverviewPage() {
             <div className="min-w-0 flex-1">
               <p className="flex items-center gap-2 font-semibold">
                 <Power className={cn('h-4 w-4', s.config.enabled ? 'text-ok' : 'text-ink-mute')} aria-hidden="true" />
-                {s.config.enabled ? 'ON: 5 posts every day' : 'OFF: nothing is made or posted'}
+                {s.config.enabled ? `ON: ${PER_DAY} ${PER_DAY === 1 ? 'post' : 'posts'} every day` : 'OFF: nothing is made or posted'}
               </p>
-              <p className="text-xs text-ink-mute">Every day, Tunisia time. Everything runs by itself; you don't need to approve anything.</p>
+              <p className="text-xs text-ink-mute">Every day, {PAGE.tzLabel} time. Everything runs by itself; you don't need to approve anything.</p>
             </div>
           </div>
           <div className="mt-3"><DailyPlan bufferDays={s.config.buffer_days ?? 3} /></div>

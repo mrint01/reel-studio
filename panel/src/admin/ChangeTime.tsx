@@ -2,18 +2,19 @@ import { useState } from 'react';
 import { createPortal } from 'react-dom';
 import { CalendarClock, Undo2 } from 'lucide-react';
 import { cn } from './cn';
-import { slot, type Reel } from './api';
+import { PAGE, slot, tzMs, type Reel } from './api';
 import { useAct } from './hooks';
 import { INPUT, Modal, SELECT } from './ui';
 
-// Tunisia is UTC+1 all year (no daylight saving)
+// the page's own clock (Tunisia: UTC+1 all year; Berlin: UTC+1 / +2 in summer)
 const tunisParts = (d: Date) => {
-  const t = new Date(d.getTime() + 3600_000);
+  const t = new Date(d.getTime() + tzMs(d));
   return { day: t.toISOString().slice(0, 10), hour: t.getUTCHours() };
 };
 const fromTunis = (day: string, hour: number) => {
   const [y, m, d] = day.split('-').map(Number);
-  return new Date(Date.UTC(y, m - 1, d, hour - 1));
+  const guess = Date.UTC(y, m - 1, d, hour);
+  return new Date(guess - tzMs(new Date(guess)));
 };
 
 /**
@@ -41,7 +42,7 @@ export function ChangeTime({ r, slot: missed, next, small = false }: { r: Reel; 
         <CalendarClock className="h-4 w-4" aria-hidden="true" />{!small && ' Change time'}
       </button>
       {createPortal(<Modal open={open} onClose={() => setOpen(false)} title="When should it be posted?" icon={CalendarClock}
-        text="Tunisia time. It goes out a few minutes after the hour you pick, instead of at its type's usual slot.">
+        text={`${PAGE.tzLabel} time. It goes out a few minutes after the hour you pick, instead of at its type's usual slot.`}>
         <div onClick={(e) => e.stopPropagation()} className="flex flex-col gap-3 whitespace-normal text-start">
           <p className="text-sm font-semibold">{r.title}</p>
           <div className="grid grid-cols-[1fr_8rem] gap-2">

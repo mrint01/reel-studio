@@ -1,3 +1,4 @@
+import { PAGE } from '../admin/api';
 import { useEffect, useState, type ReactNode } from 'react';
 import { CheckCircle2, Github, Instagram, KeyRound, Link2, Mic, Plus, SlidersHorizontal, Trash2, User, XCircle, type LucideIcon } from 'lucide-react';
 import { cn } from '../admin/cn';
@@ -52,17 +53,17 @@ export default function SettingsPage() {
                 <button type="submit" disabled={save.isPending} className="h-10 w-fit cursor-pointer rounded-lg bg-accent px-4 text-sm font-semibold text-white hover:bg-accent-dark disabled:opacity-50">Save</button>
               </form>
             </Card>
-            <RecitersCard reciters={s.config.reciters} />
+            {PAGE.id === 'tilawah' && <RecitersCard reciters={s.config.reciters} />}
             <Card icon={KeyRound} title="Password" hint="One password protects this console.">
               <p className="text-sm text-ink-soft">The password is the <code className="font-mono text-xs">PANEL_PASSWORD</code> environment variable in Vercel. To change it, edit it there and redeploy. To sign out every device, also change <code className="font-mono text-xs">SESSION_SECRET</code>.</p>
               <p className="text-xs text-ink-mute">Sessions last 30 days. Wrong passwords are slowed down to stop guessing.</p>
             </Card>
           </div>
           <div className="flex flex-col gap-4">
-            <Card icon={SlidersHorizontal} title="Automation" hint="The daily plan, Tunisia time. Made, checked by Claude and posted by itself." pill={<Pill on={s.config.enabled} yes="On" no="Off" />}>
+            <Card icon={SlidersHorizontal} title="Automation" hint={`The daily plan, ${PAGE.tzLabel} time. Made, checked by Claude and posted by itself.`} pill={<Pill on={s.config.enabled} yes="On" no="Off" />}>
               <DailyPlan bufferDays={s.config.buffer_days ?? 3} />
               <form className="flex flex-col gap-4" onSubmit={(e) => { e.preventDefault(); save.mutate({ type: 'settings', settings: { config: { buffer_days: days } } }); }}>
-                <FormRow label="Days ready" hint="How many days of each type to keep made and waiting. 3 = a stock of 15 reels.">
+                <FormRow label={PAGE.id === 'yourturn' ? 'Reels ready' : 'Days ready'} hint={PAGE.id === 'yourturn' ? 'How many reels to keep made and waiting (one is posted a day).' : 'How many days of each type to keep made and waiting. 3 = a stock of 15 reels.'}>
                   <input type="number" min={1} max={14} value={days} onChange={(e) => setDays(Number(e.target.value))} className={cn(INPUT, 'sm:w-40')} />
                 </FormRow>
                 <button type="submit" disabled={save.isPending} className="h-10 w-fit cursor-pointer rounded-lg bg-accent px-4 text-sm font-semibold text-white hover:bg-accent-dark disabled:opacity-50">Save</button>
@@ -86,8 +87,8 @@ export default function SettingsPage() {
                   ) : (
                     <ol className="mt-1 list-decimal space-y-1 ps-4 text-xs text-ink-soft">
                       <li>Create the Meta app and get the Instagram token (Instagram API with Instagram login).</li>
-                      <li>GitHub repo → Settings → Secrets → Actions: add <code className="font-mono">IG_ACCESS_TOKEN</code> and <code className="font-mono">IG_USER_ID</code>, so posting works.</li>
-                      <li>Vercel project → Settings → Environment Variables: add the same <code className="font-mono">IG_ACCESS_TOKEN</code>, then redeploy, so stats show here.</li>
+                      <li>GitHub repo → Settings → Secrets → Actions: add <code className="font-mono">IG_ACCESS_TOKEN{PAGE.id === 'yourturn' ? '_YOURTURN' : ''}</code> and <code className="font-mono">IG_USER_ID{PAGE.id === 'yourturn' ? '_YOURTURN' : ''}</code>, so posting works.</li>
+                      <li>Vercel project → Settings → Environment Variables: add the same <code className="font-mono">IG_ACCESS_TOKEN{PAGE.id === 'yourturn' ? '_YOURTURN' : ''}</code> and <code className="font-mono">IG_USER_ID{PAGE.id === 'yourturn' ? '_YOURTURN' : ''}</code>, then redeploy, so stats show here.</li>
                     </ol>
                   )}
                 </div>

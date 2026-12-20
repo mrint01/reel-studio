@@ -1,7 +1,7 @@
 import { useNavigate } from 'react-router-dom';
 import { useState } from 'react';
 import { CalendarClock, Hand, Play, RotateCcw, Send, Trash2 } from 'lucide-react';
-import { slotText, upcoming, type Reel, type Upcoming } from '../admin/api';
+import { MAKE_TIME, PAGE, REVIEW_TIME, slotText, tzMs, upcoming, type Reel, type Upcoming } from '../admin/api';
 import { KIND, KindBadge, postingRun, Thumb, useAct, useAppState } from '../admin/hooks';
 import { PublishProgress } from '../admin/PublishProgress';
 import { NotPostedBar } from '../admin/NotPostedBar';
@@ -36,7 +36,7 @@ export default function QueuePage() {
     <div className="flex flex-col gap-4">
       <PageHeader
         title="Up next"
-        text={s ? `${approvedCount} approved ${approvedCount === 1 ? 'reel' : 'reels'}, posted 5 a day: surah 00:00, dua 06:00, Asma al-Husna 12:00, tasbih 18:00, quiz 21:00, and a story at 15:00 on Mon, Wed and Sat.` : 'Loading…'}
+        text={s ? `${approvedCount} approved ${approvedCount === 1 ? 'reel' : 'reels'}, ${PAGE.id === 'yourturn' ? `posted one a day at 15:00 (${PAGE.tzLabel} time).` : 'posted 5 a day: surah 00:00, dua 06:00, Asma al-Husna 12:00, tasbih 18:00, quiz 21:00, and a story at 15:00 on Mon, Wed and Sat.'}` : 'Loading…'}
         actions={
           <div className="flex flex-wrap gap-2">
           {s && !s.instagram && order[0] && (
@@ -58,7 +58,7 @@ export default function QueuePage() {
       {s && !s.config.enabled && <p className="rounded-xl bg-accent-light p-3 text-sm font-medium text-accent">Automation is OFF, so nothing posts until you turn it on in Overview.</p>}
       {s && s.config.enabled && missing.size > 0 && (
         <p className="rounded-xl bg-accent-light p-3 text-sm font-medium text-accent">
-          Nothing approved yet for: {[...missing].map((k) => KIND[k].label).join(', ')}. Those slots are skipped; new reels are made at 03:00 and checked by Claude at 04:30.
+          Nothing approved yet for: {[...missing].map((k) => KIND[k].label).join(', ')}. Those slots are skipped; new reels are made at {MAKE_TIME} and checked by Claude at {REVIEW_TIME}.
         </p>
       )}
 
@@ -207,18 +207,19 @@ export default function QueuePage() {
 /** A posting slot with nothing approved of its kind: shown so the gap is visible. */
 /** The next 03:00 refill (Tunisia, 02:00 UTC) and when its reels are checked (04:30). */
 function nextRefill(now = new Date()) {
-  const t = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate(), 2));
+  const [mh, mm] = MAKE_TIME.split(':').map(Number);
+  const t = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate(), mh, mm) - tzMs(now));
   if (t <= now) t.setUTCDate(t.getUTCDate() + 1);
   return { at: t, ready: new Date(t.getTime() + 90 * 60_000) };
 }
-const refillDay = new Intl.DateTimeFormat('en-GB', { weekday: 'short', day: 'numeric', month: 'short', timeZone: 'Africa/Tunis' });
+const refillDay = new Intl.DateTimeFormat('en-GB', { weekday: 'short', day: 'numeric', month: 'short', timeZone: PAGE.tz });
 
 function EmptySlot({ p, phone }: { p: Upcoming; phone?: boolean }) {
   const r = nextRefill();
   const text = p.kind === 'story'
     ? 'No story part approved yet: stories are made by hand, approve the next part to fill this slot'
     : p.at > r.ready
-    ? `Not made yet: the ${KIND[p.kind].label.toLowerCase()} for this slot is made at 03:00 on ${refillDay.format(r.at)}`
+    ? `Not made yet: the ${KIND[p.kind].label.toLowerCase()} for this slot is made at ${MAKE_TIME} on ${refillDay.format(r.at)}`
     : `Nothing approved: this ${KIND[p.kind].label.toLowerCase()} slot is skipped`;
   if (phone) {
     return (

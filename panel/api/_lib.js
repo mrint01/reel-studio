@@ -3,6 +3,31 @@ import crypto from 'node:crypto';
 
 export const REPO = process.env.GITHUB_REPO || 'mrint01/reel-studio';
 export const ASSETS = `https://github.com/${REPO}/releases/download/queue/`;
+
+/**
+ * Reel Studio pages (Instagram accounts). Each has its own queue, settings, files release, Instagram token and
+ * workflows; requests pick one with ?page=<id> (or "page" in the body). Default: tilawah (@tilawah.sakina).
+ */
+export const PAGES = {
+  tilawah: {
+    id: 'tilawah', queue: 'state/queue.json', config: 'state/config.json', daily: 'state/daily.json', release: 'queue',
+    token: 'IG_ACCESS_TOKEN', user: 'IG_USER_ID', generate: 'generate.yml',
+    kinds: ['ayah', 'dua', 'asma', 'tasbih', 'quiz', 'story'],
+  },
+  yourturn: {
+    id: 'yourturn', queue: 'state/pages/yourturn/queue.json', config: 'state/pages/yourturn/config.json',
+    daily: 'state/pages/yourturn/daily.json', release: 'yourturn-queue',
+    token: 'IG_ACCESS_TOKEN_YOURTURN', user: 'IG_USER_ID_YOURTURN', generate: 'yourturn-generate.yml',
+    kinds: ['yourturn'],
+  },
+};
+export function pageOf(req, body) {
+  const id = body?.page || new URL(req.url, 'http://x').searchParams.get('page') || 'tilawah';
+  return PAGES[id] || PAGES.tilawah;
+}
+export const assetsOf = (p) => `https://github.com/${REPO}/releases/download/${p.release}/`;
+/** A queue reel id of any page: 20261220-150000-ayah, …-yourturn */
+export const REEL_ID = /^\d{8}-\d{6}-(ayah|tasbih|dua|asma|quiz|story|yourturn)$/;
 const COOKIE = 'ts_session';
 const MAX_AGE = 30 * 24 * 3600;
 const secret = () => process.env.SESSION_SECRET || process.env.PANEL_PASSWORD || '';

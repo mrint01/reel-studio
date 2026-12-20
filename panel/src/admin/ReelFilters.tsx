@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import type { Kind, Reel } from './api';
+import { PAGE, type Kind, type Reel } from './api';
 import { KIND } from './hooks';
 import { SELECT } from './ui';
 
@@ -26,7 +26,7 @@ export function ReelFilterBar({ items, value, onChange, shown }: { items: Reel[]
     <div className="flex flex-wrap items-center gap-2 border-b border-paper-line px-4 py-3">
       <select aria-label="Type" value={value.kind} onChange={(e) => set({ kind: e.target.value as Filters['kind'] })} className={SELECT}>
         <option value="all">All types ({items.length})</option>
-        {(Object.keys(KIND) as Kind[]).map((k) => <option key={k} value={k}>{KIND[k].label} ({count((r) => r.kind === k)})</option>)}
+        {PAGE.kinds.map((k) => <option key={k} value={k}>{KIND[k].label} ({count((r) => r.kind === k)})</option>)}
       </select>
       <select aria-label="Surah" value={value.surah} disabled={value.kind !== 'all' && value.kind !== 'ayah'} onChange={(e) => set({ surah: e.target.value })} className={`${SELECT} max-w-[11rem] disabled:opacity-50`}>
         <option value="">All surahs</option>

@@ -1,0 +1,80 @@
+name: Generate reels (YourTurn)
+
+# Page @yourturnbell: renders the next scripts of pages/yourturn/scripts.json (make_yourturn.py) until the page's
+# stock of waiting + approved reels is full. Started daily by the panel's Vercel cron (api/tick.js, job=generate&page=yourturn)
+# and by this schedule as a backup (02:30 UTC); each run makes nothing when the stock is full.
+on:
+  schedule:
+    - cron: "30 2 * * *"
+  workflow_dispatch:
+    inputs:
+      count:
+        description: "How many reels to make (empty = fill up to the stock)"
+        default: ""
+      auto:
+        description: "The daily refill (once a day, skips when automation is OFF)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: queue-state-yourturn
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    env:
+      GH_TOKEN: ${{ github.token }}
+      RS_PAGE: yourturn
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Install ffmpeg, the voice and the renderer
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          pip install -q pillow edge-tts
+          cd pages/yourturn/render && npm install --no-audit --no-fund --silent && npx playwright install --with-deps chromium
+      - name: Render, check and upload
+        env:
+          COUNT: ${{ inputs.count }}
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ] || [ "${{ inputs.auto }}" = "true" ]; then
+            python3 pipeline.py generate --auto
+          else
+            python3 pipeline.py generate ${COUNT:+--count "$COUNT"}
+          fi
+      - name: Save the queue
+        run: |
+          Q=state/pages/yourturn/queue.json
+          [ -f "$Q" ] || exit 0
+          git config user.name "reel-studio-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          cp "$Q" /tmp/mine.json
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            mkdir -p state/pages/yourturn
+            python3 - <<'PY'
+          import json, os
+          Q = "state/pages/yourturn/queue.json"
+          mine = json.load(open("/tmp/mine.json"))
+          cur = json.load(open(Q)) if os.path.exists(Q) else {"items": []}
+          have = {it["id"] for it in cur["items"]}
+          cur["items"] += [it for it in mine["items"] if it["id"] not in have]
+          if mine.get("last_auto"):
+              cur["last_auto"] = max(mine["last_auto"], cur.get("last_auto", ""))
+          open(Q, "w").write(json.dumps(cur, indent=2, ensure_ascii=False) + "\n")
+          PY
+            git add "$Q"
+            git diff --cached --quiet && exit 0
+            git commit -qm "YourTurn: generated reels (pending review)"
+            git push && exit 0
+            sleep 5
+          done
+          exit 1

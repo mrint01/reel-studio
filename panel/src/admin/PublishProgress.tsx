@@ -2,7 +2,7 @@ import { motion } from 'framer-motion';
 import { CheckCircle2, ExternalLink, Instagram, Loader2, PartyPopper, TriangleAlert, X } from 'lucide-react';
 import { useEffect, useState } from 'react';
 import { cn } from './cn';
-import type { PanelState, PostingProgress } from './api';
+import { PAGE, type PanelState, type PostingProgress } from './api';
 import { postingRun } from './hooks';
 
 const STEPS: { key: PostingProgress['stage']; label: string }[] = [
@@ -12,7 +12,7 @@ const STEPS: { key: PostingProgress['stage']; label: string }[] = [
   { key: 'uploading', label: 'Sending it to Instagram' },
   { key: 'processing', label: 'Instagram is processing it' },
   { key: 'publishing', label: 'Publishing' },
-  { key: 'live', label: 'Live on @tilawah.sakina' },
+  { key: 'live', label: `Live on @${PAGE.handle}` },
 ];
 const ORDER = STEPS.map((s) => s.key);
 

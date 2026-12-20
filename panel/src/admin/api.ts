@@ -1,5 +1,45 @@
 export type Status = 'pending' | 'approved' | 'rejected' | 'posted' | 'failed';
-export type Kind = 'ayah' | 'dua' | 'asma' | 'tasbih' | 'quiz' | 'story';
+export type Kind = 'ayah' | 'dua' | 'asma' | 'tasbih' | 'quiz' | 'story' | 'yourturn';
+
+// ---------- Reel Studio pages ----------
+/** One Instagram page managed here. Its slots are on its own clock (tz). Same as pipeline.py / pages/<id>/page.json. */
+export interface PageInfo {
+  id: 'tilawah' | 'yourturn'; name: string; handle: string; tz: string; tzLabel: string;
+  make: string; review: string; kinds: Kind[];
+  slots: { time: string; kind: Kind; label: string; days?: number[] }[];
+}
+export const PAGES: PageInfo[] = [
+  { id: 'tilawah', name: 'Tilawah Sakina', handle: 'tilawah.sakina', tz: 'Africa/Tunis', tzLabel: 'Tunisia', make: '03:00', review: '04:30',
+    kinds: ['ayah', 'dua', 'asma', 'tasbih', 'quiz', 'story'],
+    slots: [
+      { time: '00:00', kind: 'ayah', label: 'Surah' },
+      { time: '06:00', kind: 'dua', label: 'Dua' },
+      { time: '12:00', kind: 'asma', label: 'Asma al-Husna' },
+      // Stories of the Prophets: Monday, Wednesday, Saturday (Date.getUTCDay of the local date). Same as STORY_DAYS in pipeline.py
+      { time: '15:00', kind: 'story', label: 'Story', days: [1, 3, 6] },
+      { time: '18:00', kind: 'tasbih', label: 'Tasbih' },
+      { time: '21:00', kind: 'quiz', label: 'Quiz' },
+    ] },
+  { id: 'yourturn', name: 'YourTurn', handle: 'yourturnbell', tz: 'Europe/Berlin', tzLabel: 'Berlin', make: '04:00', review: '05:30',
+    kinds: ['yourturn'],
+    slots: [{ time: '15:00', kind: 'yourturn', label: 'YourTurn reel' }] },
+];
+const PAGE_KEY = 'rs.page';
+const readPage = () => { try { return localStorage.getItem(PAGE_KEY) || 'tilawah'; } catch { return 'tilawah'; } };
+/** The page shown now (picked in the sidebar, remembered on this device). */
+export const PAGE: PageInfo = PAGES.find((p) => p.id === readPage()) ?? PAGES[0];
+/** Switch page: everything (queue, settings, plan, Instagram) is that page's own, so the panel starts fresh. */
+export function switchPage(id: PageInfo['id']) {
+  try { localStorage.setItem(PAGE_KEY, id); } catch { /* convenience */ }
+  window.location.assign('/');
+}
+/** The page's offset from UTC now, in ms (Tunisia +1 all year; Berlin +1 winter / +2 summer). */
+export function tzMs(at = new Date()) {
+  const parts = new Intl.DateTimeFormat('en-US', { timeZone: PAGE.tz, hourCycle: 'h23', year: 'numeric', month: 'numeric', day: 'numeric', hour: 'numeric', minute: 'numeric' })
+    .formatToParts(at).reduce<Record<string, number>>((o, p) => (p.type !== 'literal' ? { ...o, [p.type]: Number(p.value) } : o), {});
+  return Date.UTC(parts.year, parts.month - 1, parts.day, parts.hour, parts.minute) - Math.floor(at.getTime() / 60000) * 60000;
+}
+const TZ = tzMs();
 
 export interface Reel {
   id: string;
@@ -74,7 +114,8 @@ export interface WeeklyReel {
 export interface WeeklyState { assets: string; items: WeeklyReel[]; posted: { id: string; at: string; permalink?: string }[] }
 
 export interface PanelState {
-  repo: string;
+  page?: string;
+    repo: string;
   assets: string;
   items: Reel[];
   config: { enabled: boolean; buffer_days: number; reciters: Record<string, string> };
@@ -123,6 +164,7 @@ export interface InstagramStats {
 export class SignedOut extends Error {}
 
 async function call<T>(path: string, init?: RequestInit): Promise<T> {
+  if (!path.startsWith('/api/login')) path += `${path.includes('?') ? '&' : '?'}page=${PAGE.id}`;
   const r = await fetch(path, { credentials: 'same-origin', ...init, headers: { 'content-type': 'application/json', ...init?.headers } });
   const data = await r.json().catch(() => ({}));
   if (r.status === 401 && data.error === 'signed_out') throw new SignedOut('signed out');
@@ -142,7 +184,7 @@ export type Action =
   | { type: 'post_weekly'; id: string }
   | { type: 'slot_resolve'; slot: string }
   | { type: 'schedule'; id: string; at: string | null; slot?: string }
-  | { type: 'generate'; ayah?: number; tasbih?: number; jobs?: MakeJob[] };
+  | { type: 'generate'; ayah?: number; tasbih?: number; jobs?: MakeJob[]; count?: number };
 
 export const api = {
   state: () => call<PanelState>('/api/state'),
@@ -178,21 +220,16 @@ export async function fetchFullVideo(id: string, onProgress?: (done: number) => 
     start = Number(m[2]) + 1;
     onProgress?.(start / size);
   }
-  return new File(parts, `tilawah-sakina-${id}.mp4`, { type: 'video/mp4' });
+  return new File(parts, `${PAGE.handle.replace('.', '-')}-${id}.mp4`, { type: 'video/mp4' });
 }
 
-/** The daily plan (Tunisia time, UTC+1). The same as pipeline.py SLOTS and the crons in post.yml / generate.yml. */
-export const SLOTS: { time: string; utcHour: number; kind: Kind; label: string; days?: number[] }[] = [
-  { time: '00:00', utcHour: 23, kind: 'ayah', label: 'Surah' },
-  { time: '06:00', utcHour: 5, kind: 'dua', label: 'Dua' },
-  { time: '12:00', utcHour: 11, kind: 'asma', label: 'Asma al-Husna' },
-  // Stories of the Prophets: Monday, Wednesday, Saturday (Date.getUTCDay of the Tunisia date). Same as STORY_DAYS in pipeline.py
-  { time: '15:00', utcHour: 14, kind: 'story', label: 'Story', days: [1, 3, 6] },
-  { time: '18:00', utcHour: 17, kind: 'tasbih', label: 'Tasbih' },
-  { time: '21:00', utcHour: 20, kind: 'quiz', label: 'Quiz' },
-];
-export const MAKE_TIME = '03:00';
-export const REVIEW_TIME = '04:30';
+/** The page's daily plan on its own clock, with each slot's hour in UTC today. Same as pipeline.py SLOTS. */
+export const SLOTS: { time: string; utcHour: number; kind: Kind; label: string; days?: number[] }[] = PAGE.slots.map((sl) => {
+  const [h, m] = sl.time.split(':').map(Number);
+  return { ...sl, utcHour: h + m / 60 - TZ / 3600_000 };
+});
+export const MAKE_TIME = PAGE.make;
+export const REVIEW_TIME = PAGE.review;
 /** The 06:00 dua by weekday (0 = Sunday, as Date.getDay()). Same as DUA_BY_WEEKDAY in pipeline.py. */
 export const DUA_BY_DAY = ['after_salah', 'morning', 'need', 'morning', 'after_salah', 'friday', 'morning'];
 export const DUA_LABEL: Record<string, string> = {
@@ -206,7 +243,7 @@ export interface NotPosted { key: string; entry: SlotEntry; reel: Reel | null }
 
 /** Missed (and failing) slots of the last 7 days, newest first; each gets its own approved reel of the same type. */
 export function notPosted(s: PanelState): NotPosted[] {
-  const cut = new Date(Date.now() - 7 * 86400_000 + 3600_000).toISOString().slice(0, 10);
+  const cut = new Date(Date.now() - 7 * 86400_000 + TZ).toISOString().slice(0, 10);
   const rows = Object.entries(s.slots ?? {})
     .filter(([k, e]) => k >= cut && (e.status === 'missed' || e.status === 'failed'))
     .sort(([a], [b]) => a.localeCompare(b));
@@ -230,8 +267,8 @@ export const slotWhen = (key: string) => {
 };
 
 const LATE_H = 3; // same as SLOT_LATE_H in pipeline.py
-/** "2026-11-25 06:00": a slot's key in the slot log (Tunisia date and time). */
-export const slotKey = (at: Date, time: string) => `${new Date(at.getTime() + 3600_000).toISOString().slice(0, 10)} ${time}`;
+/** "2026-11-25 06:00": a slot's key in the slot log (the page's local date and time). */
+export const slotKey = (at: Date, time: string) => `${new Date(at.getTime() + TZ).toISOString().slice(0, 10)} ${time}`;
 
 /**
  * The next n posting slots and the approved reel each one will post (null = nothing approved of that kind).
@@ -245,7 +282,7 @@ export function upcoming(items: Reel[], n: number, from = new Date(), slots: Rec
     if (kind === 'story') pool.sort((x, y) => (x.order ?? 0) - (y.order ?? 0));
     if (kind === 'dua') {
       pool = pool.filter((r) => r.category !== 'arafah');
-      const tunis = new Date(day.getTime() + 3600_000);
+      const tunis = new Date(day.getTime() + TZ);
       const want = DUA_BY_DAY[tunis.getUTCDay()];
       pool = [...pool.filter((r) => r.category === want), ...pool.filter((r) => r.category !== want)];
     }
@@ -256,7 +293,7 @@ export function upcoming(items: Reel[], n: number, from = new Date(), slots: Rec
   // the story slot counts once a story is in the queue (as in pipeline.py slots_on)
   const stories = items.some((i) => i.kind === 'story');
   const sorted = [...SLOTS].filter((sl) => sl.kind !== 'story' || stories).sort((x, y) => x.utcHour - y.utcHour);
-  const onDay = (sl: (typeof SLOTS)[number], t: Date) => !sl.days || sl.days.includes(new Date(t.getTime() + 3600_000).getUTCDay());
+  const onDay = (sl: (typeof SLOTS)[number], t: Date) => !sl.days || sl.days.includes(new Date(t.getTime() + TZ).getUTCDay());
   const out: Upcoming[] = [];
   const d = new Date(Date.UTC(from.getUTCFullYear(), from.getUTCMonth(), from.getUTCDate() - 1));
   let prev: { t: Date; sl: (typeof SLOTS)[number] } | null = null;
@@ -284,7 +321,7 @@ export function upcoming(items: Reel[], n: number, from = new Date(), slots: Rec
   return [...out, ...pins].sort((a, b) => +a.at - +b.at);
 }
 
-const slotFmt = new Intl.DateTimeFormat('en-GB', { weekday: 'short', day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit', timeZone: 'Africa/Tunis' });
+const slotFmt = new Intl.DateTimeFormat('en-GB', { weekday: 'short', day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit', timeZone: PAGE.tz });
 export const slot = (d: Date) => slotFmt.format(d);
 /** A slot's time, or "late" for a slot that is being caught up. */
 export const slotText = (p: Upcoming) => `${slotFmt.format(p.at)}${p.late ? ' · late, posting now' : p.pinned ? ' · chosen time' : ''}`;
@@ -294,6 +331,8 @@ export const CHECK_LABEL: Record<string, string> = {
   video_h264: 'H.264 video',
   audio_aac: 'AAC audio',
   length_60_90s: 'Length 60–90 s',
+  length_9_30s: 'Length 9–30 s',
+  caption_ok: 'Caption fits Instagram (≤ 2200 letters, ≤ 5 hashtags)',
   length_whole_surah: 'Whole surah, up to 90 s',
   length_60s: 'Length 60 s',
   length_up_to_3min: 'Length up to 3 min',

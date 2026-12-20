@@ -29,6 +29,16 @@ QUEUE = STATE / "queue.json"
 CONFIG = STATE / "config.json"
 STAGING = HERE / "staging"
 RELEASE_TAG = "queue"
+# Reel Studio pages: RS_PAGE picks the Instagram page (default: tilawah = @tilawah.sakina, on the files above).
+# Any other page has pages/<id>/page.json and its own queue, config, staging folder and files release.
+PAGE_ID = os.environ.get("RS_PAGE", "tilawah") or "tilawah"
+PAGE_CFG = {}
+if PAGE_ID != "tilawah":
+    PAGE_CFG = json.loads((HERE / "pages" / PAGE_ID / "page.json").read_text())
+    QUEUE = STATE / "pages" / PAGE_ID / "queue.json"
+    CONFIG = STATE / "pages" / PAGE_ID / "config.json"
+    STAGING = HERE / "staging" / PAGE_ID
+    RELEASE_TAG = PAGE_CFG["release"]
 # Instagram Login tokens ("IG...") use graph.instagram.com; Facebook / system-user tokens ("EAA...") use graph.facebook.com
 GRAPH = ("https://graph.facebook.com/v22.0" if os.environ.get("IG_ACCESS_TOKEN", "").startswith("EAA")
          else "https://graph.instagram.com/v22.0")
@@ -40,7 +50,7 @@ def load(path, default):
 
 
 def save(path, data):
-    path.parent.mkdir(exist_ok=True)
+    path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n")
 
 
@@ -83,6 +93,7 @@ def mean_volume(path):
 
 LENGTH_CHECK = {
     "ayah": lambda d: {"length_60_90s": 58 <= d <= 92},
+    "yourturn": lambda d: {"length_9_30s": 9 <= d <= 31},
     "ayah_whole": lambda d: {"length_whole_surah": 8 <= d <= 92},
     "tasbih": lambda d: {"length_60s": 57 <= d <= 63},
     "dua": lambda d: {"length_10_60s": 10 <= d <= 62},
@@ -196,7 +207,59 @@ def plan_jobs(args):
             + [{"kind": "tasbih"}] * args.tasbih + [{"kind": "quiz"}] * args.quiz)
 
 
+def generate_yourturn(args):
+    """YourTurn page: render the next unused scripts of pages/yourturn/scripts.json (make_yourturn.py) until
+    `stock` reels are waiting or approved; each becomes a pending item with its preview, cover and caption."""
+    sys.path.insert(0, str(HERE))
+    import make_yourturn
+    q = queue()
+    STAGING.mkdir(parents=True, exist_ok=True)
+    today = datetime.now(_tunis()).strftime("%Y-%m-%d")
+    if args.auto:
+        if not config().get("enabled", True):
+            print("automation is OFF, not generating")
+            return
+        if q.get("last_auto") == today:
+            print(f"the daily refill already ran today ({today}), not generating")
+            return
+        q["last_auto"] = today
+        save(QUEUE, q)
+    stock = sum(1 for it in q["items"] if it["kind"] == "yourturn" and it["status"] in ("pending", "approved"))
+    want = getattr(args, "count", None) or max(0, min(3, config().get("buffer_days", PAGE_CFG.get("stock", 5)) - stock))
+    used = {it.get("script") for it in q["items"] if it.get("script") and it["status"] != "rejected"}
+    todo = [s["id"] for s in make_yourturn.scripts() if s["id"] not in used][:want]
+    print(f"stock {stock}, making {len(todo)}: {todo}")
+    if want and not todo:
+        print("::warning::the YourTurn content bank is used up: add scripts to pages/yourturn/scripts.json")
+        return
+    ensure_release()
+    for sid in todo:
+        meta = make_yourturn.build(make_yourturn.find_script(sid), STAGING / "build")
+        item_id = datetime.now().strftime("%Y%m%d-%H%M%S") + "-yourturn"
+        mp4, png, cover = STAGING / f"{item_id}.mp4", STAGING / f"{item_id}.png", STAGING / f"{item_id}-cover.jpg"
+        shutil.move(meta.pop("video"), mp4)
+        shutil.move(meta.pop("preview"), png)
+        shutil.move(meta.pop("cover"), cover)
+        small = STAGING / f"{item_id}-preview.mp4"
+        preview_video(mp4, small)
+        checks, stats = run_checks(mp4, "yourturn")
+        cap = meta["caption"]
+        checks["caption_ok"] = len(cap) <= 2200 and cap.count("#") <= 5 and "\ufffd" not in cap
+        subprocess.run(["gh", "release", "upload", RELEASE_TAG, str(mp4), str(png), str(small), str(cover), "--clobber"],
+                       check=True, cwd=HERE)
+        item = {"id": item_id, "kind": "yourturn", "page": PAGE_ID, "script": sid, "title": meta["title"],
+                "series": meta.get("series"), "caption": cap, "cover": True, **stats, "checks": checks,
+                "status": "pending" if all(checks.values()) else "rejected",
+                "review": None if all(checks.values()) else "failed automatic checks", "created": now()}
+        q["items"].append(item)
+        save(QUEUE, q)
+        print(f"{item_id}: {item['title']} ({sid}) checks={'OK' if all(checks.values()) else checks}")
+        time.sleep(1)  # ids are per second
+
+
 def cmd_generate(args):
+    if PAGE_ID == "yourturn":
+        return generate_yourturn(args)
     sys.path.insert(0, str(HERE))
     import make_asma
     import make_dua
@@ -358,6 +421,12 @@ SLOTS = {"00:00": "ayah", "06:00": "dua", "12:00": "asma", "18:00": "tasbih", "2
 STORY_SLOT, STORY_DAYS = "15:00", (0, 2, 5)
 
 
+if PAGE_CFG:  # another page: its own slots and kinds, no stories
+    SLOTS = dict(PAGE_CFG["slots"])
+    KINDS = tuple(PAGE_CFG["kinds"])
+    STORY_DAYS = ()
+
+
 def slots_on(day, q=None):
     """The slot times of a day ("06:00", ...). The story slot counts once a story is in the queue."""
     out = list(SLOTS)
@@ -367,14 +436,14 @@ def slots_on(day, q=None):
 
 
 def kind_of(slot):
-    return "story" if slot == STORY_SLOT else SLOTS[slot]
+    return SLOTS[slot] if slot in SLOTS else "story"
 # The 06:00 dua by weekday (Monday = 0): morning adhkar 3x, after salah 2x, a need, salawat on Friday.
 DUA_BY_WEEKDAY = ["morning", "need", "morning", "after_salah", "friday", "morning", "after_salah"]
 
 
 def tunis_now():
-    from datetime import timedelta
-    return datetime.now(timezone.utc) + timedelta(hours=1)
+    """Now on the page's clock (Tunisia for @tilawah.sakina)."""
+    return datetime.now(_tunis()).replace(tzinfo=None)
 
 
 def next_dua_category(q):
@@ -450,7 +519,11 @@ SLOTS_FROM = "2026-11-25 06:00"   # tracking starts here (older slots are not re
 
 
 def _tunis():
+    """The page's time zone: Tunisia (UTC+1, no summer time) for @tilawah.sakina, else page.json "tz"."""
     from datetime import timedelta
+    if PAGE_CFG.get("tz"):
+        from zoneinfo import ZoneInfo
+        return ZoneInfo(PAGE_CFG["tz"])
     return timezone(timedelta(hours=1))
 
 
@@ -858,6 +931,7 @@ if __name__ == "__main__":
     g.add_argument("--spec", help='JSON list of jobs from the panel, e.g. [{"kind":"ayah","surah":18,"reciter":"Mishary Alafasy"}]')
     g.add_argument("--start", action="append", help="surah:ayah to start an ayah reel at (repeatable; replaces --ayah)")
     g.add_argument("--auto", action="store_true", help="skip when automation is OFF or the queue already holds `buffer` reels")
+    g.add_argument("--count", type=int, help="YourTurn page: how many reels to make (default: fill up to the page's stock)")
     a = sub.add_parser("approve"); a.add_argument("id"); a.add_argument("--note")
     r = sub.add_parser("reject"); r.add_argument("id"); r.add_argument("--note", required=True)
     sub.add_parser("status")

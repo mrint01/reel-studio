@@ -9,15 +9,18 @@ on:
   workflow_dispatch:
     inputs:
       at:
-        description: "Slot time, Tunisia (HH:MM)"
+        description: "Slot time, the page's own clock (HH:MM): Tunisia for tilawah, Berlin for yourturn"
         default: "15:00"
+      page:
+        description: "Reel Studio page"
+        default: "tilawah"
 
 permissions:
   actions: write
   contents: read
 
 concurrency:
-  group: post-at-${{ inputs.at }}
+  group: post-at-${{ inputs.page || 'tilawah' }}-${{ inputs.at }}
   cancel-in-progress: false
 
 jobs:
@@ -27,16 +30,20 @@ jobs:
     env:
       GH_TOKEN: ${{ github.token }}
       AT: ${{ inputs.at }}
+      PAGE: ${{ inputs.page || 'tilawah' }}
     steps:
       - name: Wait until the slot time
         run: |
           [[ "$AT" =~ ^[0-2][0-9]:[0-5][0-9]$ ]] || { echo "bad time $AT"; exit 1; }
           now=$(date -u +%s)
-          target=$(date -u -d "$(TZ=Africa/Tunis date +%F) $AT +0100" +%s)
+          [[ "$PAGE" =~ ^(tilawah|yourturn)$ ]] || { echo "bad page $PAGE"; exit 1; }
+          if [ "$PAGE" = yourturn ]; then TZN=Europe/Berlin; else TZN=Africa/Tunis; fi
+          # the slot time on that page's clock (Berlin has summer time, Tunisia doesn't)
+          target=$(TZ=$TZN date -d "$(TZ=$TZN date +%F) $AT" +%s)
           wait=$(( target - now ))
           # the 00:00 slot is started at 23:xx the day before: its time is tomorrow
           [ $wait -lt -3600 ] && wait=$(( wait + 86400 ))
-          if [ $wait -gt 4500 ]; then echo "More than 75 min before $AT: not waiting that long"; exit 1; fi
-          if [ $wait -gt 0 ]; then echo "Waiting $wait s until $AT Tunisia"; sleep $wait; else echo "$AT already passed: starting now"; fi
+          if [ $wait -gt 4500 ]; then echo "More than 75 min before $AT: not waiting that long (another start comes later)"; exit 0; fi
+          if [ $wait -gt 0 ]; then echo "Waiting $wait s until $AT ($TZN)"; sleep $wait; else echo "$AT already passed: starting now"; fi
       - name: Start the posting run
-        run: gh workflow run post.yml -R "$GITHUB_REPOSITORY" --ref main -f kind=due -f id= -f dry_run=false
+        run: gh workflow run post.yml -R "$GITHUB_REPOSITORY" --ref main -f kind=due -f id= -f dry_run=false -f page="$PAGE"

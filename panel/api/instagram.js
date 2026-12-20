@@ -1,12 +1,13 @@
-import { guard, readJson, send } from './_lib.js';
+import { guard, pageOf, readJson, send } from './_lib.js';
 
+// the page's own token (each page is its own Instagram account). Set per request in the handler.
+let TOKEN = '';
 // Instagram Login tokens ("IG...") use graph.instagram.com; Facebook / system-user tokens ("EAA...") use graph.facebook.com
-const GRAPH = (process.env.IG_ACCESS_TOKEN || '').startsWith('EAA')
-  ? 'https://graph.facebook.com/v22.0' : 'https://graph.instagram.com/v22.0';
+const graph = () => (TOKEN.startsWith('EAA') ? 'https://graph.facebook.com/v22.0' : 'https://graph.instagram.com/v22.0');
 
 async function ig(path, params = {}) {
-  const qs = new URLSearchParams({ ...params, access_token: process.env.IG_ACCESS_TOKEN });
-  const r = await fetch(`${GRAPH}/${path}?${qs}`);
+  const qs = new URLSearchParams({ ...params, access_token: TOKEN });
+  const r = await fetch(`${graph()}/${path}?${qs}`);
   const data = await r.json();
   if (!r.ok) throw new Error(data?.error?.message || `Instagram ${r.status}`);
   return data;
@@ -51,13 +52,15 @@ async function insights(id, isReel) {
  */
 export default async function handler(req, res) {
   if (!guard(req, res)) return;
-  if (!process.env.IG_ACCESS_TOKEN) return send(res, 200, { connected: false });
+  const P = pageOf(req);
+  TOKEN = process.env[P.token] || '';
+  if (!TOKEN) return send(res, 200, { connected: false });
   try {
-    const user = process.env.IG_USER_ID || 'me';
+    const user = process.env[P.user] || 'me';
     const [profile, list, queue] = await Promise.all([
       ig(user, { fields: 'username,followers_count,media_count,profile_picture_url' }),
       allMedia(user),
-      readJson('state/queue.json'),
+      readJson(P.queue),
     ]);
 
     let insightsError = null;

@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { Loader2, Sparkles, TriangleAlert } from 'lucide-react';
 import { cn } from './cn';
-import { DUA_LABEL, type Kind, type MakeJob, type PanelState } from './api';
+import { DUA_LABEL, PAGE, type Kind, type MakeJob, type PanelState } from './api';
 import { KIND, makingRun, useAct } from './hooks';
 import { SURAHS } from './surahs';
 import { FormRow, INPUT, Modal } from './ui';
@@ -16,7 +16,43 @@ const KINDS: Kind[] = ['ayah', 'dua', 'asma', 'tasbih', 'quiz'];
 
 /** "Make reels" button + popup: surah (surah, start ayah, reciter), dua (kind of dua), Asma al-Husna (which name),
  *  tasbih (dhikr) or quiz (level), and how many. */
-export function MakeReelsButton({ busy, reciters }: { busy: boolean; reciters: string[] }) {
+export function MakeReelsButton(props: { busy: boolean; reciters: string[] }) {
+  return PAGE.id === 'yourturn' ? <YourTurnMakeButton busy={props.busy} /> : <TilawahMakeButton {...props} />;
+}
+
+/** YourTurn page: the next scripts of its content bank (pages/yourturn/scripts.json), in order. */
+function YourTurnMakeButton({ busy }: { busy: boolean }) {
+  const [open, setOpen] = useState(false);
+  const [count, setCount] = useState(1);
+  const act = useAct(() => 'Started: watch the progress bar on this page');
+  return (
+    <>
+      <button type="button" onClick={() => setOpen(true)} disabled={busy}
+        title={busy ? 'Reels are being made right now' : undefined}
+        className="flex h-9 cursor-pointer items-center gap-2 rounded-lg border border-paper-line bg-paper px-3 text-sm font-medium hover:bg-paper-alt disabled:cursor-default disabled:opacity-50">
+        <Sparkles className="h-4 w-4" aria-hidden="true" /> Make reels
+      </button>
+      <Modal open={open} onClose={() => setOpen(false)} title="Make YourTurn reels" icon={Sparkles}
+        text="The next scripts from the content bank: German voice-over and subtitles, captions in German, English and Arabic. About 2 minutes each on GitHub, then they wait in Review.">
+        <FormRow label="How many">
+          <select value={count} onChange={(e) => setCount(Number(e.target.value))} className={FIELD}>
+            {[1, 2, 3, 4, 5].map((n) => <option key={n} value={n}>{n} reel{n > 1 ? 's' : ''}</option>)}
+          </select>
+        </FormRow>
+        <div className="flex flex-wrap justify-end gap-2 pt-1">
+          <button type="button" onClick={() => setOpen(false)}
+            className="h-10 cursor-pointer rounded-lg border border-paper-line px-4 text-sm font-medium text-ink-soft hover:bg-paper-alt">Cancel</button>
+          <button type="button" disabled={act.isPending} onClick={() => act.mutate({ type: 'generate', count }, { onSuccess: () => setOpen(false) })}
+            className="flex h-10 cursor-pointer items-center gap-2 rounded-lg bg-accent px-4 text-sm font-semibold text-white hover:bg-accent-dark disabled:cursor-default disabled:opacity-50">
+            {act.isPending && <Loader2 className="h-4 w-4 animate-spin" aria-hidden="true" />} Make {count} reel{count > 1 ? 's' : ''}
+          </button>
+        </div>
+      </Modal>
+    </>
+  );
+}
+
+function TilawahMakeButton({ busy, reciters }: { busy: boolean; reciters: string[] }) {
   const [open, setOpen] = useState(false);
   const [kind, setKind] = useState<Kind>('ayah');
   const [category, setCategory] = useState('');

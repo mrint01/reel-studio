@@ -5,6 +5,7 @@ import {
   Activity, AtSign, BellOff, BellRing, Clapperboard, ChevronLeft, ChevronRight, Gauge, Inbox, ListOrdered, LogOut, Menu, Moon,
   CalendarX2, ChartLine, Send, Settings, Sun, X, type LucideIcon } from 'lucide-react';
 import { cn } from './cn';
+import { PAGE, PAGES, switchPage } from './api';
 
 /**
  * The admin console shell (YourTurn / ProgressPal design):
@@ -21,8 +22,8 @@ import { cn } from './cn';
  */
 
 const APP_NAME = 'Reel Studio';
-/** The Instagram page this console manages. Becomes a page switcher once there are several. */
-const PAGE_HANDLE = 'tilawah.sakina';
+/** The Instagram page shown now (switched at the top of the sidebar). */
+const PAGE_HANDLE = PAGE.handle;
 const BASE = '';
 const MINI_KEY = 'admin.sidebar';
 
@@ -136,6 +137,32 @@ export function AdminLayout({ children, email, name, onSignOut, badges = {}, ala
           </>
         )}
       </div>
+      {/* Page switcher: each page has its own reels, plan, settings and Instagram account */}
+      <div className={cn('shrink-0 border-b border-paper-line', compact ? 'flex flex-col items-center gap-1.5 px-2 py-2.5' : 'px-3 py-2.5')}>
+        {!compact && <p className="px-1 pb-1.5 text-[10px] font-semibold uppercase tracking-[0.13em] text-ink-mute">Page</p>}
+        <div className={cn(compact ? 'contents' : 'grid gap-1')} role="radiogroup" aria-label="Instagram page">
+          {PAGES.map((p) => {
+            const on = p.id === PAGE.id;
+            return (
+              <button key={p.id} type="button" role="radio" aria-checked={on} onClick={() => !on && switchPage(p.id)}
+                title={compact ? `${p.name} · @${p.handle}` : undefined}
+                className={cn('flex cursor-pointer items-center rounded-md border text-start transition-colors duration-150',
+                  compact ? 'h-8 w-8 justify-center' : 'gap-2.5 px-2 py-1.5',
+                  on ? 'border-accent bg-accent/10 text-accent' : 'border-transparent text-ink-soft hover:bg-paper-alt hover:text-ink')}>
+                <span className={cn('flex h-6 w-6 shrink-0 items-center justify-center rounded-md text-[12px] font-bold text-white', p.id === 'yourturn' ? 'bg-[#c2410c]' : 'bg-[#0f766e]')} aria-hidden="true">
+                  {p.name[0]}
+                </span>
+                {!compact && (
+                  <span className="min-w-0 flex-1 leading-tight">
+                    <span className="block truncate text-[13px] font-medium">{p.name}</span>
+                    <span className="block truncate text-[12px] text-ink-mute">@{p.handle}</span>
+                  </span>
+                )}
+              </button>
+            );
+          })}
+        </div>
+      </div>
       <nav className="flex-1 overflow-y-auto px-2 py-3" aria-label="Admin">
         {NAV_GROUPS.map((g) => (
           <div key={g.title} className="mb-4 last:mb-0">
@@ -177,7 +204,7 @@ export function AdminLayout({ children, email, name, onSignOut, badges = {}, ala
       </nav>
       {!compact && (
         <p className="flex shrink-0 flex-wrap gap-x-1.5 border-t border-paper-line px-4 py-2.5 text-[10.5px] text-ink-mute">
-          <a href="https://www.instagram.com/tilawah.sakina/" target="_blank" rel="noreferrer" className="hover:text-ink-soft">Instagram</a>·
+          <a href={`https://www.instagram.com/${PAGE_HANDLE}/`} target="_blank" rel="noreferrer" className="hover:text-ink-soft">Instagram</a>·
           <a href="https://github.com/mrint01/reel-studio" target="_blank" rel="noreferrer" className="hover:text-ink-soft">GitHub</a>
         </p>
       )}

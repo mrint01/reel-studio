@@ -117,6 +117,26 @@
     {
       "path": "/api/tick?job=post",
       "schedule": "0 22 * * *"
+    },
+    {
+      "path": "/api/tick?job=post_at&at=15:00&page=yourturn",
+      "schedule": "0 12 * * *"
+    },
+    {
+      "path": "/api/tick?job=post_at&at=15:00&page=yourturn",
+      "schedule": "0 13 * * *"
+    },
+    {
+      "path": "/api/tick?job=post&page=yourturn",
+      "schedule": "0 15 * * *"
+    },
+    {
+      "path": "/api/tick?job=post&page=yourturn",
+      "schedule": "0 16 * * *"
+    },
+    {
+      "path": "/api/tick?job=generate&page=yourturn",
+      "schedule": "0 3 * * *"
     }
   ]
 }

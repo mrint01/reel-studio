@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { ArrowDown, ArrowUp, ArrowUpDown, ExternalLink, RefreshCw, Send } from 'lucide-react';
 import { cn } from '../admin/cn';
-import type { MediaStats, Reel } from '../admin/api';
+import { PAGE, type MediaStats, type Reel } from '../admin/api';
 import { KindBadge, Thumb, useAppState, useInstagram } from '../admin/hooks';
 import { matchFilters, ReelFilterBar, useReelFilters } from '../admin/ReelFilters';
 import { ago, Badge, dateTime, Empty, int, PageHeader, Pager, Skeleton, usePaged } from '../admin/ui';
@@ -47,7 +47,7 @@ export default function PostedPage() {
     <div className="flex flex-col gap-4">
       <PageHeader
         title="Posted"
-        text={s ? `${allPosted.length} reels from the queue${others ? ` and ${others} other ${others === 1 ? 'post' : 'posts'}` : ''} on @tilawah.sakina.` : 'Loading…'}
+        text={s ? `${allPosted.length} reels from the queue${others ? ` and ${others} other ${others === 1 ? 'post' : 'posts'}` : ''} on @${PAGE.handle}.` : 'Loading…'}
         actions={
           <button type="button" onClick={() => void ig.refetch()} disabled={!s?.instagram}
             className="flex h-9 cursor-pointer items-center gap-2 rounded-lg border border-paper-line bg-paper px-3 text-sm font-medium hover:bg-paper-alt disabled:opacity-50">

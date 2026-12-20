@@ -1,4 +1,5 @@
 name: Post next reel
+run-name: ${{ (inputs.page == 'yourturn' || github.event.schedule == '37 * * * *') && 'Post next reel · YourTurn' || 'Post next reel' }}
 
 on:
   schedule:
@@ -7,6 +8,8 @@ on:
     # The panel (Vercel cron, api/tick.js) starts this on time at every slot (post-at.yml), then again in the 3 hours
     # after it as retries (up to SLOT_TRIES = 5 attempts per slot).
     - cron: "7 * * * *"
+    # the same hourly check for the YourTurn page (@yourturnbell), at 37 past
+    - cron: "37 * * * *"
   workflow_dispatch:
     inputs:
       id:
@@ -15,11 +18,16 @@ on:
       kind:
         description: "What to post (auto = the kind of the nearest slot; due = the slot due now, if not posted yet)"
         type: choice
-        options: [auto, due, ayah, dua, asma, tasbih, quiz, story]
+        options: [auto, due, ayah, dua, asma, tasbih, quiz, story, yourturn]
         default: auto
       slot:
         description: "With id: the missed slot this post makes up for (from the panel's Not posted page)"
         default: ""
+      page:
+        description: "Reel Studio page"
+        type: choice
+        options: [tilawah, yourturn]
+        default: tilawah
       dry_run:
         description: "Only publish the video link, don't post to Instagram"
         type: boolean
@@ -30,8 +38,15 @@ permissions:
   pages: write
   id-token: write
 
+# Which page this run posts for: its queue file and its files release (pipeline.py reads RS_PAGE)
+env:
+  RS_PAGE: ${{ (inputs.page == 'yourturn' || github.event.schedule == '37 * * * *') && 'yourturn' || 'tilawah' }}
+  Q: ${{ (inputs.page == 'yourturn' || github.event.schedule == '37 * * * *') && 'state/pages/yourturn/queue.json' || 'state/queue.json' }}
+  REL: ${{ (inputs.page == 'yourturn' || github.event.schedule == '37 * * * *') && 'yourturn-queue' || 'queue' }}
+
+# one queue lock per page (Tilawah shares 'queue-state' with its other workflows)
 concurrency:
-  group: queue-state
+  group: ${{ (inputs.page == 'yourturn' || github.event.schedule == '37 * * * *') && 'queue-state-yourturn' || 'queue-state' }}
   cancel-in-progress: false
 
 jobs:
@@ -54,7 +69,7 @@ jobs:
           echo "go=$([ -n "$id" ] && echo true || echo false)" >> "$GITHUB_OUTPUT"
           git config user.name "reel-studio-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add state/queue.json
+          git add "$Q"
           git diff --cached --quiet && exit 0
           git commit -qm "Slots: record missed posts"
           for i in 1 2 3; do git pull --rebase -q && git push && exit 0; sleep 5; done
@@ -78,7 +93,12 @@ jobs:
           CRON: ${{ github.event.schedule }}
           KIND: ${{ inputs.kind }}
           ID: ${{ inputs.id }}
+          HAS_YT: ${{ secrets.IG_ACCESS_TOKEN_YOURTURN != '' }}
         run: |
+          # YourTurn before its Instagram token is set: the timed checks post nothing (no failed slots in the log)
+          if [ "$RS_PAGE" = yourturn ] && [ "$HAS_YT" != true ] && [ -z "$ID" ]; then
+            echo "::notice::Instagram is not connected for YourTurn yet: nothing posted"; echo "id=" >> "$GITHUB_OUTPUT"; exit 0
+          fi
           if [ -n "$ID" ]; then
             id=$(python3 pipeline.py check "$ID")
             echo "id=$id" >> "$GITHUB_OUTPUT"
@@ -96,8 +116,8 @@ jobs:
         if: steps.pick.outputs.id != ''
         run: |
           mkdir -p site/v
-          gh release download queue -p "${{ steps.pick.outputs.id }}.mp4" -D site/v
-          gh release download queue -p "${{ steps.pick.outputs.id }}-cover.jpg" -D site/v || echo "no cover: Instagram uses the first frame"
+          gh release download "$REL" -p "${{ steps.pick.outputs.id }}.mp4" -D site/v
+          gh release download "$REL" -p "${{ steps.pick.outputs.id }}-cover.jpg" -D site/v || echo "no cover: Instagram uses the first frame"
           python3 pipeline.py posting video
           echo '<!doctype html><title>Reel Studio</title><p>Reel hosting for Reel Studio</p>' > site/index.html
 
@@ -151,10 +171,19 @@ jobs:
       - name: Post to Instagram
         if: steps.pick.outputs.id != '' && !inputs.dry_run
         env:
-          IG_USER_ID: ${{ secrets.IG_USER_ID }}
-          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          TS_USER: ${{ secrets.IG_USER_ID }}
+          TS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          YT_USER: ${{ secrets.IG_USER_ID_YOURTURN }}
+          YT_TOKEN: ${{ secrets.IG_ACCESS_TOKEN_YOURTURN }}
           SLOT: ${{ inputs.slot }}
-        run: python3 pipeline.py post "${{ steps.pick.outputs.id }}" --url "$VIDEO_URL" ${COVER_URL:+--cover-url "$COVER_URL"} ${SLOT:+--slot "$SLOT"}
+        run: |
+          # each page posts only with its own account: never fall back to another page's token
+          if [ "$RS_PAGE" = yourturn ]; then export IG_USER_ID="$YT_USER" IG_ACCESS_TOKEN="$YT_TOKEN"; else export IG_USER_ID="$TS_USER" IG_ACCESS_TOKEN="$TS_TOKEN"; fi
+          if [ -z "$IG_USER_ID" ] || [ -z "$IG_ACCESS_TOKEN" ]; then
+            python3 pipeline.py posting failed --error "Instagram is not connected for this page yet"
+            echo "::error::Instagram is not connected for page $RS_PAGE"; exit 1
+          fi
+          python3 pipeline.py post "${{ steps.pick.outputs.id }}" --url "$VIDEO_URL" ${COVER_URL:+--cover-url "$COVER_URL"} ${SLOT:+--slot "$SLOT"}
 
       - name: Tell the panel it failed
         if: failure() && steps.pick.outputs.id != ''
@@ -179,20 +208,21 @@ jobs:
           python3 - > /tmp/done.txt <<'EOF'
           import json
           from datetime import datetime, timedelta, timezone
-          q = json.load(open("state/queue.json"))
+          import os
+          q = json.load(open(os.environ["Q"]))
           old = (datetime.now(timezone.utc) - timedelta(days=3)).isoformat()
           for i in q["items"]:
               if i["status"] == "rejected" or (i["status"] == "posted" and (not i.get("manual") or i.get("posted", "") < old)):
                   print(i["id"])
           EOF
-          have=$(gh release view queue --json assets -q '.assets[].name')
+          have=$(gh release view "$REL" --json assets -q '.assets[].name')
           for id in $(cat /tmp/done.txt); do
-            if echo "$have" | grep -qx "$id.mp4"; then gh release delete-asset queue "$id.mp4" -y || true; fi
-            if echo "$have" | grep -qx "$id-cover.jpg"; then gh release delete-asset queue "$id-cover.jpg" -y || true; fi
+            if echo "$have" | grep -qx "$id.mp4"; then gh release delete-asset "$REL" "$id.mp4" -y || true; fi
+            if echo "$have" | grep -qx "$id-cover.jpg"; then gh release delete-asset "$REL" "$id-cover.jpg" -y || true; fi
           done
           git config user.name "reel-studio-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add state/queue.json
+          git add "$Q"
           git diff --cached --quiet && exit 0
           if [ "${{ job.status }}" = "success" ]; then msg="Posted"; else msg="Posting failed for"; fi
           git commit -m "$msg ${{ steps.pick.outputs.id }}"

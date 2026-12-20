@@ -1,11 +1,11 @@
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
-import { BookOpen, CircleDot, HandHeart, Puzzle, ScrollText, Sparkle } from 'lucide-react';
+import { BellRing, BookOpen, CircleDot, HandHeart, Puzzle, ScrollText, Sparkle } from 'lucide-react';
 import { api, type Action, type Kind, type PanelState, type Reel, type Status } from './api';
 import { useToast } from './toast';
 import { Badge } from './ui';
 
 /** A "Generate reels" run is queued or working: the panel then refreshes every 5 s to show its progress. */
-export const makingRun = (s?: PanelState) => s?.runs.find((r) => r.name === 'Generate reels' && r.status !== 'completed') ?? null;
+export const makingRun = (s?: PanelState) => s?.runs.find((r) => r.name.startsWith('Generate reels') && r.status !== 'completed') ?? null;
 /** A posting run that is queued or working (a slot, or "Publish now"). */
 export const postingRun = (s?: PanelState) => s?.runs.find((r) => r.name === 'Post next reel' && r.status !== 'completed') ?? null;
 export const useAppState = () =>
@@ -63,6 +63,7 @@ export const KIND: Record<Kind, { label: string; tone: 'green' | 'violet' | 'ora
   tasbih: { label: 'Tasbih', tone: 'violet', icon: CircleDot },
   quiz: { label: 'Quiz', tone: 'red', icon: Puzzle },
   story: { label: 'Story', tone: 'amber', icon: ScrollText },
+  yourturn: { label: 'YourTurn', tone: 'orange', icon: BellRing },
 };
 
 export function KindBadge({ kind }: { kind: Kind }) {

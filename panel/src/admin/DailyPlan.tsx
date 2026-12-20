@@ -1,5 +1,5 @@
 import { Bot, CalendarHeart, Sparkles } from 'lucide-react';
-import { MAKE_TIME, REVIEW_TIME, SLOTS } from './api';
+import { MAKE_TIME, PAGE, REVIEW_TIME, SLOTS } from './api';
 import { KindBadge } from './hooks';
 
 /** The whole day in one list (Tunisia time): making, Claude's check, the 5 posts, and Friday's extra. */
@@ -11,7 +11,7 @@ export function DailyPlan({ bufferDays }: { bufferDays: number }) {
       <li className={row}>
         <span className={time}>{MAKE_TIME}</span>
         <Sparkles className="h-4 w-4 shrink-0 text-accent" aria-hidden="true" />
-        <span className="text-ink-soft">New reels are made on GitHub, so each type has {bufferDays} days ready</span>
+        <span className="text-ink-soft">{PAGE.id === 'yourturn' ? `New reels are made on GitHub from the content bank, so ${bufferDays} are always ready` : `New reels are made on GitHub, so each type has ${bufferDays} days ready`}</span>
       </li>
       <li className={row}>
         <span className={time}>{REVIEW_TIME}</span>
@@ -28,15 +28,16 @@ export function DailyPlan({ bufferDays }: { bufferDays: number }) {
             {s.kind === 'asma' && 'The next of the 99 Names, with an ayah'}
             {s.kind === 'tasbih' && '33 counts with the Kaaba'}
             {s.kind === 'quiz' && '“Guess the surah”, 5 questions'}
+            {s.kind === 'yourturn' && 'One reel a day for restaurants: German voice-over, captions in German, English and Arabic'}
             {s.kind === 'story' && 'Mon, Wed, Sat: the next part of the Stories of the Prophets (made by hand, approved by you)'}
           </span>
         </li>
       ))}
-      <li className={row}>
+      {PAGE.id === 'tilawah' && <li className={row}>
         <span className={time}>Fri</span>
         <CalendarHeart className="h-4 w-4 shrink-0 text-accent" aria-hidden="true" />
         <span className="text-ink-soft">Also Surah Al-Kahf at 14:00 (part 1) and 14:10 (part 2)</span>
-      </li>
+      </li>}
     </ul>
   );
 }

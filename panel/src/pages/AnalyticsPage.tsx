@@ -3,14 +3,14 @@ import { useNavigate } from 'react-router-dom';
 import { useQuery } from '@tanstack/react-query';
 import { ArrowDownRight, ArrowUpRight, Bookmark, Eye, Heart, MessageCircle, Radar, RefreshCw, Share2, Trophy, Users } from 'lucide-react';
 import { cn } from '../admin/cn';
-import { api, type DayStats, type Kind, type MediaStats, type Reel } from '../admin/api';
+import { api, PAGE, tzMs, type DayStats, type Kind, type MediaStats, type Reel } from '../admin/api';
 import { AreaChart } from '../admin/charts';
 import { KIND, KindBadge, Thumb, useAppState, useInstagram } from '../admin/hooks';
 import { Empty, INPUT, int, PageHeader, Panel, SELECT, Skeleton } from '../admin/ui';
 
 type Metric = 'followers' | 'views' | 'reach' | 'likes' | 'shares' | 'saves' | 'comments';
 const METRICS: { key: Metric; label: string; icon: typeof Eye; hint: string }[] = [
-  { key: 'followers', label: 'Followers', icon: Users, hint: 'People following @tilawah.sakina, at the end of each day' },
+  { key: 'followers', label: 'Followers', icon: Users, hint: `People following @${PAGE.handle}, at the end of each day` },
   { key: 'views', label: 'Views', icon: Eye, hint: 'Times your reels and posts were played or shown' },
   { key: 'reach', label: 'Reach', icon: Radar, hint: 'Different accounts that saw something of yours that day' },
   { key: 'likes', label: 'Likes', icon: Heart, hint: 'Likes on all your posts that day' },
@@ -25,8 +25,8 @@ const TOP: { key: Top; label: string }[] = [
   { key: 'saves', label: 'Saves' }, { key: 'comments', label: 'Comments' }, { key: 'watch', label: 'Watch time' },
 ];
 
-// Tunisia days (UTC+1, no daylight saving)
-const tunisDay = (d: Date) => new Date(d.getTime() + 3600_000).toISOString().slice(0, 10);
+// days on the page's clock (Tunisia: UTC+1 all year; Berlin: +1 / +2 in summer)
+const tunisDay = (d: Date) => new Date(d.getTime() + tzMs(d)).toISOString().slice(0, 10);
 const addDays = (day: string, n: number) => new Date(Date.parse(`${day}T12:00:00Z`) + n * 86400_000).toISOString().slice(0, 10);
 const span = (from: string, to: string) => {
   const out: string[] = [];
@@ -90,7 +90,7 @@ export default function AnalyticsPage() {
 
   return (
     <div className="flex flex-col gap-4">
-      <PageHeader title="Analytics" text="How @tilawah.sakina grows: the account day by day, the best reels and what works."
+      <PageHeader title="Analytics" text={`How @${PAGE.handle} grows: the account day by day, the best reels and what works.`}
         actions={
           <div className="flex flex-wrap items-center gap-2">
             <div className="flex rounded-lg border border-paper-line bg-paper p-0.5" role="tablist" aria-label="Period">
@@ -146,7 +146,7 @@ export default function AnalyticsPage() {
         <div className="p-4">
           <div className="mb-2 flex flex-wrap items-baseline justify-between gap-2">
             <h2 className="text-sm font-semibold">{METRICS.find((m) => m.key === metric)!.label}{metric === 'followers' ? '' : ' per day'}</h2>
-            <p className="text-xs text-ink-mute">{dayLabel(range.from, long)} – {dayLabel(range.to, long)} · Tunisia time</p>
+            <p className="text-xs text-ink-mute">{dayLabel(range.from, long)} – {dayLabel(range.to, long)} · {PAGE.tzLabel} time</p>
           </div>
           {an.isLoading ? <Skeleton className="h-64" /> : (
             <AreaChart data={chart} label={METRICS.find((m) => m.key === metric)!.label} zero={metric !== 'followers'} format={(v) => compact.format(v)} />
