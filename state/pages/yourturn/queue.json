@@ -26,7 +26,8 @@
       "created": "2026-12-20T00:47:26+00:00",
       "reviewed": "2026-12-20T00:51:29+00:00",
       "posted": "2026-12-20T03:22:20+00:00",
-      "manual": true
+      "manual": true,
+      "lang": "de"
     },
     {
       "id": "20261220-010001-yourturn",
@@ -39,7 +40,7 @@
       "cover": true,
       "duration": 16.5,
       "size_mb": 2.4,
-      "mean_volume_db": -20.2,
+      "mean_volume_db": -20.1,
       "checks": {
         "size_1080x1920": true,
         "video_h264": true,
@@ -52,7 +53,8 @@
       "status": "approved",
       "review": "Checked by Claude (preview sheet) when the page was set up",
       "created": "2026-12-20T00:47:29+00:00",
-      "reviewed": "2026-12-20T00:51:29+00:00"
+      "reviewed": "2026-12-20T00:51:29+00:00",
+      "lang": "de"
     },
     {
       "id": "20261220-010002-yourturn",
@@ -78,7 +80,8 @@
       "status": "approved",
       "review": "Checked by Claude (preview sheet) when the page was set up",
       "created": "2026-12-20T00:47:31+00:00",
-      "reviewed": "2026-12-20T00:51:29+00:00"
+      "reviewed": "2026-12-20T00:51:29+00:00",
+      "lang": "de"
     },
     {
       "id": "20261220-010003-yourturn",
@@ -91,7 +94,7 @@
       "cover": true,
       "duration": 17.4,
       "size_mb": 3.7,
-      "mean_volume_db": -20.2,
+      "mean_volume_db": -20.1,
       "checks": {
         "size_1080x1920": true,
         "video_h264": true,
@@ -104,7 +107,8 @@
       "status": "approved",
       "review": "Checked by Claude (preview sheet) when the page was set up",
       "created": "2026-12-20T00:47:34+00:00",
-      "reviewed": "2026-12-20T00:51:29+00:00"
+      "reviewed": "2026-12-20T00:51:29+00:00",
+      "lang": "de"
     },
     {
       "id": "20261220-010004-yourturn",
@@ -117,7 +121,7 @@
       "cover": true,
       "duration": 14.2,
       "size_mb": 2.2,
-      "mean_volume_db": -19.4,
+      "mean_volume_db": -19.3,
       "checks": {
         "size_1080x1920": true,
         "video_h264": true,
@@ -130,7 +134,8 @@
       "status": "approved",
       "review": "Checked by Claude (preview sheet) when the page was set up",
       "created": "2026-12-20T00:47:37+00:00",
-      "reviewed": "2026-12-20T00:51:30+00:00"
+      "reviewed": "2026-12-20T00:51:30+00:00",
+      "lang": "de"
     },
     {
       "id": "20261220-010005-yourturn",
@@ -142,7 +147,7 @@
       "caption": "Zufriedene Gäste vergessen meistens die Bewertung. ⭐\nYourTurn fragt nach der Abholung nach einer Google-Bewertung – genau dann, wenn das Essen frisch in der Hand ist.\n\n👉 Kostenlos in der Startphase – Link in der Bio\n\n—\nEN: Happy guests rarely leave a review. After pickup, YourTurn asks for a Google review, right when the food is fresh in their hands.\n\nAR: الضيوف الراضون نادرًا ما يتركون تقييمًا. بعد استلام الطلب يطلب YourTurn تقييمًا على Google، في اللحظة المناسبة تمامًا.\n\n#googlebewertungen #gastronomie #restaurant #marketing #imbiss",
       "cover": true,
       "duration": 14.3,
-      "size_mb": 2,
+      "size_mb": 2.0,
       "mean_volume_db": -19.8,
       "checks": {
         "size_1080x1920": true,
@@ -156,7 +161,8 @@
       "status": "approved",
       "review": "Checked by Claude (preview sheet) when the page was set up",
       "created": "2026-12-20T00:47:39+00:00",
-      "reviewed": "2026-12-20T00:51:30+00:00"
+      "reviewed": "2026-12-20T00:51:30+00:00",
+      "lang": "de"
     },
     {
       "id": "20261220-010006-yourturn",
@@ -169,7 +175,7 @@
       "cover": true,
       "duration": 16.1,
       "size_mb": 2.2,
-      "mean_volume_db": -20.2,
+      "mean_volume_db": -20.0,
       "checks": {
         "size_1080x1920": true,
         "video_h264": true,
@@ -182,7 +188,8 @@
       "status": "approved",
       "review": "Checked by Claude (preview sheet) when the page was set up",
       "created": "2026-12-20T00:47:42+00:00",
-      "reviewed": "2026-12-20T00:51:30+00:00"
+      "reviewed": "2026-12-20T00:51:30+00:00",
+      "lang": "de"
     },
     {
       "id": "20261220-010007-yourturn",
@@ -194,8 +201,8 @@
       "caption": "Kein Name, keine Telefonnummer, kein Konto. 🔒\nDeine Gäste scannen nur den QR-Code und geben ihre Bestellnummer ein. So bleibt alles DSGVO-freundlich.\n\n👉 Kostenlos in der Startphase – Link in der Bio\n\n—\nEN: No name, no phone number, no account. Guests just scan the QR code and type their order number, so it stays GDPR-friendly.\n\nAR: بدون اسم، بدون رقم هاتف، بدون حساب. يمسح الضيف رمز QR ويكتب رقم طلبه فقط، فتبقى الخصوصية محفوظة ومتوافقة مع قوانين حماية البيانات.\n\n#dsgvo #datenschutz #gastronomie #imbiss #restaurant",
       "cover": true,
       "duration": 13.2,
-      "size_mb": 2,
-      "mean_volume_db": -19.5,
+      "size_mb": 2.0,
+      "mean_volume_db": -19.1,
       "checks": {
         "size_1080x1920": true,
         "video_h264": true,
@@ -208,7 +215,8 @@
       "status": "approved",
       "review": "Checked by Claude (preview sheet) when the page was set up",
       "created": "2026-12-20T00:47:44+00:00",
-      "reviewed": "2026-12-20T00:51:30+00:00"
+      "reviewed": "2026-12-20T00:51:30+00:00",
+      "lang": "de"
     },
     {
       "id": "20261220-010008-yourturn",
@@ -221,7 +229,7 @@
       "cover": true,
       "duration": 16.6,
       "size_mb": 3.2,
-      "mean_volume_db": -19.9,
+      "mean_volume_db": -19.8,
       "checks": {
         "size_1080x1920": true,
         "video_h264": true,
@@ -234,7 +242,8 @@
       "status": "approved",
       "review": "Checked by Claude (preview sheet) when the page was set up",
       "created": "2026-12-20T00:47:47+00:00",
-      "reviewed": "2026-12-20T00:51:30+00:00"
+      "reviewed": "2026-12-20T00:51:30+00:00",
+      "lang": "de"
     },
     {
       "id": "20261220-010009-yourturn",
@@ -246,8 +255,8 @@
       "caption": "Foodtruck, Markt oder Festival? 🚚\nMit YourTurn brauchst du keine Pager und keine Ladestation – ein Handy fürs Team reicht. Gäste scannen den QR-Code am Truck und werden auf dem eigenen Handy gerufen.\n\n👉 Kostenlos in der Startphase – Link in der Bio\n\n—\nEN: Food truck, market or festival? No pagers and no charging station needed: one phone for your team is enough. Guests scan the QR code at the truck and get called on their own phone.\n\nAR: عربة طعام أو سوق أو مهرجان؟ لا حاجة لأجهزة نداء ولا لمحطة شحن، يكفي هاتف واحد لفريقك. يمسح الضيوف رمز QR عند العربة ويتم نداؤهم على هواتفهم.\n\n#foodtruck #streetfood #gastronomie #festival #imbiss",
       "cover": true,
       "duration": 20.8,
-      "size_mb": 3,
-      "mean_volume_db": -20.9,
+      "size_mb": 3.0,
+      "mean_volume_db": -20.7,
       "checks": {
         "size_1080x1920": true,
         "video_h264": true,
@@ -260,7 +269,8 @@
       "status": "approved",
       "review": "Checked by Claude (preview sheet) when the page was set up",
       "created": "2026-12-20T00:47:51+00:00",
-      "reviewed": "2026-12-20T00:51:30+00:00"
+      "reviewed": "2026-12-20T00:51:30+00:00",
+      "lang": "de"
     },
     {
       "id": "20261220-010010-yourturn",
@@ -273,7 +283,7 @@
       "cover": true,
       "duration": 13.1,
       "size_mb": 1.9,
-      "mean_volume_db": -20.1,
+      "mean_volume_db": -20.0,
       "checks": {
         "size_1080x1920": true,
         "video_h264": true,
@@ -286,7 +296,8 @@
       "status": "approved",
       "review": "Checked by Claude (preview sheet) when the page was set up",
       "created": "2026-12-20T00:47:53+00:00",
-      "reviewed": "2026-12-20T00:51:30+00:00"
+      "reviewed": "2026-12-20T00:51:30+00:00",
+      "lang": "de"
     },
     {
       "id": "20261220-010011-yourturn",
@@ -298,33 +309,7 @@
       "caption": "Deutsch, Englisch, Türkisch und Arabisch 🌍\nYourTurn zeigt die Gästeseite automatisch in der Sprache des Handys – so versteht jeder, wann sein Essen fertig ist.\n\n👉 Kostenlos in der Startphase – Link in der Bio\n\n—\nEN: German, English, Turkish and Arabic: the guest page automatically matches the language of the guest's phone, so everyone knows when their food is ready.\n\nAR: الألمانية والإنجليزية والتركية والعربية: تظهر صفحة الضيف تلقائيًا بلغة هاتفه، فيعرف الجميع متى يصبح طعامهم جاهزًا.\n\n#gastronomie #imbiss #döner #restaurant #gastro",
       "cover": true,
       "duration": 13.9,
-      "size_mb": 2,
-      "mean_volume_db": -20.5,
-      "checks": {
-        "size_1080x1920": true,
-        "video_h264": true,
-        "audio_aac": true,
-        "length_9_30s": true,
-        "audio_not_silent": true,
-        "file_under_100mb": true,
-        "caption_ok": true
-      },
-      "status": "approved",
-      "review": "Checked by Claude (preview sheet) when the page was set up",
-      "created": "2026-12-20T00:47:55+00:00",
-      "reviewed": "2026-12-20T00:51:30+00:00"
-    },
-    {
-      "id": "20261220-010012-yourturn",
-      "kind": "yourturn",
-      "page": "yourturn",
-      "script": "yt-013",
-      "title": "Für Cafés & Bäckereien",
-      "series": "for-business",
-      "caption": "Bestellen, hinsetzen, entspannen. ☕\nMit YourTurn sagt das Handy deiner Gäste Bescheid, sobald der Kaffee oder das Frühstück fertig ist – mit dem Logo und den Farben deines Cafés.\n\n👉 Kostenlos in der Startphase – Link in der Bio\n\n—\nEN: Order, sit down, relax. With YourTurn your guests' phone tells them when the coffee or breakfast is ready, with your café's logo and colours.\n\nAR: اطلب، اجلس، استرخِ. مع YourTurn يُخبر الهاتف ضيوفك عندما تصبح القهوة أو الفطور جاهزًا، مع شعار مقهاك وألوانه.\n\n#café #bäckerei #kaffee #gastronomie #frühstück",
-      "cover": true,
-      "duration": 17.3,
-      "size_mb": 3.7,
+      "size_mb": 2.0,
       "mean_volume_db": -20.4,
       "checks": {
         "size_1080x1920": true,
@@ -337,98 +322,21 @@
       },
       "status": "approved",
       "review": "Checked by Claude (preview sheet) when the page was set up",
-      "created": "2026-12-20T00:47:58+00:00",
-      "reviewed": "2026-12-20T00:51:30+00:00"
+      "created": "2026-12-20T00:47:55+00:00",
+      "reviewed": "2026-12-20T00:51:30+00:00",
+      "lang": "de"
     },
     {
-      "id": "20261220-010013-yourturn",
+      "id": "20261220-010012-yourturn",
       "kind": "yourturn",
       "page": "yourturn",
-      "script": "yt-014",
-      "title": "Deine Zahlen auf einen Blick",
-      "series": "feature",
-      "caption": "Bestellungen, Wartezeit, Stoßzeiten – auf einen Blick. 📊\nYourTurn zeigt dir, wann bei dir am meisten los ist und was deine Stempelkarte bringt.\n\n👉 Kostenlos in der Startphase – Link in der Bio\n\n—\nEN: Orders, waiting time and rush hours at a glance. YourTurn shows when you are busiest and what your stamp card brings in.\n\nAR: الطلبات ووقت الانتظار وأوقات الذروة في لمحة واحدة. يُظهر لك YourTurn متى يكون محلّك في أشد أوقاته ازدحامًا وما الذي تحققه بطاقة الأختام.\n\n#gastronomie #restaurantbesitzer #imbiss #gastro #selbstständig",
+      "script": "yt-013",
+      "title": "Für Cafés & Bäckereien",
+      "series": "for-business",
+      "caption": "Bestellen, hinsetzen, entspannen. ☕\nMit YourTurn sagt das Handy deiner Gäste Bescheid, sobald der Kaffee oder das Frühstück fertig ist – mit dem Logo und den Farben deines Cafés.\n\n👉 Kostenlos in der Startphase – Link in der Bio\n\n—\nEN: Order, sit down, relax. With YourTurn your guests' phone tells them when the coffee or breakfast is ready, with your café's logo and colours.\n\nAR: اطلب، اجلس، استرخِ. مع YourTurn يُخبر الهاتف ضيوفك عندما تصبح القهوة أو الفطور جاهزًا، مع شعار مقهاك وألوانه.\n\n#café #bäckerei #kaffee #gastronomie #frühstück",
       "cover": true,
-      "duration": 13.9,
-      "size_mb": 2,
-      "mean_volume_db": -21.2,
-      "checks": {
-        "size_1080x1920": true,
-        "video_h264": true,
-        "audio_aac": true,
-        "length_9_30s": true,
-        "audio_not_silent": true,
-        "file_under_100mb": true,
-        "caption_ok": true
-      },
-      "status": "approved",
-      "review": "Checked by Claude (preview sheet) when the page was set up",
-      "created": "2026-12-20T00:48:01+00:00",
-      "reviewed": "2026-12-20T00:51:30+00:00"
-    },
-    {
-      "id": "20261220-010014-yourturn",
-      "kind": "yourturn",
-      "page": "yourturn",
-      "script": "yt-015",
-      "title": "Speisekarte per QR-Code",
-      "series": "feature",
-      "caption": "Deine Speisekarte direkt auf dem Handy deiner Gäste. 📋\nPDF hochladen oder Link zu deiner Online-Karte – Gäste öffnen sie auf derselben Seite, auf der sie auf ihr Essen warten.\n\n👉 Kostenlos in der Startphase – Link in der Bio\n\n—\nEN: Your menu right on your guests' phones. Upload a PDF or link your online menu; guests open it on the same page where they wait for their food.\n\nAR: قائمة طعامك مباشرة على هواتف ضيوفك. ارفع ملف PDF أو أضف رابط قائمتك الإلكترونية، ويفتحها الضيوف في نفس الصفحة التي ينتظرون فيها طلبهم.\n\n#speisekarte #gastronomie #burger #imbiss #restaurant",
-      "cover": true,
-      "duration": 16.6,
-      "size_mb": 2.1,
-      "mean_volume_db": -20.3,
-      "checks": {
-        "size_1080x1920": true,
-        "video_h264": true,
-        "audio_aac": true,
-        "length_9_30s": true,
-        "audio_not_silent": true,
-        "file_under_100mb": true,
-        "caption_ok": true
-      },
-      "status": "approved",
-      "review": "Checked by Claude (preview sheet) when the page was set up",
-      "created": "2026-12-20T00:48:03+00:00",
-      "reviewed": "2026-12-20T00:51:30+00:00"
-    },
-    {
-      "id": "20261220-010015-yourturn",
-      "kind": "yourturn",
-      "page": "yourturn",
-      "script": "yt-016",
-      "title": "2 Sekunden pro Bestellung",
-      "series": "fact",
-      "caption": "2 Sekunden pro Bestellung. ⏱️\nDein Team tippt nur die Bon-Nummer ein – den Rest macht YourTurn. In Minuten eingerichtet, kein Vertrag.\n\n👉 Kostenlos in der Startphase – Link in der Bio\n\n—\nEN: Two seconds per order: your team just types the receipt number and YourTurn does the rest. Set up in minutes, no contract.\n\nAR: ثانيتان لكل طلب: يكتب فريقك رقم الطلب فقط ويتولى YourTurn الباقي. يُجهَّز في دقائق، وبدون عقد.\n\n#gastronomie #imbiss #gastro #restaurantbesitzer #digitalisierung",
-      "cover": true,
-      "duration": 19.6,
-      "size_mb": 3,
-      "mean_volume_db": -20.9,
-      "checks": {
-        "size_1080x1920": true,
-        "video_h264": true,
-        "audio_aac": true,
-        "length_9_30s": true,
-        "audio_not_silent": true,
-        "file_under_100mb": true,
-        "caption_ok": true
-      },
-      "status": "approved",
-      "review": "Checked by Claude (preview sheet) when the page was set up",
-      "created": "2026-12-20T00:48:06+00:00",
-      "reviewed": "2026-12-20T00:51:30+00:00"
-    },
-    {
-      "id": "20261220-010016-yourturn",
-      "kind": "yourturn",
-      "page": "yourturn",
-      "script": "yt-017",
-      "title": "Kasse, Küche, Ausgabe – live",
-      "series": "feature",
-      "caption": "Kasse, Küche und Ausgabe sehen dieselben Bestellungen – live. 🔄\nTippt die Küche auf „Fertig“, klingelt sofort das Handy des Gastes. Dafür reicht jedes Handy, Tablet oder ein PC mit Browser.\n\n👉 Kostenlos in der Startphase – Link in der Bio\n\n—\nEN: Till, kitchen and pickup see the same orders, live. When the kitchen taps \"Ready\", the guest's phone rings right away. Any phone, tablet or PC with a browser will do.\n\nAR: الكاشير والمطبخ ونقطة الاستلام يرون نفس الطلبات مباشرةً. عندما ينقر المطبخ على «جاهز» يرنّ هاتف الضيف فورًا. يكفي أي هاتف أو جهاز لوحي أو حاسوب فيه متصفح.\n\n#gastronomie #küche #imbiss #restaurant #digitalisierung",
-      "cover": true,
-      "duration": 18,
-      "size_mb": 3.8,
+      "duration": 17.3,
+      "size_mb": 3.7,
       "mean_volume_db": -20.2,
       "checks": {
         "size_1080x1920": true,
@@ -441,8 +349,117 @@
       },
       "status": "approved",
       "review": "Checked by Claude (preview sheet) when the page was set up",
+      "created": "2026-12-20T00:47:58+00:00",
+      "reviewed": "2026-12-20T00:51:30+00:00",
+      "lang": "de"
+    },
+    {
+      "id": "20261220-010013-yourturn",
+      "kind": "yourturn",
+      "page": "yourturn",
+      "script": "yt-014",
+      "title": "Deine Zahlen auf einen Blick",
+      "series": "feature",
+      "caption": "Bestellungen, Wartezeit, Stoßzeiten – auf einen Blick. 📊\nYourTurn zeigt dir, wann bei dir am meisten los ist und was deine Stempelkarte bringt.\n\n👉 Kostenlos in der Startphase – Link in der Bio\n\n—\nEN: Orders, waiting time and rush hours at a glance. YourTurn shows when you are busiest and what your stamp card brings in.\n\nAR: الطلبات ووقت الانتظار وأوقات الذروة في لمحة واحدة. يُظهر لك YourTurn متى يكون محلّك في أشد أوقاته ازدحامًا وما الذي تحققه بطاقة الأختام.\n\n#gastronomie #restaurantbesitzer #imbiss #gastro #selbstständig",
+      "cover": true,
+      "duration": 13.9,
+      "size_mb": 2.0,
+      "mean_volume_db": -20.9,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_9_30s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true,
+        "caption_ok": true
+      },
+      "status": "approved",
+      "review": "Checked by Claude (preview sheet) when the page was set up",
+      "created": "2026-12-20T00:48:01+00:00",
+      "reviewed": "2026-12-20T00:51:30+00:00",
+      "lang": "de"
+    },
+    {
+      "id": "20261220-010014-yourturn",
+      "kind": "yourturn",
+      "page": "yourturn",
+      "script": "yt-015",
+      "title": "Speisekarte per QR-Code",
+      "series": "feature",
+      "caption": "Deine Speisekarte direkt auf dem Handy deiner Gäste. 📋\nPDF hochladen oder Link zu deiner Online-Karte – Gäste öffnen sie auf derselben Seite, auf der sie auf ihr Essen warten.\n\n👉 Kostenlos in der Startphase – Link in der Bio\n\n—\nEN: Your menu right on your guests' phones. Upload a PDF or link your online menu; guests open it on the same page where they wait for their food.\n\nAR: قائمة طعامك مباشرة على هواتف ضيوفك. ارفع ملف PDF أو أضف رابط قائمتك الإلكترونية، ويفتحها الضيوف في نفس الصفحة التي ينتظرون فيها طلبهم.\n\n#speisekarte #gastronomie #burger #imbiss #restaurant",
+      "cover": true,
+      "duration": 16.6,
+      "size_mb": 2.1,
+      "mean_volume_db": -20.0,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_9_30s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true,
+        "caption_ok": true
+      },
+      "status": "approved",
+      "review": "Checked by Claude (preview sheet) when the page was set up",
+      "created": "2026-12-20T00:48:03+00:00",
+      "reviewed": "2026-12-20T00:51:30+00:00",
+      "lang": "de"
+    },
+    {
+      "id": "20261220-010015-yourturn",
+      "kind": "yourturn",
+      "page": "yourturn",
+      "script": "yt-016",
+      "title": "2 Sekunden pro Bestellung",
+      "series": "fact",
+      "caption": "2 Sekunden pro Bestellung. ⏱️\nDein Team tippt nur die Bon-Nummer ein – den Rest macht YourTurn. In Minuten eingerichtet, kein Vertrag.\n\n👉 Kostenlos in der Startphase – Link in der Bio\n\n—\nEN: Two seconds per order: your team just types the receipt number and YourTurn does the rest. Set up in minutes, no contract.\n\nAR: ثانيتان لكل طلب: يكتب فريقك رقم الطلب فقط ويتولى YourTurn الباقي. يُجهَّز في دقائق، وبدون عقد.\n\n#gastronomie #imbiss #gastro #restaurantbesitzer #digitalisierung",
+      "cover": true,
+      "duration": 19.6,
+      "size_mb": 3.0,
+      "mean_volume_db": -20.7,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_9_30s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true,
+        "caption_ok": true
+      },
+      "status": "approved",
+      "review": "Checked by Claude (preview sheet) when the page was set up",
+      "created": "2026-12-20T00:48:06+00:00",
+      "reviewed": "2026-12-20T00:51:30+00:00",
+      "lang": "de"
+    },
+    {
+      "id": "20261220-010016-yourturn",
+      "kind": "yourturn",
+      "page": "yourturn",
+      "script": "yt-017",
+      "title": "Kasse, Küche, Ausgabe – live",
+      "series": "feature",
+      "caption": "Kasse, Küche und Ausgabe sehen dieselben Bestellungen – live. 🔄\nTippt die Küche auf „Fertig“, klingelt sofort das Handy des Gastes. Dafür reicht jedes Handy, Tablet oder ein PC mit Browser.\n\n👉 Kostenlos in der Startphase – Link in der Bio\n\n—\nEN: Till, kitchen and pickup see the same orders, live. When the kitchen taps \"Ready\", the guest's phone rings right away. Any phone, tablet or PC with a browser will do.\n\nAR: الكاشير والمطبخ ونقطة الاستلام يرون نفس الطلبات مباشرةً. عندما ينقر المطبخ على «جاهز» يرنّ هاتف الضيف فورًا. يكفي أي هاتف أو جهاز لوحي أو حاسوب فيه متصفح.\n\n#gastronomie #küche #imbiss #restaurant #digitalisierung",
+      "cover": true,
+      "duration": 18.0,
+      "size_mb": 3.8,
+      "mean_volume_db": -20.1,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_9_30s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true,
+        "caption_ok": true
+      },
+      "status": "approved",
+      "review": "Checked by Claude (preview sheet) when the page was set up",
       "created": "2026-12-20T00:48:10+00:00",
-      "reviewed": "2026-12-20T00:51:30+00:00"
+      "reviewed": "2026-12-20T00:51:30+00:00",
+      "lang": "de"
     },
     {
       "id": "20261220-010017-yourturn",
@@ -455,7 +472,7 @@
       "cover": true,
       "duration": 17.2,
       "size_mb": 2.6,
-      "mean_volume_db": -20.6,
+      "mean_volume_db": -20.2,
       "checks": {
         "size_1080x1920": true,
         "video_h264": true,
@@ -468,7 +485,8 @@
       "status": "approved",
       "review": "Checked by Claude (preview sheet) when the page was set up",
       "created": "2026-12-20T00:48:12+00:00",
-      "reviewed": "2026-12-20T00:51:31+00:00"
+      "reviewed": "2026-12-20T00:51:31+00:00",
+      "lang": "de"
     },
     {
       "id": "20261220-010018-yourturn",
@@ -481,7 +499,7 @@
       "cover": true,
       "duration": 17.1,
       "size_mb": 3.8,
-      "mean_volume_db": -20.8,
+      "mean_volume_db": -20.9,
       "checks": {
         "size_1080x1920": true,
         "video_h264": true,
@@ -494,7 +512,8 @@
       "status": "approved",
       "review": "Checked by Claude (preview sheet) when the page was set up",
       "created": "2026-12-20T00:48:15+00:00",
-      "reviewed": "2026-12-20T00:51:31+00:00"
+      "reviewed": "2026-12-20T00:51:31+00:00",
+      "lang": "de"
     },
     {
       "id": "20261220-010019-yourturn",
@@ -520,7 +539,8 @@
       "status": "approved",
       "review": "Checked by Claude (preview sheet) when the page was set up",
       "created": "2026-12-20T00:48:19+00:00",
-      "reviewed": "2026-12-20T00:51:31+00:00"
+      "reviewed": "2026-12-20T00:51:31+00:00",
+      "lang": "de"
     },
     {
       "id": "20261220-010020-yourturn",
@@ -533,32 +553,6 @@
       "cover": true,
       "duration": 20.1,
       "size_mb": 4.3,
-      "mean_volume_db": -20.3,
-      "checks": {
-        "size_1080x1920": true,
-        "video_h264": true,
-        "audio_aac": true,
-        "length_9_30s": true,
-        "audio_not_silent": true,
-        "file_under_100mb": true,
-        "caption_ok": true
-      },
-      "status": "approved",
-      "review": "Checked by Claude (preview sheet) when the page was set up",
-      "created": "2026-12-20T00:48:22+00:00",
-      "reviewed": "2026-12-20T00:51:31+00:00"
-    },
-    {
-      "id": "20261220-010021-yourturn",
-      "kind": "yourturn",
-      "page": "yourturn",
-      "script": "yt-022",
-      "title": "Für Bubble Tea",
-      "series": "for-business",
-      "caption": "Nach der Schule ist die Theke voll? 🧋\nMit YourTurn warten deine Gäste draußen – ihr Handy sagt Bescheid, sobald der Bubble Tea fertig ist. Auf Deutsch, Englisch, Türkisch oder Arabisch.\n\n👉 Kostenlos in der Startphase – Link in der Bio\n\n—\nEN: A full counter after school? With YourTurn guests wait outside and their phone tells them when the bubble tea is ready, in German, English, Turkish or Arabic.\n\nAR: الكاونتر ممتلئ بعد المدرسة؟ مع YourTurn ينتظر الضيوف في الخارج ويُخبرهم الهاتف عندما يجهز البابل تي، بالألمانية أو الإنجليزية أو التركية أو العربية.\n\n#bubbletea #gastronomie #café #imbiss #streetfood",
-      "cover": true,
-      "duration": 20.1,
-      "size_mb": 4.1,
       "mean_volume_db": -20.2,
       "checks": {
         "size_1080x1920": true,
@@ -571,8 +565,36 @@
       },
       "status": "approved",
       "review": "Checked by Claude (preview sheet) when the page was set up",
+      "created": "2026-12-20T00:48:22+00:00",
+      "reviewed": "2026-12-20T00:51:31+00:00",
+      "lang": "de"
+    },
+    {
+      "id": "20261220-010021-yourturn",
+      "kind": "yourturn",
+      "page": "yourturn",
+      "script": "yt-022",
+      "title": "Für Bubble Tea",
+      "series": "for-business",
+      "caption": "Nach der Schule ist die Theke voll? 🧋\nMit YourTurn warten deine Gäste draußen – ihr Handy sagt Bescheid, sobald der Bubble Tea fertig ist. Auf Deutsch, Englisch, Türkisch oder Arabisch.\n\n👉 Kostenlos in der Startphase – Link in der Bio\n\n—\nEN: A full counter after school? With YourTurn guests wait outside and their phone tells them when the bubble tea is ready, in German, English, Turkish or Arabic.\n\nAR: الكاونتر ممتلئ بعد المدرسة؟ مع YourTurn ينتظر الضيوف في الخارج ويُخبرهم الهاتف عندما يجهز البابل تي، بالألمانية أو الإنجليزية أو التركية أو العربية.\n\n#bubbletea #gastronomie #café #imbiss #streetfood",
+      "cover": true,
+      "duration": 20.1,
+      "size_mb": 4.1,
+      "mean_volume_db": -20.1,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_9_30s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true,
+        "caption_ok": true
+      },
+      "status": "approved",
+      "review": "Checked by Claude (preview sheet) when the page was set up",
       "created": "2026-12-20T00:48:26+00:00",
-      "reviewed": "2026-12-20T00:51:31+00:00"
+      "reviewed": "2026-12-20T00:51:31+00:00",
+      "lang": "de"
     },
     {
       "id": "20261220-010022-yourturn",
@@ -585,7 +607,7 @@
       "cover": true,
       "duration": 16.4,
       "size_mb": 3.4,
-      "mean_volume_db": -20.3,
+      "mean_volume_db": -19.9,
       "checks": {
         "size_1080x1920": true,
         "video_h264": true,
@@ -598,7 +620,8 @@
       "status": "approved",
       "review": "Checked by Claude (preview sheet) when the page was set up",
       "created": "2026-12-20T00:48:28+00:00",
-      "reviewed": "2026-12-20T00:51:31+00:00"
+      "reviewed": "2026-12-20T00:51:31+00:00",
+      "lang": "de"
     },
     {
       "id": "20261220-010023-yourturn",
@@ -611,7 +634,7 @@
       "cover": true,
       "duration": 19.2,
       "size_mb": 4.2,
-      "mean_volume_db": -20,
+      "mean_volume_db": -19.9,
       "checks": {
         "size_1080x1920": true,
         "video_h264": true,
@@ -624,7 +647,440 @@
       "status": "approved",
       "review": "Checked by Claude (preview sheet) when the page was set up",
       "created": "2026-12-20T00:48:32+00:00",
-      "reviewed": "2026-12-20T00:51:31+00:00"
+      "reviewed": "2026-12-20T00:51:31+00:00",
+      "lang": "de"
+    },
+    {
+      "id": "20261220-010024-yourturn",
+      "kind": "yourturn",
+      "page": "yourturn",
+      "script": "yt-025",
+      "title": "لأصحاب محلات الشاورما",
+      "series": "for-business",
+      "lang": "ar",
+      "caption": "وقت الذروة، الكاونتر ممتلئ والجميع يسأل: «طلبي جاهز؟» 🌯\nمع YourTurn يجلس ضيفك مرتاحًا ويرنّ هاتفه عندما يجهز طلبه. بدون تطبيق، بدون أجهزة نداء، وبدون بيانات شخصية.\n\n👆 مجاني خلال مرحلة الإطلاق – الرابط في البايو\n\n—\nDE: Mittags ist die Theke voll und jeder fragt: „Ist meins fertig?“ 🌯 Mit YourTurn klingelt das Handy deiner Gäste, sobald die Bestellung fertig ist. Ohne App, ohne Pager.\n\nEN: Lunch rush, a full counter, and everyone asks \"is mine ready?\" 🌯 With YourTurn your guests' phone rings when the order is ready. No app, no pagers.\n\n#شاورما #مطاعم_ألمانيا #أصحاب_المطاعم #döner #gastronomie",
+      "cover": true,
+      "duration": 22.2,
+      "size_mb": 4.0,
+      "mean_volume_db": -20.0,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_9_30s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true,
+        "caption_ok": true
+      },
+      "status": "approved",
+      "review": "Checked by Claude (preview sheet): new Arabic reel",
+      "created": "2026-12-20T04:02:41+00:00",
+      "reviewed": "2026-12-20T04:02:41+00:00"
+    },
+    {
+      "id": "20261220-010025-yourturn",
+      "kind": "yourturn",
+      "page": "yourturn",
+      "script": "yt-026",
+      "title": "وداعًا لأجهزة النداء",
+      "series": "pager-vs-phone",
+      "lang": "ar",
+      "caption": "أجهزة النداء تضيع وتفرغ بطارياتها، وثمن الجديد منها يبدأ من نحو 300 يورو. 📟\nمع YourTurn يرنّ هاتف الضيف نفسه عندما يجهز الطلب. اكتب الرقم، الضيف يمسح رمز QR، وانتهى.\n\n👆 مجاني خلال مرحلة الإطلاق – الرابط في البايو\n\n—\nDE: Pager gehen verloren, Akkus sind leer – und neue kosten ab ca. 300 €. 📟 Mit YourTurn klingelt das eigene Handy deiner Gäste. Ohne App, ohne Hardware.\n\nEN: Pagers get lost, batteries die, and new ones cost from about €300. 📟 With YourTurn your guests' own phone rings. No app, no hardware.\n\n#مطاعم #أصحاب_المطاعم #مطاعم_ألمانيا #gastronomie #restaurant",
+      "cover": true,
+      "duration": 27.3,
+      "size_mb": 5.1,
+      "mean_volume_db": -20.5,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_9_30s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true,
+        "caption_ok": true
+      },
+      "status": "approved",
+      "review": "Checked by Claude (preview sheet): new Arabic reel",
+      "created": "2026-12-20T04:02:48+00:00",
+      "reviewed": "2026-12-20T04:02:48+00:00"
+    },
+    {
+      "id": "20261220-010026-yourturn",
+      "kind": "yourturn",
+      "page": "yourturn",
+      "script": "yt-027",
+      "title": "أجهزة النداء مقابل YourTurn",
+      "series": "compare",
+      "lang": "ar",
+      "caption": "أجهزة النداء مقابل YourTurn ⚖️\nلا شراء، لا شحن، لا أجهزة تضيع – ويمكن لضيوفك الجلوس في الخارج. ينقر الضيف «استلمت» وانتهى الأمر.\n\n👆 مجاني خلال مرحلة الإطلاق – الرابط في البايو\n\n—\nDE: Pager vs. YourTurn: keine Anschaffung, nichts zu laden, nichts zu verlieren – und deine Gäste können draußen sitzen.\n\nEN: Pagers vs. YourTurn: nothing to buy, nothing to charge, nothing to lose – and your guests can sit outside.\n\n#مطاعم #أصحاب_المطاعم #مطاعم_ألمانيا #gastronomie #restaurant",
+      "cover": true,
+      "duration": 17.6,
+      "size_mb": 2.8,
+      "mean_volume_db": -20.0,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_9_30s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true,
+        "caption_ok": true
+      },
+      "status": "approved",
+      "review": "Checked by Claude (preview sheet): new Arabic reel",
+      "created": "2026-12-20T04:02:52+00:00",
+      "reviewed": "2026-12-20T04:02:52+00:00"
+    },
+    {
+      "id": "20261220-010027-yourturn",
+      "kind": "yourturn",
+      "page": "yourturn",
+      "script": "yt-028",
+      "title": "ثلاث خطوات فقط",
+      "series": "three-steps",
+      "lang": "ar",
+      "caption": "بهذه البساطة ⚡\n١. يكتب فريقك رقم الطلب\n٢. يمسح الضيف رمز QR عند الكاونتر\n٣. نقرة على «جاهز» – ويرنّ هاتف الضيف\nبدون تطبيق وبدون تسجيل.\n\n👆 مجاني خلال مرحلة الإطلاق – الرابط في البايو\n\n—\nDE: So einfach geht's: Nummer eintippen, Gast scannt, „Fertig!“ – und das Handy klingelt. ⚡\n\nEN: That simple: type the number, guest scans, tap \"Ready\" – and their phone rings. ⚡\n\n#مطاعم #أصحاب_المطاعم #مطاعم_ألمانيا #gastronomie #restaurant",
+      "cover": true,
+      "duration": 19.6,
+      "size_mb": 2.9,
+      "mean_volume_db": -20.2,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_9_30s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true,
+        "caption_ok": true
+      },
+      "status": "approved",
+      "review": "Checked by Claude (preview sheet): new Arabic reel",
+      "created": "2026-12-20T04:02:56+00:00",
+      "reviewed": "2026-12-20T04:02:56+00:00"
+    },
+    {
+      "id": "20261220-010028-yourturn",
+      "kind": "yourturn",
+      "page": "yourturn",
+      "script": "yt-029",
+      "title": "للمخابز ومحلات الحلويات",
+      "series": "for-business",
+      "lang": "ar",
+      "caption": "للمخابز ومحلات الحلويات 🥐\nيصل التنبيه إلى هاتف الزبون عندما يجهز طلبه، وكل طلب يضيف ختمًا على بطاقة الأختام الرقمية. عندما تمتلئ البطاقة: وجبة مجانية. بدون تطبيق وبدون تسجيل.\n\n👆 مجاني خلال مرحلة الإطلاق – الرابط في البايو\n\n—\nDE: Für Bäckereien und Konditoreien 🥐 Das Handy klingelt, wenn die Bestellung fertig ist – und die digitale Stempelkarte bringt Stammgäste zurück.\n\nEN: For bakeries and sweet shops 🥐 The phone rings when the order is ready – and the digital stamp card brings regulars back.\n\n#حلويات #مخبز #مطاعم_ألمانيا #أصحاب_المطاعم #bäckerei",
+      "cover": true,
+      "duration": 22.9,
+      "size_mb": 4.2,
+      "mean_volume_db": -19.9,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_9_30s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true,
+        "caption_ok": true
+      },
+      "status": "approved",
+      "review": "Checked by Claude (preview sheet): new Arabic reel",
+      "created": "2026-12-20T04:03:01+00:00",
+      "reviewed": "2026-12-20T04:03:01+00:00"
+    },
+    {
+      "id": "20261220-010029-yourturn",
+      "kind": "yourturn",
+      "page": "yourturn",
+      "script": "yt-030",
+      "title": "بدون بيانات شخصية",
+      "series": "feature",
+      "lang": "ar",
+      "caption": "لا اسم، لا رقم هاتف، لا حساب. 🔒\nلا يحفظ YourTurn أي بيانات شخصية عن ضيوفك – ويُحذف كل شيء خلال 30 يومًا على الأكثر. مثالي لقوانين حماية البيانات في ألمانيا.\n\n👆 مجاني خلال مرحلة الإطلاق – الرابط في البايو\n\n—\nDE: Kein Name, keine Telefonnummer, kein Konto. 🔒 YourTurn speichert keine persönlichen Daten deiner Gäste – nach spätestens 30 Tagen ist alles gelöscht.\n\nEN: No name, no phone number, no account. 🔒 YourTurn stores no personal data about your guests – everything is deleted after 30 days at the latest.\n\n#مطاعم #أصحاب_المطاعم #مطاعم_ألمانيا #gastronomie #restaurant",
+      "cover": true,
+      "duration": 19.7,
+      "size_mb": 2.6,
+      "mean_volume_db": -20.5,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_9_30s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true,
+        "caption_ok": true
+      },
+      "status": "approved",
+      "review": "Checked by Claude (preview sheet): new Arabic reel",
+      "created": "2026-12-20T04:03:06+00:00",
+      "reviewed": "2026-12-20T04:03:06+00:00"
+    },
+    {
+      "id": "20261220-010030-yourturn",
+      "kind": "yourturn",
+      "page": "yourturn",
+      "script": "yt-031",
+      "title": "أربع لغات",
+      "series": "feature",
+      "lang": "ar",
+      "caption": "الألمانية والإنجليزية والتركية والعربية 🌍\nصفحة الطلب تظهر تلقائيًا بلغة هاتف ضيفك – فيفهم كل ضيف متى يجهز طلبه.\n\n👆 مجاني خلال مرحلة الإطلاق – الرابط في البايو\n\n—\nDE: Deutsch, Englisch, Türkisch und Arabisch – YourTurn passt sich automatisch der Sprache des Handys an. 🌍\n\nEN: German, English, Turkish and Arabic – YourTurn matches your guests' phone language automatically. 🌍\n\n#مطاعم #أصحاب_المطاعم #مطاعم_ألمانيا #gastronomie #restaurant",
+      "cover": true,
+      "duration": 18.1,
+      "size_mb": 2.7,
+      "mean_volume_db": -19.7,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_9_30s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true,
+        "caption_ok": true
+      },
+      "status": "approved",
+      "review": "Checked by Claude (preview sheet): new Arabic reel",
+      "created": "2026-12-20T04:03:11+00:00",
+      "reviewed": "2026-12-20T04:03:11+00:00"
+    },
+    {
+      "id": "20261220-010031-yourturn",
+      "kind": "yourturn",
+      "page": "yourturn",
+      "script": "yt-032",
+      "title": "تقييمات Google أكثر",
+      "series": "feature",
+      "lang": "ar",
+      "caption": "تقييمات 5 نجوم أكثر ⭐\nبعد استلام الطلب يطلب YourTurn من الضيوف الراضين تقييم مطعمك على Google – تلقائيًا.\n\n👆 مجاني خلال مرحلة الإطلاق – الرابط في البايو\n\n—\nDE: Mehr 5-Sterne-Bewertungen: Nach der Abholung bittet YourTurn zufriedene Gäste um eine Google-Bewertung. ⭐\n\nEN: More 5-star reviews: after pickup, YourTurn asks happy guests for a Google review. ⭐\n\n#مطاعم #أصحاب_المطاعم #مطاعم_ألمانيا #gastronomie #restaurant",
+      "cover": true,
+      "duration": 15.1,
+      "size_mb": 2.1,
+      "mean_volume_db": -19.8,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_9_30s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true,
+        "caption_ok": true
+      },
+      "status": "approved",
+      "review": "Checked by Claude (preview sheet): new Arabic reel",
+      "created": "2026-12-20T04:03:15+00:00",
+      "reviewed": "2026-12-20T04:03:15+00:00"
+    },
+    {
+      "id": "20261220-010032-yourturn",
+      "kind": "yourturn",
+      "page": "yourturn",
+      "script": "yt-033",
+      "title": "Still handing out pagers?",
+      "series": "pager-vs-phone",
+      "lang": "en",
+      "caption": "Pagers get lost, batteries die, and new ones cost from about €300. 📟\nWith YourTurn your guests' own phone rings when the food is ready. No app, no hardware, no personal data.\n\n👉 Free during our launch phase – link in bio\n\n—\nDE: Pager gehen verloren, Akkus sind leer – und neue kosten ab ca. 300 €. 📟 Mit YourTurn klingelt das Handy deiner Gäste. Ohne App, ohne Hardware.\n\nAR: أجهزة النداء تضيع وتفرغ بطارياتها، والجديد منها يبدأ من نحو 300 يورو. 📟 مع YourTurn يرنّ هاتف الضيف نفسه. بدون تطبيق وبدون أجهزة.\n\n#restaurantowner #foodbusiness #restaurant #hospitality #smallbusiness",
+      "cover": true,
+      "duration": 14.6,
+      "size_mb": 3.1,
+      "mean_volume_db": -20.3,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_9_30s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true,
+        "caption_ok": true
+      },
+      "status": "approved",
+      "review": "Checked by Claude (preview sheet): new English reel",
+      "created": "2026-12-20T04:03:18+00:00",
+      "reviewed": "2026-12-20T04:03:18+00:00"
+    },
+    {
+      "id": "20261220-010033-yourturn",
+      "kind": "yourturn",
+      "page": "yourturn",
+      "script": "yt-034",
+      "title": "For bubble tea shops",
+      "series": "for-business",
+      "lang": "en",
+      "caption": "Crowded counter at your bubble tea shop? 🧋\nWith YourTurn guests relax, and their phone rings as soon as their drink is ready. No app, no pagers, no names to shout.\n\n👉 Free during our launch phase – link in bio\n\n—\nDE: Volle Theke im Bubble-Tea-Laden? 🧋 Mit YourTurn klingelt das Handy deiner Gäste, sobald ihr Drink fertig ist.\n\nAR: كاونتر مزدحم في محل البابل تي؟ 🧋 مع YourTurn يرنّ هاتف الضيف عندما يجهز مشروبه. بدون تطبيق وبدون أجهزة.\n\n#bubbletea #bobatea #foodbusiness #restaurantowner #smallbusiness",
+      "cover": true,
+      "duration": 14.7,
+      "size_mb": 3.0,
+      "mean_volume_db": -20.0,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_9_30s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true,
+        "caption_ok": true
+      },
+      "status": "approved",
+      "review": "Checked by Claude (preview sheet): new English reel",
+      "created": "2026-12-20T04:03:22+00:00",
+      "reviewed": "2026-12-20T04:03:22+00:00"
+    },
+    {
+      "id": "20261220-010034-yourturn",
+      "kind": "yourturn",
+      "page": "yourturn",
+      "script": "yt-035",
+      "title": "For burger shops",
+      "series": "for-business",
+      "lang": "en",
+      "caption": "For burger shops 🍔\nThe guest's phone rings when the burger is ready – and every order adds a stamp to their digital stamp card. When it's full: 1 free menu. No app, no sign-up.\n\n👉 Free during our launch phase – link in bio\n\n—\nDE: Für Burgerläden 🍔 Das Handy klingelt, wenn der Burger fertig ist – und jede Bestellung gibt automatisch einen Stempel.\n\nAR: لمحلات البرغر 🍔 يرنّ هاتف الضيف عندما يجهز البرغر، وكل طلب يضيف ختمًا على بطاقة الأختام الرقمية.\n\n#burger #burgershop #foodbusiness #restaurantowner #hospitality",
+      "cover": true,
+      "duration": 14.0,
+      "size_mb": 3.2,
+      "mean_volume_db": -20.6,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_9_30s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true,
+        "caption_ok": true
+      },
+      "status": "approved",
+      "review": "Checked by Claude (preview sheet): new English reel",
+      "created": "2026-12-20T04:03:25+00:00",
+      "reviewed": "2026-12-20T04:03:25+00:00"
+    },
+    {
+      "id": "20261220-010035-yourturn",
+      "kind": "yourturn",
+      "page": "yourturn",
+      "script": "yt-036",
+      "title": "For coffee shops",
+      "series": "for-business",
+      "lang": "en",
+      "caption": "No more shouting names across your café ☕\nWith YourTurn your guests' phone rings when their order is ready – on a page with your own logo and colors.\n\n👉 Free during our launch phase – link in bio\n\n—\nDE: Kein Namenrufen mehr im Café ☕ Mit YourTurn klingelt das Handy deiner Gäste – mit deinem Logo und deinen Farben.\n\nAR: لا مزيد من النداء بالأسماء في المقهى ☕ مع YourTurn يرنّ هاتف الضيف – في صفحة تحمل شعارك وألوانك.\n\n#coffeeshop #cafe #foodbusiness #smallbusiness #hospitality",
+      "cover": true,
+      "duration": 13.6,
+      "size_mb": 3.0,
+      "mean_volume_db": -20.2,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_9_30s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true,
+        "caption_ok": true
+      },
+      "status": "approved",
+      "review": "Checked by Claude (preview sheet): new English reel",
+      "created": "2026-12-20T04:03:28+00:00",
+      "reviewed": "2026-12-20T04:03:28+00:00"
+    },
+    {
+      "id": "20261220-010036-yourturn",
+      "kind": "yourturn",
+      "page": "yourturn",
+      "script": "yt-037",
+      "title": "For food courts",
+      "series": "for-business",
+      "lang": "en",
+      "caption": "Food court stall? 🍜\nGuests find a seat anywhere, and their phone rings when the food is ready. Plus a TV that shows live which orders are ready.\n\n👉 Free during our launch phase – link in bio\n\n—\nDE: Food-Court? 🍜 Deine Gäste suchen sich einen Platz – und ihr Handy klingelt, wenn das Essen fertig ist.\n\nAR: قاعة طعام؟ 🍜 يجلس الضيف حيث يشاء، ويرنّ هاتفه عندما يجهز الطعام.\n\n#foodcourt #streetfood #foodbusiness #restaurantowner #hospitality",
+      "cover": true,
+      "duration": 13.7,
+      "size_mb": 3.1,
+      "mean_volume_db": -19.8,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_9_30s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true,
+        "caption_ok": true
+      },
+      "status": "approved",
+      "review": "Checked by Claude (preview sheet): new English reel",
+      "created": "2026-12-20T04:03:32+00:00",
+      "reviewed": "2026-12-20T04:03:32+00:00"
+    },
+    {
+      "id": "20261220-010037-yourturn",
+      "kind": "yourturn",
+      "page": "yourturn",
+      "script": "yt-038",
+      "title": "Pagers vs. YourTurn",
+      "series": "compare",
+      "lang": "en",
+      "caption": "Pagers vs. YourTurn ⚖️\nNothing to buy, nothing to charge, nothing to lose – and your guests can sit outside. They just tap \"Got it\".\n\n👉 Free during our launch phase – link in bio\n\n—\nDE: Pager vs. YourTurn: keine Anschaffung, nichts zu laden, nichts zu verlieren.\n\nAR: أجهزة النداء مقابل YourTurn: لا شراء، لا شحن، لا شيء يضيع.\n\n#restaurantowner #foodbusiness #smallbusiness #hospitality #restaurant",
+      "cover": true,
+      "duration": 11.4,
+      "size_mb": 2.1,
+      "mean_volume_db": -20.2,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_9_30s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true,
+        "caption_ok": true
+      },
+      "status": "approved",
+      "review": "Checked by Claude (preview sheet): new English reel",
+      "created": "2026-12-20T04:03:35+00:00",
+      "reviewed": "2026-12-20T04:03:35+00:00"
+    },
+    {
+      "id": "20261220-010038-yourturn",
+      "kind": "yourturn",
+      "page": "yourturn",
+      "script": "yt-039",
+      "title": "A digital pager in 3 steps",
+      "series": "three-steps",
+      "lang": "en",
+      "caption": "That simple ⚡\n1. Your team types the receipt number\n2. The guest scans the QR code at the counter\n3. One tap on \"Ready\" – their phone rings\nTwo seconds per order.\n\n👉 Free during our launch phase – link in bio\n\n—\nDE: So einfach: Nummer eintippen, Gast scannt, „Fertig!“ – 2 Sekunden pro Bestellung. ⚡\n\nAR: بهذه البساطة: اكتب الرقم، الضيف يمسح، «جاهز!» – ثانيتان لكل طلب. ⚡\n\n#restaurantowner #foodbusiness #smallbusiness #hospitality #restaurant",
+      "cover": true,
+      "duration": 15.5,
+      "size_mb": 2.3,
+      "mean_volume_db": -20.4,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_9_30s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true,
+        "caption_ok": true
+      },
+      "status": "approved",
+      "review": "Checked by Claude (preview sheet): new English reel",
+      "created": "2026-12-20T04:03:40+00:00",
+      "reviewed": "2026-12-20T04:03:40+00:00"
+    },
+    {
+      "id": "20261220-010039-yourturn",
+      "kind": "yourturn",
+      "page": "yourturn",
+      "script": "yt-040",
+      "title": "Try the live demo",
+      "series": "demo",
+      "lang": "en",
+      "caption": "Try it yourself 👀\nThe live demo on yourturnbell.com shows your counter screen and a guest phone side by side. Three steps, ten seconds – that's what your guests will feel.\n\n👉 Free during our launch phase – link in bio\n\n—\nDE: Probier's selbst aus: In der Live-Demo auf yourturnbell.com siehst du in 10 Sekunden, was deine Gäste erleben. 👀\n\nAR: جرّبه بنفسك 👀 العرض المباشر على yourturnbell.com يريك ما سيشعر به ضيوفك خلال عشر ثوانٍ.\n\n#restaurantowner #foodbusiness #smallbusiness #hospitality #restaurant",
+      "cover": true,
+      "duration": 15.3,
+      "size_mb": 3.2,
+      "mean_volume_db": -21.3,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_9_30s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true,
+        "caption_ok": true
+      },
+      "status": "approved",
+      "review": "Checked by Claude (preview sheet): new English reel",
+      "created": "2026-12-20T04:03:44+00:00",
+      "reviewed": "2026-12-20T04:03:44+00:00"
     }
   ],
   "slots": {
