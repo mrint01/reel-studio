@@ -9274,6 +9274,155 @@
       "status": "pending",
       "review": null,
       "created": "2026-12-19T07:39:11+00:00"
+    },
+    {
+      "id": "20261220-024917-ayah",
+      "kind": "ayah",
+      "caption": "[Moses] said, My Lord, expand [i.e., relax] for me my breast [with assurance].\n\nSurah Taha (Ta-Ha) · 20:25-39\nRecited by Mishary Alafasy\n\nListen till the end and share it with someone who needs it today 🤍\n\n#quran #quranrecitation #islam #taha #alafasy",
+      "duration": 86.6,
+      "passage": [
+        20,
+        25
+      ],
+      "ref": "20:25-39",
+      "whole_surah": false,
+      "surah": "Taha",
+      "reciter": "Mishary Alafasy",
+      "title": "Surah Taha 20:25-39 · Mishary Alafasy",
+      "background": "forest sunlight",
+      "cover": true,
+      "size_mb": 66.8,
+      "mean_volume_db": -25.5,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_60_90s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-20T02:49:38+00:00"
+    },
+    {
+      "id": "20261220-025017-dua",
+      "kind": "dua",
+      "caption": "Start your morning with this dhikr 🤍\n\nHow perfect Allah is and I praise Him by the number of His creation and His pleasure, and by the weight of His throne, and the ink of His words.\n\nSay it 3 times.\n\nHisn al-Muslim\n\nSave it and send it to someone you love 🤍\n\n#morningadhkar #adhkar #dua #dhikr #islam",
+      "duration": 53.2,
+      "category": "morning",
+      "dua_id": 94,
+      "source": "Hisn al-Muslim",
+      "title": "Morning adhkar · How perfect Allah is and I praise Him by the…",
+      "cover": true,
+      "size_mb": 2.8,
+      "mean_volume_db": -20.8,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_10_60s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-20T02:50:26+00:00"
+    },
+    {
+      "id": "20261220-025047-asma",
+      "kind": "asma",
+      "caption": "الْحَكَمُ · Al Hakam\nThe Judge\n\nName 28 of 99. Follow so you don't miss the next one 🤍\n\n\"[Say], \"Then is it other than Allāh I should seek as judge while it is He who has revealed to you the Book [i.e., the Qur’ān] explained in detail?\" And those to whom We [previously] gave the Scripture know that it is sent down from your Lord in truth, so never be among the doubters.\" (Al-An'am 6:114)\n\nThe Prophet ﷺ said: Allah has ninety-nine names; whoever learns them will enter Paradise (Bukhari & Muslim).\n\n#asmaulhusna #99namesofallah #allah #islam #quran",
+      "duration": 36.3,
+      "number": 28,
+      "reciter": "Ahmed Al-Ajamy",
+      "title": "Name 28 of 99 · Al Hakam · The Judge",
+      "cover": true,
+      "size_mb": 2.3,
+      "mean_volume_db": -17.9,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_8_75s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-20T02:50:55+00:00"
+    },
+    {
+      "id": "20261220-025137-tasbih",
+      "kind": "tasbih",
+      "caption": "Say it 100 times and your sins are wiped away, even if they are like the foam of the sea (Bukhari). Repeat this 3 times 🤍\n\n33× SubhanAllahi wa bihamdihi. Count along with the beads and send it to someone you love.\n\nComment \"الحمد لله\" when you finish 🤍\n\n#dhikr #subhanallah #tasbih #islam #sunnah",
+      "duration": 60.0,
+      "set": "wabihamdihi",
+      "title": "33× SubhanAllahi wa bihamdihi",
+      "cover": true,
+      "size_mb": 5.0,
+      "mean_volume_db": -40.6,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_60s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-20T02:51:47+00:00"
+    },
+    {
+      "id": "20261220-025248-quiz",
+      "kind": "quiz",
+      "caption": "Guess the surah 🤍 5 questions, level: easy.\n\nListen to the ayah and pick before the timer ends. How many did you get? Comment your score!\n\nAnswers: 1) Al-Qari'ah · 2) Al-Humazah · 3) Al-A'la · 4) Al-Ghashiyah · 5) Al-'Alaq\n\nFollow for a new quiz every night.\n\n#quranquiz #guessthesurah #quran #islamicquiz #islam",
+      "duration": 88.2,
+      "level": "easy",
+      "questions": [
+        [
+          101,
+          5,
+          6
+        ],
+        [
+          104,
+          5,
+          6
+        ],
+        [
+          87,
+          15,
+          16
+        ],
+        [
+          88,
+          23,
+          24
+        ],
+        [
+          96,
+          6,
+          7
+        ]
+      ],
+      "reciter": "Mishary Alafasy",
+      "title": "Guess the surah · easy · Al-Qari'ah, Al-Humazah, Al-A'la, Al-Ghashiyah, Al-'Alaq",
+      "cover": true,
+      "size_mb": 3.0,
+      "mean_volume_db": -21.9,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_50_150s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-20T02:52:59+00:00"
     }
   ],
   "slots": {
@@ -10916,5 +11065,5 @@
       "late_min": 96
     }
   },
-  "last_auto": "2026-12-19"
+  "last_auto": "2026-12-20"
 }
