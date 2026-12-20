@@ -630,9 +630,10 @@
   "slots": {
     "2026-12-18 15:00": {
       "kind": "yourturn",
-      "status": "missed",
+      "status": "resolved",
       "reason": "GitHub never started the posting run (its scheduler skipped it for 3 hours)",
-      "at": "2026-12-18T15:00:00+01:00"
+      "at": "2026-12-18T15:00:00+01:00",
+      "resolved": "2026-12-20T03:22:42.332Z"
     },
     "2026-12-19 15:00": {
       "kind": "yourturn",
