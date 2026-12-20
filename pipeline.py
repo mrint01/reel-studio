@@ -272,7 +272,7 @@ def cmd_generate(args):
         sys.exit("Pillow has no libraqm: Arabic would render broken. Install libraqm (apt install libraqm0).")
 
     q = queue()
-    STAGING.mkdir(exist_ok=True)
+    STAGING.mkdir(parents=True, exist_ok=True)
     if args.auto:
         if not config().get("enabled", True):
             print("automation is OFF, not generating")
@@ -722,7 +722,7 @@ def posting(stage, item_id=None, pct=None, **extra):
             pass
     d.update(stage=stage, pct=pct if pct is not None else POST_STAGES.get(stage, 0), updated=now(),
              finished=stage in ("live", "failed"), **extra)
-    STAGING.mkdir(exist_ok=True)
+    STAGING.mkdir(parents=True, exist_ok=True)
     POSTING.write_text(json.dumps(d, ensure_ascii=False))
     subprocess.run(["gh", "release", "upload", RELEASE_TAG, str(POSTING), "--clobber"], capture_output=True, cwd=HERE)
 
@@ -816,7 +816,7 @@ def cmd_remake(args):
     the new video, previews and cover replace the old files in the release."""
     import covers
     import make_asma
-    STAGING.mkdir(exist_ok=True)
+    STAGING.mkdir(parents=True, exist_ok=True)
     q = queue()
     for rid in args.ids:
         it = find(q, rid)
@@ -847,7 +847,7 @@ def cmd_addstory(args):
     'stories' release (story-<prophet>-<part>.mp4), so the series can be posted again without remaking it."""
     import covers
     import make_story
-    STAGING.mkdir(exist_ok=True)
+    STAGING.mkdir(parents=True, exist_ok=True)
     q = queue()
     meta = make_story.story_meta(args.prophet, args.part)
     for it in q["items"]:
@@ -898,7 +898,7 @@ def cmd_covers(args):
     import covers
     q = queue()
     todo = [it for it in q["items"] if it["status"] in ("pending", "approved") and not it.get("cover")]
-    STAGING.mkdir(exist_ok=True)
+    STAGING.mkdir(parents=True, exist_ok=True)
     for it in todo:
         mp4 = STAGING / f"{it['id']}.mp4"
         if not mp4.exists():
