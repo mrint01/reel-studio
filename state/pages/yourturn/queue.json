@@ -21,10 +21,12 @@
         "file_under_100mb": true,
         "caption_ok": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Checked by Claude (preview sheet) when the page was set up",
       "created": "2026-12-20T00:47:26+00:00",
-      "reviewed": "2026-12-20T00:51:29+00:00"
+      "reviewed": "2026-12-20T00:51:29+00:00",
+      "posted": "2026-12-20T03:22:20+00:00",
+      "manual": true
     },
     {
       "id": "20261220-010001-yourturn",
@@ -140,7 +142,7 @@
       "caption": "Zufriedene Gäste vergessen meistens die Bewertung. ⭐\nYourTurn fragt nach der Abholung nach einer Google-Bewertung – genau dann, wenn das Essen frisch in der Hand ist.\n\n👉 Kostenlos in der Startphase – Link in der Bio\n\n—\nEN: Happy guests rarely leave a review. After pickup, YourTurn asks for a Google review, right when the food is fresh in their hands.\n\nAR: الضيوف الراضون نادرًا ما يتركون تقييمًا. بعد استلام الطلب يطلب YourTurn تقييمًا على Google، في اللحظة المناسبة تمامًا.\n\n#googlebewertungen #gastronomie #restaurant #marketing #imbiss",
       "cover": true,
       "duration": 14.3,
-      "size_mb": 2.0,
+      "size_mb": 2,
       "mean_volume_db": -19.8,
       "checks": {
         "size_1080x1920": true,
@@ -192,7 +194,7 @@
       "caption": "Kein Name, keine Telefonnummer, kein Konto. 🔒\nDeine Gäste scannen nur den QR-Code und geben ihre Bestellnummer ein. So bleibt alles DSGVO-freundlich.\n\n👉 Kostenlos in der Startphase – Link in der Bio\n\n—\nEN: No name, no phone number, no account. Guests just scan the QR code and type their order number, so it stays GDPR-friendly.\n\nAR: بدون اسم، بدون رقم هاتف، بدون حساب. يمسح الضيف رمز QR ويكتب رقم طلبه فقط، فتبقى الخصوصية محفوظة ومتوافقة مع قوانين حماية البيانات.\n\n#dsgvo #datenschutz #gastronomie #imbiss #restaurant",
       "cover": true,
       "duration": 13.2,
-      "size_mb": 2.0,
+      "size_mb": 2,
       "mean_volume_db": -19.5,
       "checks": {
         "size_1080x1920": true,
@@ -244,7 +246,7 @@
       "caption": "Foodtruck, Markt oder Festival? 🚚\nMit YourTurn brauchst du keine Pager und keine Ladestation – ein Handy fürs Team reicht. Gäste scannen den QR-Code am Truck und werden auf dem eigenen Handy gerufen.\n\n👉 Kostenlos in der Startphase – Link in der Bio\n\n—\nEN: Food truck, market or festival? No pagers and no charging station needed: one phone for your team is enough. Guests scan the QR code at the truck and get called on their own phone.\n\nAR: عربة طعام أو سوق أو مهرجان؟ لا حاجة لأجهزة نداء ولا لمحطة شحن، يكفي هاتف واحد لفريقك. يمسح الضيوف رمز QR عند العربة ويتم نداؤهم على هواتفهم.\n\n#foodtruck #streetfood #gastronomie #festival #imbiss",
       "cover": true,
       "duration": 20.8,
-      "size_mb": 3.0,
+      "size_mb": 3,
       "mean_volume_db": -20.9,
       "checks": {
         "size_1080x1920": true,
@@ -296,7 +298,7 @@
       "caption": "Deutsch, Englisch, Türkisch und Arabisch 🌍\nYourTurn zeigt die Gästeseite automatisch in der Sprache des Handys – so versteht jeder, wann sein Essen fertig ist.\n\n👉 Kostenlos in der Startphase – Link in der Bio\n\n—\nEN: German, English, Turkish and Arabic: the guest page automatically matches the language of the guest's phone, so everyone knows when their food is ready.\n\nAR: الألمانية والإنجليزية والتركية والعربية: تظهر صفحة الضيف تلقائيًا بلغة هاتفه، فيعرف الجميع متى يصبح طعامهم جاهزًا.\n\n#gastronomie #imbiss #döner #restaurant #gastro",
       "cover": true,
       "duration": 13.9,
-      "size_mb": 2.0,
+      "size_mb": 2,
       "mean_volume_db": -20.5,
       "checks": {
         "size_1080x1920": true,
@@ -348,7 +350,7 @@
       "caption": "Bestellungen, Wartezeit, Stoßzeiten – auf einen Blick. 📊\nYourTurn zeigt dir, wann bei dir am meisten los ist und was deine Stempelkarte bringt.\n\n👉 Kostenlos in der Startphase – Link in der Bio\n\n—\nEN: Orders, waiting time and rush hours at a glance. YourTurn shows when you are busiest and what your stamp card brings in.\n\nAR: الطلبات ووقت الانتظار وأوقات الذروة في لمحة واحدة. يُظهر لك YourTurn متى يكون محلّك في أشد أوقاته ازدحامًا وما الذي تحققه بطاقة الأختام.\n\n#gastronomie #restaurantbesitzer #imbiss #gastro #selbstständig",
       "cover": true,
       "duration": 13.9,
-      "size_mb": 2.0,
+      "size_mb": 2,
       "mean_volume_db": -21.2,
       "checks": {
         "size_1080x1920": true,
@@ -400,7 +402,7 @@
       "caption": "2 Sekunden pro Bestellung. ⏱️\nDein Team tippt nur die Bon-Nummer ein – den Rest macht YourTurn. In Minuten eingerichtet, kein Vertrag.\n\n👉 Kostenlos in der Startphase – Link in der Bio\n\n—\nEN: Two seconds per order: your team just types the receipt number and YourTurn does the rest. Set up in minutes, no contract.\n\nAR: ثانيتان لكل طلب: يكتب فريقك رقم الطلب فقط ويتولى YourTurn الباقي. يُجهَّز في دقائق، وبدون عقد.\n\n#gastronomie #imbiss #gastro #restaurantbesitzer #digitalisierung",
       "cover": true,
       "duration": 19.6,
-      "size_mb": 3.0,
+      "size_mb": 3,
       "mean_volume_db": -20.9,
       "checks": {
         "size_1080x1920": true,
@@ -425,7 +427,7 @@
       "series": "feature",
       "caption": "Kasse, Küche und Ausgabe sehen dieselben Bestellungen – live. 🔄\nTippt die Küche auf „Fertig“, klingelt sofort das Handy des Gastes. Dafür reicht jedes Handy, Tablet oder ein PC mit Browser.\n\n👉 Kostenlos in der Startphase – Link in der Bio\n\n—\nEN: Till, kitchen and pickup see the same orders, live. When the kitchen taps \"Ready\", the guest's phone rings right away. Any phone, tablet or PC with a browser will do.\n\nAR: الكاشير والمطبخ ونقطة الاستلام يرون نفس الطلبات مباشرةً. عندما ينقر المطبخ على «جاهز» يرنّ هاتف الضيف فورًا. يكفي أي هاتف أو جهاز لوحي أو حاسوب فيه متصفح.\n\n#gastronomie #küche #imbiss #restaurant #digitalisierung",
       "cover": true,
-      "duration": 18.0,
+      "duration": 18,
       "size_mb": 3.8,
       "mean_volume_db": -20.2,
       "checks": {
@@ -609,7 +611,7 @@
       "cover": true,
       "duration": 19.2,
       "size_mb": 4.2,
-      "mean_volume_db": -20.0,
+      "mean_volume_db": -20,
       "checks": {
         "size_1080x1920": true,
         "video_h264": true,
