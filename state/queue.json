@@ -9152,9 +9152,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-19T07:36:11+00:00"
+      "status": "approved",
+      "review": "Claude routine: rendering clean, checks pass, Arabic and layout correct",
+      "created": "2026-12-19T07:36:11+00:00",
+      "reviewed": "2026-12-20T03:33:43+00:00"
     },
     {
       "id": "20261219-073640-dua",
@@ -9176,9 +9177,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-19T07:36:46+00:00"
+      "status": "approved",
+      "review": "Claude routine: rendering clean, checks pass, Arabic and layout correct",
+      "created": "2026-12-19T07:36:46+00:00",
+      "reviewed": "2026-12-20T03:33:43+00:00"
     },
     {
       "id": "20261219-073700-asma",
@@ -9199,9 +9201,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-19T07:37:06+00:00"
+      "status": "approved",
+      "review": "Claude routine: rendering clean, checks pass, Arabic and layout correct",
+      "created": "2026-12-19T07:37:06+00:00",
+      "reviewed": "2026-12-20T03:33:43+00:00"
     },
     {
       "id": "20261219-073745-tasbih",
@@ -9221,9 +9224,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-19T07:37:54+00:00"
+      "status": "approved",
+      "review": "Claude routine: rendering clean, checks pass, Arabic and layout correct",
+      "created": "2026-12-19T07:37:54+00:00",
+      "reviewed": "2026-12-20T03:33:43+00:00"
     },
     {
       "id": "20261219-073900-quiz",
@@ -9271,9 +9275,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-19T07:39:11+00:00"
+      "status": "approved",
+      "review": "Claude routine: rendering clean, checks pass, Arabic and layout correct",
+      "created": "2026-12-19T07:39:11+00:00",
+      "reviewed": "2026-12-20T03:33:43+00:00"
     },
     {
       "id": "20261220-024917-ayah",
@@ -9301,9 +9306,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-20T02:49:38+00:00"
+      "status": "approved",
+      "review": "Claude routine: rendering clean, checks pass, Arabic and layout correct",
+      "created": "2026-12-20T02:49:38+00:00",
+      "reviewed": "2026-12-20T03:33:43+00:00"
     },
     {
       "id": "20261220-025017-dua",
@@ -9325,9 +9331,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-20T02:50:26+00:00"
+      "status": "approved",
+      "review": "Claude routine: rendering clean, checks pass, Arabic and layout correct",
+      "created": "2026-12-20T02:50:26+00:00",
+      "reviewed": "2026-12-20T03:33:43+00:00"
     },
     {
       "id": "20261220-025047-asma",
@@ -9348,9 +9355,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-20T02:50:55+00:00"
+      "status": "approved",
+      "review": "Claude routine: rendering clean, checks pass, Arabic and layout correct",
+      "created": "2026-12-20T02:50:55+00:00",
+      "reviewed": "2026-12-20T03:33:43+00:00"
     },
     {
       "id": "20261220-025137-tasbih",
@@ -9370,9 +9378,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-20T02:51:47+00:00"
+      "status": "approved",
+      "review": "Claude routine: rendering clean, checks pass, Arabic and layout correct",
+      "created": "2026-12-20T02:51:47+00:00",
+      "reviewed": "2026-12-20T03:33:43+00:00"
     },
     {
       "id": "20261220-025248-quiz",
@@ -9420,9 +9429,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-20T02:52:59+00:00"
+      "status": "approved",
+      "review": "Claude routine: rendering clean, checks pass, Arabic and layout correct",
+      "created": "2026-12-20T02:52:59+00:00",
+      "reviewed": "2026-12-20T03:33:43+00:00"
     }
   ],
   "slots": {
