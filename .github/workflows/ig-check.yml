@@ -1,7 +1,14 @@
 name: Instagram check
 
 # Read-only: shows the connected account, the last posts and today's publishing quota.
-on: workflow_dispatch
+on:
+  workflow_dispatch:
+    inputs:
+      page:
+        description: "Reel Studio page"
+        type: choice
+        options: [tilawah, yourturn]
+        default: tilawah
 
 jobs:
   check:
@@ -9,8 +16,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - env:
-          IG_USER_ID: ${{ secrets.IG_USER_ID }}
-          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ inputs.page == 'yourturn' && secrets.IG_USER_ID_YOURTURN || secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ inputs.page == 'yourturn' && secrets.IG_ACCESS_TOKEN_YOURTURN || secrets.IG_ACCESS_TOKEN }}
         run: |
           python3 - <<'PY'
           import os, json, pipeline as p
