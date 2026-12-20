@@ -1,0 +1,12 @@
+{
+  "id": "yourturn",
+  "name": "YourTurn",
+  "handle": "yourturnbell",
+  "tz": "Europe/Berlin",
+  "slots": {"15:00": "yourturn"},
+  "kinds": ["yourturn"],
+  "release": "yourturn-queue",
+  "secrets_suffix": "YOURTURN",
+  "stock": 5,
+  "languages": ["de", "en", "ar"]
+}
