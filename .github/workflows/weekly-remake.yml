@@ -55,12 +55,12 @@ jobs:
         run: (while true; do echo "MON $(date +%H:%M:%S) $(free -m | awk 'NR==2{print "mem used " $3 " MB, avail " $7 " MB"}') disk $(df -h / | awk 'NR==2{print $4}') free"; sleep 30; done) &
       - name: Render
         if: steps.want.outputs.go
-        run: python3 -u make_long.py 18 ${{ matrix.first }} ${{ matrix.last }} --part "${{ matrix.label }}" --out "reels/weekly/${{ matrix.id }}.mp4"
+        run: python3 -u pages/tilawah/make_long.py 18 ${{ matrix.first }} ${{ matrix.last }} --part "${{ matrix.label }}" --out "reels/weekly/${{ matrix.id }}.mp4"
       - name: Shrink under 95 MB, contact sheet and grid cover
         if: steps.want.outputs.go
         run: |
           set -e
-          rm -rf cache/pixabay/clips cache/work
+          rm -rf pages/tilawah/cache/pixabay/clips pages/tilawah/cache/work
           f="reels/weekly/${{ matrix.id }}.mp4"
           size=$(stat -c %s "$f")
           if [ "$size" -gt 95000000 ]; then  # Instagram + GitHub Pages: keep it small
@@ -72,7 +72,7 @@ jobs:
           python3 - "${{ matrix.id }}" "${{ matrix.label }}" "${{ matrix.first }}" "${{ matrix.last }}" <<'PY'
           import sys
           from pathlib import Path
-          import covers, pipeline
+          import pipeline, covers
           i, label, first, last = sys.argv[1:]
           f = Path(f"reels/weekly/{i}.mp4")
           pipeline.contact_sheet(f, Path(f"reels/weekly/{i}.png"))
@@ -99,14 +99,14 @@ jobs:
           from pathlib import Path
           i = sys.argv[1]; f = Path(f"reels/weekly/{i}.mp4")
           dur = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(f)]))
-          w = json.load(open("state/weekly.json"))
+          w = json.load(open("pages/tilawah/state/weekly.json"))
           for it in w["items"]:
               if it["id"] == i:
                   it.update(duration=round(dur, 1), size_mb=round(f.stat().st_size / 1e6, 1), cover=True,
                             made=datetime.now(timezone.utc).isoformat(timespec="seconds"))
-          open("state/weekly.json", "w").write(json.dumps(w, indent=2, ensure_ascii=False) + "\n")
+          open("pages/tilawah/state/weekly.json", "w").write(json.dumps(w, indent=2, ensure_ascii=False) + "\n")
           PY
-            git add state/weekly.json
+            git add pages/tilawah/state/weekly.json
             git diff --cached --quiet && exit 0
             git commit -q -m "Weekly: ${{ matrix.id }} remade in the current design"
             git push -q && exit 0

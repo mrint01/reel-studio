@@ -10,13 +10,13 @@ export const ASSETS = `https://github.com/${REPO}/releases/download/queue/`;
  */
 export const PAGES = {
   tilawah: {
-    id: 'tilawah', queue: 'state/queue.json', config: 'state/config.json', daily: 'state/daily.json', release: 'queue',
+    id: 'tilawah', queue: 'pages/tilawah/state/queue.json', config: 'pages/tilawah/state/config.json', daily: 'pages/tilawah/state/daily.json', release: 'queue',
     token: 'IG_ACCESS_TOKEN', user: 'IG_USER_ID', generate: 'generate.yml',
     kinds: ['ayah', 'dua', 'asma', 'tasbih', 'quiz', 'story'],
   },
   yourturn: {
-    id: 'yourturn', queue: 'state/pages/yourturn/queue.json', config: 'state/pages/yourturn/config.json',
-    daily: 'state/pages/yourturn/daily.json', release: 'yourturn-queue',
+    id: 'yourturn', queue: 'pages/yourturn/state/queue.json', config: 'pages/yourturn/state/config.json',
+    daily: 'pages/yourturn/state/daily.json', release: 'yourturn-queue',
     token: 'IG_ACCESS_TOKEN_YOURTURN', user: 'IG_USER_ID_YOURTURN', generate: 'yourturn-generate.yml',
     kinds: ['yourturn'],
   },

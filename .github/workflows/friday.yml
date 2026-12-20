@@ -1,7 +1,7 @@
 name: Friday Al-Kahf
 
 # Every Friday: Surah Al-Kahf part 1 at 14:00 and part 2 at 14:10 (Tunisia, UTC+1 = 13:00 / 13:10 UTC).
-# The two videos stay in the 'weekly' release for good; state/weekly.json has their captions and every post.
+# The two videos stay in the 'weekly' release for good; pages/tilawah/state/weekly.json has their captions and every post.
 #
 # Started in "due" mode, it posts every part not yet posted this Friday (Tunisia date), in order, 10 minutes
 # apart, and waits until 14:00 when started early. So it can be started many times: the Vercel cron
@@ -28,7 +28,7 @@ permissions:
   pages: write
   id-token: write
 
-# own group (it only touches state/weekly.json): a retry waits for a running post instead of starting a 2nd one
+# own group (it only touches pages/tilawah/state/weekly.json): a retry waits for a running post instead of starting a 2nd one
 concurrency:
   group: friday
   cancel-in-progress: false
@@ -50,7 +50,7 @@ jobs:
         env:
           PART: ${{ inputs.part || 'due' }}
         run: |
-          if [ "$PART" = due ]; then ids=$(python3 weekly.py due); else ids="$PART"; fi
+          if [ "$PART" = due ]; then ids=$(python3 pages/tilawah/weekly.py due); else ids="$PART"; fi
           echo "ids=$ids" >> "$GITHUB_OUTPUT"
           echo "To post: ${ids:-nothing (not Friday, or already posted)}"
 
@@ -125,22 +125,22 @@ jobs:
           git config user.name "reel-studio-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           # started early by the cron: be ready, then post at 14:00 on the minute
-          [ "$MANUAL" = true ] || python3 weekly.py wait
+          [ "$MANUAL" = true ] || python3 pages/tilawah/weekly.py wait
           first=1
           for id in ${{ steps.pick.outputs.ids }}; do
             # parts go out 10 minutes apart
             [ $first = 1 ] || sleep 600
             # a retry started meanwhile may have posted it already
             git fetch -q origin main && git reset -q --hard origin/main
-            if [ "$MANUAL" != true ] && ! python3 weekly.py due | grep -qw "$id"; then echo "$id already posted"; continue; fi
+            if [ "$MANUAL" != true ] && ! python3 pages/tilawah/weekly.py due | grep -qw "$id"; then echo "$id already posted"; continue; fi
             cover=""; [ -f "site/w/$id-cover.jpg" ] && cover="${PAGE}w/$id-cover.jpg"
-            python3 weekly.py post "$id" --url "${PAGE}w/$id.mp4" ${cover:+--cover-url "$cover"} --out /tmp/rec.json
+            python3 pages/tilawah/weekly.py post "$id" --url "${PAGE}w/$id.mp4" ${cover:+--cover-url "$cover"} --out /tmp/rec.json
             first=0
             # save it now, on top of the newest main (no rebase conflicts), so a retry never posts it twice
             for i in 1 2 3 4 5; do
               git fetch -q origin main && git reset -q --hard origin/main
-              python3 weekly.py record /tmp/rec.json
-              git add state/weekly.json
+              python3 pages/tilawah/weekly.py record /tmp/rec.json
+              git add pages/tilawah/state/weekly.json
               git diff --cached --quiet && break
               git commit -qm "Friday: posted $id"
               git push -q && break

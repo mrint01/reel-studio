@@ -52,17 +52,17 @@ jobs:
           fi
       - name: Save the queue
         run: |
-          Q=state/pages/yourturn/queue.json
+          Q=pages/yourturn/state/queue.json
           [ -f "$Q" ] || exit 0
           git config user.name "reel-studio-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           cp "$Q" /tmp/mine.json
           for i in 1 2 3 4 5; do
             git fetch -q origin main && git reset -q --hard origin/main
-            mkdir -p state/pages/yourturn
+            mkdir -p pages/yourturn/state
             python3 - <<'PY'
           import json, os
-          Q = "state/pages/yourturn/queue.json"
+          Q = "pages/yourturn/state/queue.json"
           mine = json.load(open("/tmp/mine.json"))
           cur = json.load(open(Q)) if os.path.exists(Q) else {"items": []}
           have = {it["id"] for it in cur["items"]}

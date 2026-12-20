@@ -77,20 +77,20 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           # main may have moved while rendering (panel approvals, other runs): take the latest queue
           # and append only our new reels, instead of a text merge that can conflict.
-          cp state/queue.json /tmp/mine.json
+          cp pages/tilawah/state/queue.json /tmp/mine.json
           for i in 1 2 3 4 5; do
             git fetch -q origin main && git reset -q --hard origin/main
             python3 - <<'EOF'
           import json
           mine = json.load(open("/tmp/mine.json"))
-          cur = json.load(open("state/queue.json"))
+          cur = json.load(open("pages/tilawah/state/queue.json"))
           have = {it["id"] for it in cur["items"]}
           cur["items"] += [it for it in mine["items"] if it["id"] not in have]
           if mine.get("last_auto"):  # the day the daily refill ran (it runs once a day)
               cur["last_auto"] = max(mine["last_auto"], cur.get("last_auto", ""))
-          open("state/queue.json", "w").write(json.dumps(cur, indent=2, ensure_ascii=False) + "\n")
+          open("pages/tilawah/state/queue.json", "w").write(json.dumps(cur, indent=2, ensure_ascii=False) + "\n")
           EOF
-            git add state/queue.json
+            git add pages/tilawah/state/queue.json
             git diff --cached --quiet && exit 0
             git commit -qm "Generated reels (pending review)"
             git push && exit 0

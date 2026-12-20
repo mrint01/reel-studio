@@ -41,7 +41,7 @@ permissions:
 # Which page this run posts for: its queue file and its files release (pipeline.py reads RS_PAGE)
 env:
   RS_PAGE: ${{ (inputs.page == 'yourturn' || github.event.schedule == '37 * * * *') && 'yourturn' || 'tilawah' }}
-  Q: ${{ (inputs.page == 'yourturn' || github.event.schedule == '37 * * * *') && 'state/pages/yourturn/queue.json' || 'state/queue.json' }}
+  Q: ${{ (inputs.page == 'yourturn' || github.event.schedule == '37 * * * *') && 'pages/yourturn/state/queue.json' || 'pages/tilawah/state/queue.json' }}
   REL: ${{ (inputs.page == 'yourturn' || github.event.schedule == '37 * * * *') && 'yourturn-queue' || 'queue' }}
 
 # one queue lock per page (Tilawah shares 'queue-state' with its other workflows)

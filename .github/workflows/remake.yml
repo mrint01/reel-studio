@@ -37,7 +37,7 @@ jobs:
         run: |
           git config user.name "reel-studio-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add state/queue.json
+          git add pages/tilawah/state/queue.json
           git diff --cached --quiet && exit 0
           git commit -m "Remade ${{ inputs.ids }} in the current design"
           for i in 1 2 3; do git pull --rebase -q && git push && exit 0; sleep 5; done

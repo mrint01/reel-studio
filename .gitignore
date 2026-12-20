@@ -4,3 +4,5 @@ reels/
 __pycache__/
 *.pyc
 .env
+previews/
+local/

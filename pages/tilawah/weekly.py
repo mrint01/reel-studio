@@ -15,7 +15,8 @@ import sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-import pipeline
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))  # the repo, for pipeline.py
+import pipeline  # noqa: E402
 
 WEEKLY = Path(__file__).parent / "state" / "weekly.json"
 TN = timezone(timedelta(hours=1))  # Tunisia, no summer time

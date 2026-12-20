@@ -1,6 +1,6 @@
 name: Daily stats
 
-# Account numbers per day for the panel's Analytics (state/daily.json): views, reach, likes, comments, shares, saves,
+# Account numbers per day for the panel's Analytics (pages/tilawah/state/daily.json): views, reach, likes, comments, shares, saves,
 # and the follower count (Instagram gives no follower history below 100 followers, so it is recorded here).
 # Runs every 6 hours; a skipped run is filled in by the next one.
 on:
@@ -33,7 +33,7 @@ jobs:
         run: |
           git config user.name "reel-studio-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add state/daily.json
+          git add pages/tilawah/state/daily.json
           git diff --cached --quiet && exit 0
           git commit -qm "Daily stats"
           for i in 1 2 3 4; do git pull --rebase -q && git push && exit 0; sleep 5; done

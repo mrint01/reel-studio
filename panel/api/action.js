@@ -113,7 +113,7 @@ export default async function handler(req, res) {
           }), 'Update automation settings');
         }
         if (s.panel) {
-          await updateJson('state/panel.json', (p) => ({ ...p, name: String(s.panel.name ?? '').slice(0, 60) }), 'Update panel profile');
+          await updateJson('panel/profile.json', (p) => ({ ...p, name: String(s.panel.name ?? '').slice(0, 60) }), 'Update panel profile');
         }
         break;
       }

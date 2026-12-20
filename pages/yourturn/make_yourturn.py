@@ -16,8 +16,8 @@ import sys
 import tempfile
 from pathlib import Path
 
-HERE = Path(__file__).parent
-PAGE = HERE / "pages" / "yourturn"
+PAGE = Path(__file__).parent          # pages/yourturn
+HERE = PAGE.parent.parent             # the repo
 RENDER = PAGE / "render"
 SCRIPTS = PAGE / "scripts.json"
 # one clear male voice per reel language (script field "lang", default de): (edge-tts voice, speed)

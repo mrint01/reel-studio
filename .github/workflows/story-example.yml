@@ -42,35 +42,35 @@ jobs:
       - name: Render
         timeout-minutes: 30
         run: |
-          python3 -u make_story.py "${{ inputs.prophet }}" --part "${{ inputs.part }}"
-          f=$(ls -t reels/story_*.mp4 | head -1); echo "$f"
+          python3 -u pages/tilawah/make_story.py "${{ inputs.prophet }}" --part "${{ inputs.part }}"
+          f=$(ls -t pages/tilawah/reels/story_*.mp4 | head -1); echo "$f"
           python3 -c "import pipeline, sys; from pathlib import Path; p = Path(sys.argv[1]); pipeline.contact_sheet(p, p.with_suffix('.png'), n=8)" "$f"
       - uses: actions/upload-artifact@v4
         with:
           name: story-${{ inputs.prophet }}
           path: |
-            reels/story_*.mp4
-            reels/story_*.png
+            pages/tilawah/reels/story_*.mp4
+            pages/tilawah/reels/story_*.png
       - name: Add to the queue
         if: inputs.queue
         run: |
-          f=reels/story_${{ inputs.prophet }}_${{ inputs.part }}.mp4
+          f=pages/tilawah/reels/story_${{ inputs.prophet }}_${{ inputs.part }}.mp4
           python3 pipeline.py addstory "${{ inputs.prophet }}" "${{ inputs.part }}" --file "$f"
           git config user.name "reel-studio-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           # main may have moved meanwhile: take the latest queue and append only the new story
-          cp state/queue.json /tmp/mine.json
+          cp pages/tilawah/state/queue.json /tmp/mine.json
           for i in 1 2 3 4 5; do
             git fetch -q origin main && git reset -q --hard origin/main
             python3 - <<'EOF'
           import json
           mine = json.load(open("/tmp/mine.json"))
-          cur = json.load(open("state/queue.json"))
+          cur = json.load(open("pages/tilawah/state/queue.json"))
           have = {it["id"] for it in cur["items"]}
           cur["items"] += [it for it in mine["items"] if it["id"] not in have]
-          open("state/queue.json", "w").write(json.dumps(cur, indent=2, ensure_ascii=False) + "\n")
+          open("pages/tilawah/state/queue.json", "w").write(json.dumps(cur, indent=2, ensure_ascii=False) + "\n")
           EOF
-            git add state/queue.json
+            git add pages/tilawah/state/queue.json
             git diff --cached --quiet && exit 0
             git commit -qm "Story ${{ inputs.prophet }} part ${{ inputs.part }} added (needs review)"
             git push && exit 0

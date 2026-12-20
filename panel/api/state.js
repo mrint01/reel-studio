@@ -10,11 +10,11 @@ export default async function handler(req, res) {
     const [queue, config, panel, runs, progress, weekly, posting] = await Promise.all([
       readJson(P.queue),
       readJson(P.config),
-      readJson('state/panel.json'),
+      readJson('panel/profile.json'),
       gh(`/repos/${REPO}/actions/runs?per_page=20`),
       // live render progress, written by pipeline.py into the release while it works
       fetch(`${ASSETS}progress.json?t=${Date.now()}`, { cache: 'no-store' }).then((r) => (r.ok ? r.json() : null)).catch(() => null),
-      tilawah ? readJson('state/weekly.json') : { data: null },
+      tilawah ? readJson('pages/tilawah/state/weekly.json') : { data: null },
       // live progress of a post ("Publish now" / the scheduled slots), written by pipeline.py into the release
       fetch(`${ASSETS}posting.json?t=${Date.now()}`, { cache: 'no-store' }).then((r) => (r.ok ? r.json() : null)).catch(() => null),
     ]);

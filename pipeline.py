@@ -7,7 +7,7 @@
   python3 pipeline.py next --slot 06:00               # (CI) id of the reel to post in that slot, or nothing
   python3 pipeline.py post <id> --url <public mp4 url> # (CI) publish to Instagram and mark posted
 
-State lives in state/queue.json and state/config.json (both committed).
+State lives in pages/<page>/state/queue.json and config.json (both committed).
 Videos live in the GitHub release tagged 'queue' (not in git history, so the repo stays small).
 """
 import argparse
@@ -24,19 +24,20 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 HERE = Path(__file__).parent
-STATE = HERE / "state"
+# Reel Studio pages: RS_PAGE picks the Instagram page (default: tilawah = @tilawah.sakina).
+# Each page lives in pages/<id>/: its reel makers, its data and its state/ (queue, config, daily stats).
+PAGE_ID = os.environ.get("RS_PAGE", "tilawah") or "tilawah"
+PAGE_DIR = HERE / "pages" / PAGE_ID
+STATE = PAGE_DIR / "state"
 QUEUE = STATE / "queue.json"
 CONFIG = STATE / "config.json"
 STAGING = HERE / "staging"
 RELEASE_TAG = "queue"
-# Reel Studio pages: RS_PAGE picks the Instagram page (default: tilawah = @tilawah.sakina, on the files above).
-# Any other page has pages/<id>/page.json and its own queue, config, staging folder and files release.
-PAGE_ID = os.environ.get("RS_PAGE", "tilawah") or "tilawah"
+# the Tilawah reel makers (make_reel, make_dua, covers, ...) are imported by name
+sys.path.insert(0, str(HERE / "pages" / "tilawah"))
 PAGE_CFG = {}
-if PAGE_ID != "tilawah":
-    PAGE_CFG = json.loads((HERE / "pages" / PAGE_ID / "page.json").read_text())
-    QUEUE = STATE / "pages" / PAGE_ID / "queue.json"
-    CONFIG = STATE / "pages" / PAGE_ID / "config.json"
+if PAGE_ID != "tilawah":  # other pages: pages/<id>/page.json, own staging folder and files release
+    PAGE_CFG = json.loads((PAGE_DIR / "page.json").read_text())
     STAGING = HERE / "staging" / PAGE_ID
     RELEASE_TAG = PAGE_CFG["release"]
 # Instagram Login tokens ("IG...") use graph.instagram.com; Facebook / system-user tokens ("EAA...") use graph.facebook.com
@@ -210,7 +211,7 @@ def plan_jobs(args):
 def generate_yourturn(args):
     """YourTurn page: render the next unused scripts of pages/yourturn/scripts.json (make_yourturn.py) until
     `stock` reels are waiting or approved; each becomes a pending item with its preview, cover and caption."""
-    sys.path.insert(0, str(HERE))
+    sys.path.insert(0, str(HERE / "pages" / "yourturn"))
     import make_yourturn
     q = queue()
     STAGING.mkdir(parents=True, exist_ok=True)
@@ -260,7 +261,7 @@ def generate_yourturn(args):
 def cmd_generate(args):
     if PAGE_ID == "yourturn":
         return generate_yourturn(args)
-    sys.path.insert(0, str(HERE))
+    sys.path.insert(0, str(HERE / "pages" / "tilawah"))
     import make_asma
     import make_dua
     import make_quiz
@@ -772,7 +773,7 @@ def cmd_post(args):
     print("posted", media.get("permalink"))
 
 
-DAILY = HERE / "state" / "daily.json"
+DAILY = STATE / "daily.json"
 DAY_METRICS = "views,reach,likes,comments,shares,saves,total_interactions"
 
 

@@ -3,15 +3,32 @@
 Makes, checks and posts Instagram Reels automatically, with a console to run it all.
 Panel: https://reel-studio-production.vercel.app
 
-Pages:
-- **@tilawah.sakina**: daily Quran recitation, dua, Asma al-Husna, tasbih, quiz, prophet stories and Friday Al-Kahf.
+Pages (each Instagram account has its own folder under `pages/`):
+- **@tilawah.sakina** (`pages/tilawah/`): daily Quran recitation, dua, Asma al-Husna, tasbih, quiz, prophet stories and Friday Al-Kahf.
+- **@yourturnbell** (`pages/yourturn/`): German, English and Arabic explainer reels for the YourTurn restaurant pager.
+
+## Folders
+```
+pipeline.py            shared: queue, checks, posting, Instagram API (RS_PAGE=<page> picks the page, default tilawah)
+pages/
+  tilawah/             reel makers (make_reel, make_dua, make_asma, make_tasbih, make_quiz, make_story, make_long,
+                       weekly, covers...), catalogs, fonts, timings, profile pictures
+    state/             queue.json, config.json, daily.json, weekly.json   (committed; the automation edits them)
+  yourturn/            page.json, make_yourturn.py, scripts.json, render/ (HTML stage + Playwright)
+    state/             queue.json (config.json once changed in the panel)
+panel/                 the console (Vercel); panel/profile.json = the admin's name
+.github/workflows/     making, posting, stats, Friday Al-Kahf
+staging/, local/       work files and old renders (not in git)
+```
+A new page = a new `pages/<id>/` with its `page.json`, its makers and its `state/`, plus its secrets
+`IG_USER_ID_<ID>` / `IG_ACCESS_TOKEN_<ID>`.
 
 ## How it works
-1. `pipeline.py generate`: renders reels (`make_reel.py` = ayahs + recitation, `make_tasbih.py` = dhikr counter) into `staging/`, runs automatic checks, and writes a contact sheet per reel.
+1. `pipeline.py generate`: renders reels (`pages/tilawah/make_reel.py` = ayahs + recitation, `pages/tilawah/make_tasbih.py` = dhikr counter) into `staging/`, runs automatic checks, and writes a contact sheet per reel.
 2. Review: a human or Claude looks at the contact sheet, then runs `pipeline.py approve <id>` (uploads the video to the `queue` release) or `pipeline.py reject <id> --note "..."`.
 3. `.github/workflows/post.yml` runs at 09:00 and 19:00 Tunisia time: it picks the next approved reel (alternating ayah/tasbih), hosts it on GitHub Pages, and publishes it through the Instagram API.
 
-Turn automation off by setting `"enabled": false` in `state/config.json`.
+Turn automation off by setting `"enabled": false` in `pages/<page>/state/config.json` (or the switch in the panel).
 
 ## Secrets (repo Settings, then Secrets and variables, then Actions)
 - `IG_USER_ID`: Instagram professional account id
