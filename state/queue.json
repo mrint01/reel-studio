@@ -8801,10 +8801,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: all checks true, text and layout render cleanly in all 6 frames",
       "created": "2026-12-17T02:47:33+00:00",
-      "reviewed": "2026-12-17T03:33:37+00:00"
+      "reviewed": "2026-12-17T03:33:37+00:00",
+      "posted": "2026-12-20T00:36:43+00:00",
+      "ig_media_id": "18125020189997362",
+      "permalink": "https://www.instagram.com/reel/DhJoP6eMifd/"
     },
     {
       "id": "20261217-024811-dua",
@@ -10899,6 +10902,18 @@
       "reason": null,
       "posted": "2026-12-19T22:03:52+00:00",
       "late_min": 123
+    },
+    "2026-12-20 00:00": {
+      "kind": "ayah",
+      "status": "posted",
+      "id": "20261217-024716-ayah",
+      "title": "Surah Ali 'Imran 3:26-27 · Mishary Alafasy",
+      "tries": 1,
+      "started": "2026-12-20T00:33:05+00:00",
+      "at": "2026-12-20T00:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-20T00:36:43+00:00",
+      "late_min": 96
     }
   },
   "last_auto": "2026-12-19"
