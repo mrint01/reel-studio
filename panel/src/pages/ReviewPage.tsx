@@ -91,7 +91,7 @@ function ReelRow({ s, r, active, onOpen }: { s: PanelState; r: Reel; active: boo
         <Thumb state={s} reel={r} />
         <span className="min-w-0 flex-1">
           <span className="flex flex-wrap items-center gap-1.5">
-            <KindBadge kind={r.kind} />
+            <KindBadge kind={r.kind} lang={r.lang} />
             <span className="truncate font-semibold">{r.title}</span>
             {r.status !== 'pending' && <StatusBadge status={r.status} />}
           </span>
@@ -133,7 +133,7 @@ function ReelPanel({ s, r, className = '' }: { s: PanelState; r: Reel | null; cl
     <section id="reel" className={`rounded-xl border border-paper-line bg-paper shadow-sm ${className}`}>
       <div className="flex items-start gap-3 border-b border-paper-line px-4 py-3">
         <div className="min-w-0 flex-1">
-          <h2 className="flex flex-wrap items-center gap-1.5 text-sm font-semibold"><KindBadge kind={r.kind} /> <span className="truncate">{r.title}</span></h2>
+          <h2 className="flex flex-wrap items-center gap-1.5 text-sm font-semibold"><KindBadge kind={r.kind} lang={r.lang} /> <span className="truncate">{r.title}</span></h2>
           <p className="mt-0.5 text-xs text-ink-mute">Made {dateTime(r.created)} · {ago(r.created)}</p>
         </div>
         <StatusBadge status={r.status} />

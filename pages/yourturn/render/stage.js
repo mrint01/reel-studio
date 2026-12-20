@@ -26,17 +26,56 @@ function phone(inner, { x = 280, y = 330, scale = 1 } = {}) {
 }
 
 /** The guest's ticket page: waiting, then "ready" (orange band + big number like the real page). */
-function ticket(number = '42', place = 'Burger Haus') {
+function ticket(number = '42', place = T('place')) {
   return `<div class="band"><div class="place"><div class="tile">${esc(place[0])}</div>${esc(place)}</div>
-      <div class="lbl">DEINE BESTELLUNG</div><div class="num">${esc(number)}</div></div>
+      <div class="lbl">${T('order')}</div><div class="num">${esc(number)}</div></div>
     <div class="ticket-body">
-      <div class="st-wait"><span class="pill wait">● In Zubereitung</span><div class="countdown"><span class="cd">5</span><small> min</small></div><div class="ready-sub">Wir rufen dich, sobald es fertig ist.</div></div>
-      <div class="st-ready" style="display:none"><span class="pill ready">✓ Fertig</span><div class="ready-title">Deine Bestellung ist fertig!</div>
-        <div class="ready-sub">Bitte hol sie an der Theke ab.</div><div class="btn-got">Erhalten</div></div>
+      <div class="st-wait"><span class="pill wait">${T('preparing')}</span><div class="countdown"><span class="cd">5</span><small> ${T('min')}</small></div><div class="ready-sub">${T('waitSub')}</div></div>
+      <div class="st-ready" style="display:none"><span class="pill ready">${T('ready')}</span><div class="ready-title">${T('readyTitle')}</div>
+        <div class="ready-sub">${T('readySub')}</div><div class="btn-got">${T('got')}</div></div>
     </div>
-    <div class="notif" style="opacity:0"><div class="ic">${BELL_W}</div><div style="flex:1"><div class="t1"><span>YourTurn</span><span>jetzt</span></div>
-      <div class="t2">Deine Bestellung ist fertig! #${esc(number)}</div></div></div>`;
+    <div class="notif" style="opacity:0"><div class="ic">${BELL_W}</div><div style="flex:1"><div class="t1"><span>YourTurn</span><span>${T('now')}</span></div>
+      <div class="t2">${T('notif')} #${esc(number)}</div></div></div>`;
 }
+
+// Every word the visuals show, per reel language (timeline.lang: de | en | ar). Wording from the YourTurn app/site.
+const STR = {
+  de: { place: 'Burger Haus', order: 'DEINE BESTELLUNG', preparing: '● In Zubereitung', min: 'min', waitSub: 'Wir rufen dich, sobald es fertig ist.', ready: '✓ Fertig',
+    readyTitle: 'Deine Bestellung ist fertig!', readySub: 'Bitte hol sie an der Theke ab.', got: 'Erhalten', now: 'jetzt', notif: 'Deine Bestellung ist fertig!',
+    s1: 'Nummer eintippen', add: 'Hinzufügen', s2: 'Gast scannt', qr: 'QR-Code an der Theke', s3: '„Fertig!“',
+    reward: '🎁 Belohnung: 1 Menü gratis', howFood: 'Wie war dein Essen?', rateSub: 'Bewerte uns bei Google', rateBtn: 'G  Auf Google bewerten',
+    tv: 'FERTIG ZUR ABHOLUNG', today: 'Bestellungen heute', avgWait: 'Ø Wartezeit', menu: 'SPEISEKARTE',
+    nodata: ['Kein Name', 'Keine Telefonnummer', 'Kein Konto'], gdpr: 'DSGVO-freundlich',
+    pager: ['Akku leer', 'Verloren', 'ab ca. 300 €'], pagerH: 'Pager',
+    old: ['ab ca. 300 € Anschaffung', 'Akkus laden, Geräte gehen verloren', 'Nur im Lokal', 'Gast muss zurückbringen'],
+    neu: ['Keine Hardware', 'Nichts zu laden oder verlieren', 'Gäste können draußen sitzen', 'Gast tippt „Erhalten“'],
+    badge: 'Kostenlos in der Startphase', button: 'Link in der Bio 👆',
+    items: [['Classic Burger', '8,90 €'], ['Cheese Burger', '9,50 €'], ['Pommes', '3,50 €'], ['Cola 0,5 l', '2,90 €']] },
+  en: { place: 'Burger Haus', order: 'YOUR ORDER', preparing: '● Being prepared', min: 'min', waitSub: "We'll call you as soon as it's ready.", ready: '✓ Ready',
+    readyTitle: 'Your order is ready!', readySub: 'Please pick it up at the counter.', got: 'Got my order', now: 'now', notif: 'Your order is ready!',
+    s1: 'Type the number', add: 'Add', s2: 'Guest scans', qr: 'QR code at the counter', s3: '“Ready!”',
+    reward: '🎁 Reward: 1 free menu', howFood: 'How was your food?', rateSub: 'Rate us on Google', rateBtn: 'G  Rate us on Google',
+    tv: 'READY FOR PICKUP', today: 'Orders today', avgWait: 'Avg. wait', menu: 'MENU',
+    nodata: ['No name', 'No phone number', 'No account'], gdpr: 'GDPR-friendly',
+    pager: ['Battery dead', 'Lost', 'from ~€300'], pagerH: 'Pagers',
+    old: ['From about €300 to buy', 'Batteries to charge, devices get lost', 'Only works inside', 'Guests must return the device'],
+    neu: ['No hardware needed', 'Nothing to charge or lose', 'Guests can sit outside', 'Guest just taps “Got it”'],
+    badge: 'Free during our launch phase', button: 'Link in bio 👆',
+    items: [['Classic Burger', '€8.90'], ['Cheese Burger', '€9.50'], ['Fries', '€3.50'], ['Cola 0.5 l', '€2.90']] },
+  ar: { place: 'مطعم الأصيل', order: 'طلبك', preparing: '● قيد التحضير', min: 'دقائق', waitSub: 'سنناديك فور جهوز طلبك.', ready: '✓ جاهز',
+    readyTitle: 'طلبك جاهز!', readySub: 'تفضّل باستلامه من الكاونتر.', got: 'استلمت طلبي', now: 'الآن', notif: 'طلبك جاهز!',
+    s1: 'اكتب الرقم', add: 'إضافة', s2: 'الضيف يمسح', qr: 'رمز QR عند الكاونتر', s3: '«جاهز!»',
+    reward: '🎁 المكافأة: وجبة مجانية', howFood: 'كيف كان طعامك؟', rateSub: 'قيّمنا على Google', rateBtn: 'التقييم على Google',
+    tv: 'جاهز للاستلام', today: 'طلبات اليوم', avgWait: 'متوسط الانتظار', menu: 'القائمة',
+    nodata: ['بدون اسم', 'بدون رقم هاتف', 'بدون حساب'], gdpr: 'متوافق مع حماية البيانات',
+    pager: ['البطارية فارغة', 'يضيع', 'من نحو 300 يورو'], pagerH: 'أجهزة النداء',
+    old: ['تكلفة تبدأ من نحو 300 يورو', 'بطاريات للشحن وأجهزة تضيع', 'داخل المحل فقط', 'على الضيف إعادة الجهاز'],
+    neu: ['بدون أي أجهزة', 'لا شيء يُشحن أو يضيع', 'الضيوف يجلسون في الخارج', 'الضيف ينقر «استلمت»'],
+    badge: 'مجاني خلال مرحلة الإطلاق', button: 'الرابط في البايو 👆',
+    items: [['شاورما دجاج', '6,50 €'], ['فلافل', '5,00 €'], ['بطاطا', '3,50 €'], ['عيران', '2,00 €']] },
+};
+let LANG = 'de';
+const T = (k) => (STR[LANG] || STR.de)[k] ?? STR.de[k];
 
 const S = {};
 
@@ -52,7 +91,7 @@ S.hook = (d) => {
 };
 
 S.pager = (d) => {
-  const labels = d.labels || ['Akku leer', 'Verloren', 'ab ca. 300 €'];
+  const labels = d.labels || T('pager');
   const pos = [[110, 1040], [560, 1130], [200, 1210]];
   const el = $(`<div class="scene"><div class="pager" style="left:340px;top:470px">
       ${[0, 1, 2, 3, 4, 5, 6, 7].map((i) => { const a = i / 8 * Math.PI * 2; return `<div class="led" style="left:${183 + Math.cos(a) * 160}px;top:${183 + Math.sin(a) * 160}px"></div>`; }).join('')}
@@ -91,13 +130,13 @@ S.phone_ready = (d) => {
 
 S.steps = (d) => {
   const el = $(`<div class="scene">
-    <div class="st st1"><div class="step-head"><span class="n">1</span><div class="t">Nummer eintippen</div></div>
+    <div class="st st1"><div class="step-head"><span class="n">1</span><div class="t">${T('s1')}</div></div>
       <div class="tablet"><div class="scr"><div class="tab-num"><span class="typed"></span></div><div class="keys">
-        ${['1', '2', '3', '5 min', '4', '5', '6', '10 min', '7', '8', '9', '15 min'].map((k) => `<div class="key" data-k="${k}" style="${k.includes('min') ? 'font-size:30px' : ''}">${k}</div>`).join('')}
-        <div class="key add">Hinzufügen</div><div class="key">0</div><div class="key">C</div></div></div></div></div>
-    <div class="st st2"><div class="step-head"><span class="n">2</span><div class="t">Gast scannt</div></div>
-      <div class="qr">${qrSvg()}</div><div class="qr-cap">QR-Code an der Theke</div></div>
-    <div class="st st3"><div class="step-head"><span class="n">3</span><div class="t">„Fertig!“</div></div></div></div>`);
+        ${['1', '2', '3', '5 min', '4', '5', '6', '10 min', '7', '8', '9', '15 min'].map((k) => `<div class="key" data-k="${k}" style="${k.includes('min') ? 'font-size:30px' : ''}">${k.replace('min', T('min') === 'دقائق' ? 'د' : T('min'))}</div>`).join('')}
+        <div class="key add">${T('add')}</div><div class="key">0</div><div class="key">C</div></div></div></div></div>
+    <div class="st st2"><div class="step-head"><span class="n">2</span><div class="t">${T('s2')}</div></div>
+      <div class="qr">${qrSvg()}</div><div class="qr-cap">${T('qr')}</div></div>
+    <div class="st st3"><div class="step-head"><span class="n">3</span><div class="t">${T('s3')}</div></div></div></div>`);
   const ph = phone(ticket('42'), { x: 280, y: 580 }); ph.style.transformOrigin = 'top center';
   el.querySelector('.st3').appendChild(ph);
   const st = [...el.querySelectorAll('.st')], typed = el.querySelector('.typed'), keys = el.querySelectorAll('.key');
@@ -135,26 +174,26 @@ S.feature = (d) => {
       <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:40px"><div style="font-weight:700;font-size:40px">${esc(d.place || 'Burger Bar')}</div>
       <div class="cnt" style="font-weight:700;font-size:44px;color:var(--yt)">0/8</div></div>
       <div class="stamps">${Array.from({ length: 8 }, () => `<div class="stamp">${CHECK}</div>`).join('')}</div>
-      <div class="rw" style="margin-top:40px;padding:26px;border-radius:28px;background:var(--yt-light);color:var(--yt-dark);font-weight:700;font-size:38px;text-align:center">🎁 Belohnung: 1 Menü gratis</div></div>`);
+      <div class="rw" style="margin-top:40px;padding:26px;border-radius:28px;background:var(--yt-light);color:var(--yt-dark);font-weight:700;font-size:38px;text-align:center">${T('reward')}</div></div>`);
     vis.appendChild(c); const st = [...c.querySelectorAll('.stamp')], cnt = c.querySelector('.cnt'), rw = c.querySelector('.rw');
     upd = (t, dur) => { const n = Math.min(8, Math.floor(clamp((t - .5) / (dur * .7)) * 8.999)); st.forEach((s, i) => s.classList.toggle('on', i < n));
       cnt.textContent = `${n}/8`; style(rw, { transform: `scale(${n === 8 ? 1 + .06 * Math.sin(t * 10) : 1})` }); };
   } else if (kind === 'reviews') {
     const c = $(`<div class="card" style="left:130px;top:640px;width:820px;padding:60px;text-align:center">
-      <div style="font-size:40px;font-weight:700;margin-bottom:16px">Wie war dein Essen?</div><div style="font-size:30px;color:var(--mute);margin-bottom:40px">Bewerte uns bei Google</div>
+      <div style="font-size:40px;font-weight:700;margin-bottom:16px">${T('howFood')}</div><div style="font-size:30px;color:var(--mute);margin-bottom:40px">${T('rateSub')}</div>
       <div class="stars">${Array.from({ length: 5 }, () => STAR('#e2e8f0')).join('')}</div>
-      <div style="margin-top:46px;padding:26px;border-radius:24px;background:var(--ink);color:#fff;font-weight:700;font-size:34px">G  Auf Google bewerten</div></div>`);
+      <div style="margin-top:46px;padding:26px;border-radius:24px;background:var(--ink);color:#fff;font-weight:700;font-size:34px">${T('rateBtn')}</div></div>`);
     vis.appendChild(c); const st = [...c.querySelectorAll('.stars path')];
     upd = (t, dur) => { const n = Math.floor(clamp((t - .4) / (dur * .5)) * 5.999); st.forEach((s, i) => s.setAttribute('fill', i < n ? '#f59e0b' : '#e2e8f0')); };
   } else if (kind === 'tv') {
-    const c = $(`<div class="tv"><div class="h">FERTIG ZUR ABHOLUNG</div><div class="grid">${['12', '13', '14', '15', '16', '17'].map((n) => `<div class="cell">${n}</div>`).join('')}</div></div>`);
+    const c = $(`<div class="tv"><div class="h">${T('tv')}</div><div class="grid">${['12', '13', '14', '15', '16', '17'].map((n) => `<div class="cell">${n}</div>`).join('')}</div></div>`);
     vis.appendChild(c); const cells = [...c.querySelectorAll('.cell')];
     upd = (t, dur) => cells.forEach((x, i) => { const k = p(t, .4 + i * dur * .1, .7 + i * dur * .1, back); style(x, { opacity: k, transform: `scale(${.5 + .5 * k})` }); });
   } else if (kind === 'stats') {
     const vals = [30, 45, 80, 100, 60, 40, 70];
     const c = $(`<div class="card" style="left:130px;top:620px;width:820px;padding:50px">
-      <div style="display:flex;justify-content:space-between;margin-bottom:30px"><div><div style="font-size:28px;color:var(--mute)">Bestellungen heute</div><div class="tot" style="font-size:80px;font-weight:700">0</div></div>
-      <div style="text-align:right"><div style="font-size:28px;color:var(--mute)">Ø Wartezeit</div><div style="font-size:80px;font-weight:700;color:var(--ok)">6 min</div></div></div>
+      <div style="display:flex;justify-content:space-between;margin-bottom:30px"><div><div style="font-size:28px;color:var(--mute)">${T('today')}</div><div class="tot" style="font-size:80px;font-weight:700">0</div></div>
+      <div style="text-align:right"><div style="font-size:28px;color:var(--mute)">${T('avgWait')}</div><div style="font-size:80px;font-weight:700;color:var(--ok)">6 ${T('min')}</div></div></div>
       <div class="bars">${vals.map(() => '<div class="bar"></div>').join('')}</div></div>`);
     vis.appendChild(c); const bars = [...c.querySelectorAll('.bar')], tot = c.querySelector('.tot');
     upd = (t, dur) => { const k = p(t, .3, dur * .7); bars.forEach((b, i) => { b.style.height = vals[i] * 3.4 * clamp(k * 1.3 - i * .05) + 'px'; }); tot.textContent = String(Math.round(184 * k)); };
@@ -164,8 +203,8 @@ S.feature = (d) => {
     vis.appendChild(ph); const band = ph.querySelector('.band');
     upd = (t, dur) => { band.style.background = cols[Math.floor(t / (dur / 4)) % 4]; };
   } else if (kind === 'menu') {
-    const items = d.items || [['Classic Burger', '8,90 €'], ['Cheese Burger', '9,50 €'], ['Pommes', '3,50 €'], ['Cola 0,5 l', '2,90 €']];
-    const ph = phone(`<div class="band" style="padding-bottom:30px"><div class="place"><div class="tile">B</div>Burger Haus</div><div class="lbl">SPEISEKARTE</div></div>
+    const items = d.items || T('items');
+    const ph = phone(`<div class="band" style="padding-bottom:30px"><div class="place"><div class="tile">${esc((d.place || 'Burger Haus')[0])}</div>${esc(d.place || 'Burger Haus')}</div><div class="lbl">${T('menu')}</div></div>
       <div style="padding:30px">${items.map(([n, pr]) => `<div class="mi" style="display:flex;justify-content:space-between;padding:26px 6px;border-bottom:2px solid var(--line);font-size:32px;font-weight:600"><span>${esc(n)}</span><span style="color:var(--yt)">${esc(pr)}</span></div>`).join('')}</div>`, { x: 280, y: 610 });
     ph.style.transform = 'scale(.62)'; ph.style.transformOrigin = 'top center'; vis.appendChild(ph); const mi = [...ph.querySelectorAll('.mi')];
     upd = (t) => mi.forEach((m, i) => { const k = p(t, .4 + i * .25, .8 + i * .25); style(m, { opacity: k, transform: `translateX(${(1 - k) * 60}px)` }); });
@@ -176,9 +215,9 @@ S.feature = (d) => {
     vis.appendChild(c); const chips = [...c.querySelectorAll('.chip')], lt = c.querySelector('.lt');
     upd = (t, dur) => { const i = Math.floor(t / (dur / 4)) % 4; chips.forEach((x, j) => x.classList.toggle('on', j === i)); lt.textContent = L[i][1]; lt.dir = L[i][0] === 'AR' ? 'rtl' : 'ltr'; };
   } else if (kind === 'nodata') {
-    const rows = d.rows || ['Kein Name', 'Keine Telefonnummer', 'Kein Konto'];
+    const rows = d.rows || T('nodata');
     const c = $(`<div class="card" style="left:150px;top:640px;width:780px;padding:56px">${rows.map((r) => `<div class="nr" style="display:flex;align-items:center;gap:24px;font-size:46px;font-weight:700;margin:18px 0"><span style="width:64px;height:64px;border-radius:50%;background:var(--bad);color:#fff;display:flex;align-items:center;justify-content:center;font-size:36px">✕</span>${esc(r)}</div>`).join('')}
-      <div style="margin-top:30px;padding:24px;border-radius:24px;background:var(--ok-light);color:var(--ok);font-weight:700;font-size:36px;text-align:center">DSGVO-freundlich</div></div>`);
+      <div style="margin-top:30px;padding:24px;border-radius:24px;background:var(--ok-light);color:var(--ok);font-weight:700;font-size:36px;text-align:center">${T('gdpr')}</div></div>`);
     vis.appendChild(c); const nr = [...c.querySelectorAll('.nr')];
     upd = (t) => nr.forEach((x, i) => { const k = p(t, .4 + i * .35, .75 + i * .35, back); style(x, { opacity: k, transform: `translateX(${(1 - k) * -60}px)` }); });
   }
@@ -196,9 +235,9 @@ S.fact = (d) => {
 };
 
 S.compare = (d) => {
-  const old = d.old || ['ab ca. 300 € Anschaffung', 'Akkus laden, Geräte gehen verloren', 'Nur im Lokal', 'Gast muss zurückbringen'];
-  const neu = d.new || ['Keine Hardware', 'Nichts zu laden oder verlieren', 'Gäste können draußen sitzen', 'Gast tippt „Erhalten“'];
-  const el = $(`<div class="scene"><div class="cmp"><div class="col old"><h3>Pager</h3>${old.map((r) => `<div class="row"><i>✕</i><span>${esc(r)}</span></div>`).join('')}</div>
+  const old = d.old || T('old');
+  const neu = d.new || T('neu');
+  const el = $(`<div class="scene"><div class="cmp"><div class="col old"><h3>${esc(d.oldTitle || T('pagerH'))}</h3>${old.map((r) => `<div class="row"><i>✕</i><span>${esc(r)}</span></div>`).join('')}</div>
     <div class="col new"><h3>YourTurn</h3>${neu.map((r) => `<div class="row"><i>✓</i><span>${esc(r)}</span></div>`).join('')}</div></div></div>`);
   const rows = [...el.querySelectorAll('.old .row')], rows2 = [...el.querySelectorAll('.new .row')], cols = [...el.querySelectorAll('.col')];
   return { el, update(t, dur) {
@@ -211,8 +250,8 @@ S.compare = (d) => {
 
 S.cta = (d) => {
   const el = $(`<div class="scene"><div class="cta-logo">${BELL}</div><div class="cta-name">YourTurn</div>
-    <div class="cta-badge">${esc(d.badge || 'Kostenlos in der Startphase')}</div><div class="cta-url">yourturnbell.com</div>
-    <div class="cta-btn">${esc(d.button || 'Link in der Bio 👆')}</div></div>`);
+    <div class="cta-badge">${esc(d.badge || T('badge'))}</div><div class="cta-url">yourturnbell.com</div>
+    <div class="cta-btn">${esc(d.button || T('button'))}</div></div>`);
   const logo = el.querySelector('.cta-logo'), parts = ['.cta-name', '.cta-badge', '.cta-url', '.cta-btn'].map((q) => el.querySelector(q));
   return { el, update(t) {
     const k = p(t, 0, .6, back); style(logo, { transform: `scale(${.3 + .7 * k}) rotate(${Math.sin(t * 9) * (t < 1.5 ? 10 : 3)}deg)`, opacity: clamp(k * 2) });
@@ -225,7 +264,8 @@ let TL = null; let built = [];
 const brandEl = () => document.getElementById('brand');
 
 window.loadTimeline = (tl) => {
-  TL = tl; const stage = document.getElementById('scenes'); stage.innerHTML = ''; built = [];
+  TL = tl; LANG = tl.lang || 'de'; document.documentElement.lang = LANG; document.body.classList.toggle('ar', LANG === 'ar');
+  document.getElementById('stage').dir = LANG === 'ar' ? 'rtl' : 'ltr'; const stage = document.getElementById('scenes'); stage.innerHTML = ''; built = [];
   for (const sc of tl.scenes) { const b = (S[sc.type] || S.hook)(sc.data || {}); stage.appendChild(b.el); built.push(b); }
   brandEl().innerHTML = `${BELL}<span>YourTurn</span>`;
   return document.fonts.ready.then(() => true);
@@ -237,7 +277,7 @@ function subtitleAt(sc, lt) {
   // mark every word inside *…* on its own, so a chunk boundary never splits an accent
   const marked = sc.say.replace(/\*([^*]+)\*/g, (_, g) => g.split(/\s+/).map((w) => `*${w}*`).join(' '));
   const words = marked.split(/\s+/).filter(Boolean); const chunks = []; let cur = [];
-  for (const w of words) { cur.push(w); if (cur.length >= 6 || /[.!?,:;–]\*?$/.test(w) && cur.length >= 3) { chunks.push(cur.join(' ')); cur = []; } }
+  for (const w of words) { cur.push(w); if (cur.length >= 6 || /[.!?,:;–،؟]\*?$/.test(w) && cur.length >= 3) { chunks.push(cur.join(' ')); cur = []; } }
   if (cur.length) chunks.push(cur.join(' '));
   // no lone last word ("sitzen."): it joins the chunk before
   while (chunks.length > 1 && !/\s/.test(chunks[chunks.length - 1].trim())) { const w = chunks.pop(); chunks[chunks.length - 1] += ' ' + w; }

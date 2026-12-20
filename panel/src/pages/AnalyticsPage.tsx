@@ -184,7 +184,7 @@ export default function AnalyticsPage() {
                       <span className="min-w-0 flex-1">
                         <span className="block truncate text-sm font-semibold">{r?.title ?? ((p.caption || '').split('\n')[0] || 'Post')}</span>
                         <span className="mt-1 flex items-center gap-2">
-                          {r && <KindBadge kind={r.kind} />}
+                          {r && <KindBadge kind={r.kind} lang={r.lang} />}
                           <span className="h-1.5 flex-1 overflow-hidden rounded-full bg-paper-alt">
                             <span className="block h-full rounded-full bg-accent" style={{ width: `${Math.max(3, (Math.max(0, v) / bestMax) * 100)}%` }} />
                           </span>

@@ -93,7 +93,7 @@ export default function PostedPage() {
                           <span className="block max-w-[18rem] truncate font-semibold">{r ? r.title : (m?.caption || '').split('\n')[0] || 'Post'}</span>
                         </span>
                       </td>
-                      <td className="px-4 py-2.5">{r ? <KindBadge kind={r.kind} /> : <Badge tone="slate" className="whitespace-nowrap">{/kahf/i.test(m?.caption ?? '') ? 'Friday Al-Kahf' : m?.type === 'REELS' ? 'Other reel' : 'Other post'}</Badge>}</td>
+                      <td className="px-4 py-2.5">{r ? <KindBadge kind={r.kind} lang={r.lang} /> : <Badge tone="slate" className="whitespace-nowrap">{/kahf/i.test(m?.caption ?? '') ? 'Friday Al-Kahf' : m?.type === 'REELS' ? 'Other reel' : 'Other post'}</Badge>}</td>
                       <td className="px-4 py-2.5 text-ink-soft" title={dateTime(at || null)}>{ago(at || null)}</td>
                       <td className="num px-4 py-2.5 text-right font-semibold">{n(m?.views)}</td>
                       <td className="num px-4 py-2.5 text-right">{n(m?.likes)}</td>

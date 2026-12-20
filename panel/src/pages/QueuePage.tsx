@@ -87,7 +87,7 @@ export default function QueuePage() {
                       <span className="line-clamp-2 text-sm font-semibold">{r.title}</span>
                       <span className="mt-0.5 line-clamp-1 text-xs text-ink-mute">{r.caption.split('\n')[0]}</span>
                       <span className="mt-1.5 flex flex-wrap items-center gap-2 text-xs text-ink-soft">
-                        <KindBadge kind={r.kind} />
+                        <KindBadge kind={r.kind} lang={r.lang} />
                         <span className="num">{r.duration}s</span>
                         <span>·</span>
                         {s.config.enabled ? <span className={i === 0 ? 'font-semibold text-ok' : ''}>{slotText(p)}</span> : <span className="text-ink-mute">paused</span>}
@@ -137,7 +137,7 @@ export default function QueuePage() {
                           </span>
                         </span>
                       </td>
-                      <td className="px-4 py-2.5"><KindBadge kind={r.kind} /></td>
+                      <td className="px-4 py-2.5"><KindBadge kind={r.kind} lang={r.lang} /></td>
                       <td className="num px-4 py-2.5 text-right">{r.duration}s</td>
                       <td className="px-4 py-2.5 text-ink-soft" title={dateTime(r.reviewed ?? null)}>{ago(r.reviewed ?? null)}</td>
                       <td className="px-4 py-2.5">{s.config.enabled ? (i === 0 ? <Badge tone="green">{slotText(p)}</Badge> : slotText(p)) : <span className="text-ink-mute">paused</span>}</td>

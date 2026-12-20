@@ -1,4 +1,4 @@
-"""YourTurn reels (page @yourturnbell): script -> German voice-over -> animated frames -> MP4 + cover + preview sheet.
+"""YourTurn reels (page @yourturnbell): script -> voice-over (German, English or Arabic) -> animated frames -> MP4 + cover + preview sheet.
 
     python3 make_yourturn.py <script_id> [--out staging]     # renders one reel, prints its meta as JSON
     python3 make_yourturn.py --list                          # script ids in pages/yourturn/scripts.json
@@ -20,12 +20,19 @@ HERE = Path(__file__).parent
 PAGE = HERE / "pages" / "yourturn"
 RENDER = PAGE / "render"
 SCRIPTS = PAGE / "scripts.json"
-VOICE = "de-DE-ConradNeural"
+# one clear male voice per reel language (script field "lang", default de): (edge-tts voice, speed)
+VOICES = {"de": ("de-DE-ConradNeural", "+4%"), "en": ("en-US-AndrewNeural", "+2%"), "ar": ("ar-SA-HamedNeural", "+0%")}
 FPS = 30
 PAUSE = 0.35
 MIN_DUR = {"hook": 2.2, "pager": 3.0, "phone_ready": 3.6, "steps": 5.4, "feature": 3.4, "fact": 3.0, "compare": 5.0, "cta": 3.6}
 MAX_TOTAL = 30.0
-CTA_LINE = "👉 Kostenlos in der Startphase – Link in der Bio"
+CTA_LINE = {"de": "👉 Kostenlos in der Startphase – Link in der Bio",
+            "en": "👉 Free during our launch phase – link in bio",
+            "ar": "👆 مجاني خلال مرحلة الإطلاق – الرابط في البايو"}
+# voice clean-up: cut rumble and hiss, a little less boom, a little more presence, gentle compression, no clicks
+VOICE_FX = ("aresample=48000,highpass=f=85,lowpass=f=11500,equalizer=f=220:t=q:w=1:g=-2,"
+            "equalizer=f=3200:t=q:w=1.2:g=2.5,acompressor=threshold=-20dB:ratio=2.5:attack=6:release=120:makeup=2,"
+            "afade=t=in:d=0.02")
 
 
 def scene_duration(kind, audio):
@@ -44,11 +51,15 @@ def find_script(sid):
     sys.exit(f"no script {sid!r} in {SCRIPTS}")
 
 
+def lang_of(s):
+    return s.get("lang", "de")
+
+
 def caption(s):
-    tags = " ".join(s.get("tags", [])[:5])
-    return (f"{s['caption_de'].strip()}\n\n{CTA_LINE}\n\n—\n"
-            f"EN: {s['caption_en'].strip()}\n\n"
-            f"AR: {s['caption_ar'].strip()}\n\n{tags}").strip()
+    """The reel's own language first with its call to action, then the other two languages, then up to 5 tags."""
+    lang, tags = lang_of(s), " ".join(s.get("tags", [])[:5])
+    others = "\n\n".join(f"{k.upper()}: {s['caption_' + k].strip()}" for k in ("de", "en", "ar") if k != lang)
+    return f"{s['caption_' + lang].strip()}\n\n{CTA_LINE[lang]}\n\n—\n{others}\n\n{tags}".strip()
 
 
 def probe(path):
@@ -57,10 +68,11 @@ def probe(path):
     return float(out.strip())
 
 
-def tts(text, out):
+def tts(text, out, lang="de"):
     clean = text.replace("*", "")
+    voice, rate = VOICES[lang]
     for _ in range(3):
-        r = subprocess.run(["edge-tts", "--voice", VOICE, "--rate=+4%", "--text", clean, "--write-media", str(out)],
+        r = subprocess.run(["edge-tts", "--voice", voice, f"--rate={rate}", "--text", clean, "--write-media", str(out)],
                            capture_output=True, text=True)
         if r.returncode == 0 and out.exists() and out.stat().st_size > 1000:
             return probe(out)
@@ -98,7 +110,7 @@ def build(s, out_dir):
     scenes, t = [], 0.0
     for i, sc in enumerate(s["scenes"]):
         audio = tmp / f"v{i}.mp3"
-        a = tts(sc["say"], audio) if sc.get("say") else 0.0
+        a = tts(sc.get("speak") or sc["say"], audio, lang_of(s)) if sc.get("say") else 0.0  # speak: how the voice says it
         dur = scene_duration(sc["type"], a)
         scenes.append({"type": sc["type"], "start": round(t, 2), "dur": dur, "audio": round(a, 2), "say": sc.get("say", ""),
                        "data": sc.get("data", {}), "file": str(audio) if a else None})
@@ -106,7 +118,7 @@ def build(s, out_dir):
     total = round(t, 2)
     if total > MAX_TOTAL:
         sys.exit(f"{s['id']}: {total:.1f}s is longer than {MAX_TOTAL:.0f}s, shorten the voice-over")
-    tl = {"fps": FPS, "total": total, "scenes": scenes}
+    tl = {"fps": FPS, "total": total, "lang": lang_of(s), "scenes": scenes}
     tl_path = tmp / "timeline.json"
     tl_path.write_text(json.dumps(tl, ensure_ascii=False))
 
@@ -120,12 +132,13 @@ def build(s, out_dir):
     for sc in scenes:
         if sc["file"]:
             inputs += ["-i", sc["file"]]
-            parts.append((len(inputs) // 2 - 1, sc["start"] + 0.1, 1.0))
+            parts.append((len(inputs) // 2 - 1, sc["start"] + 0.1, 1.0, True))
     for r in ready_times(tl):
         inputs += ["-i", str(ding_f)]
-        parts.append((len(inputs) // 2 - 1, r, 0.6))
-    chains = [f"[{k + 1}:a]adelay={int(d * 1000)}|{int(d * 1000)},volume={v}[a{k}]" for k, d, v in parts]
-    mix = "".join(f"[a{k}]" for k, _, _ in parts) + f"amix=inputs={len(parts)}:normalize=0,loudnorm=I=-15:TP=-1.5:LRA=11,apad,atrim=0:{total}[aout]"
+        parts.append((len(inputs) // 2 - 1, r, 0.32, False))
+    chains = [f"[{k + 1}:a]{VOICE_FX + ',' if fx else 'aresample=48000,'}adelay={int(d * 1000)}|{int(d * 1000)},volume={v}[a{k}]"
+              for k, d, v, fx in parts]
+    mix = "".join(f"[a{k}]" for k, *_ in parts) + f"amix=inputs={len(parts)}:normalize=0,loudnorm=I=-15:TP=-1.5:LRA=11,apad,atrim=0:{total}[aout]"
     video = out_dir / f"{s['id']}.mp4"
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(silent), *inputs, "-filter_complex", ";".join(chains + [mix]),
                     "-map", "0:v", "-map", "[aout]", "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-ac", "2",
@@ -143,7 +156,7 @@ def build(s, out_dir):
         sheet.paste(im, (12 + i * 372, 12))
     sheet.save(out_dir / f"{s['id']}.png")
     shutil.rmtree(tmp, ignore_errors=True)
-    return {"id": s["id"], "kind": "yourturn", "page": "yourturn", "title": s["title"], "series": s.get("series"),
+    return {"id": s["id"], "kind": "yourturn", "page": "yourturn", "title": s["title"], "series": s.get("series"), "lang": lang_of(s),
             "caption": caption(s), "duration": total, "video": str(video), "cover": str(out_dir / f"{s['id']}-cover.jpg"),
             "preview": str(out_dir / f"{s['id']}.png")}
 

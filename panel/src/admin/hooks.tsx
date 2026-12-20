@@ -1,6 +1,6 @@
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import { BellRing, BookOpen, CircleDot, HandHeart, Puzzle, ScrollText, Sparkle } from 'lucide-react';
-import { api, type Action, type Kind, type PanelState, type Reel, type Status } from './api';
+import { api, type Action, type Kind, type Lang, type PanelState, type Reel, type Status } from './api';
 import { useToast } from './toast';
 import { Badge } from './ui';
 
@@ -66,9 +66,17 @@ export const KIND: Record<Kind, { label: string; tone: 'green' | 'violet' | 'ora
   yourturn: { label: 'YourTurn', tone: 'orange', icon: BellRing },
 };
 
-export function KindBadge({ kind }: { kind: Kind }) {
+const LANG_NAME: Record<Lang, string> = { de: 'German', en: 'English', ar: 'Arabic' };
+
+/** The reel's type; a YourTurn reel also shows its language (DE / EN / AR). */
+export function KindBadge({ kind, lang }: { kind: Kind; lang?: Lang }) {
   const k = KIND[kind] ?? KIND.ayah;
-  return <Badge tone={k.tone}><k.icon className="h-3 w-3" aria-hidden="true" /> {k.label}</Badge>;
+  return (
+    <Badge tone={k.tone}>
+      <k.icon className="h-3 w-3" aria-hidden="true" /> {k.label}
+      {kind === 'yourturn' && <span title={`${LANG_NAME[lang ?? 'de']} reel`}>· {(lang ?? 'de').toUpperCase()}</span>}
+    </Badge>
+  );
 }
 
 export const STATUS: Record<Status, { label: string; tone: 'orange' | 'green' | 'red' | 'blue' | 'slate' }> = {

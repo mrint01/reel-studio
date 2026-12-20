@@ -248,8 +248,8 @@ def generate_yourturn(args):
         subprocess.run(["gh", "release", "upload", RELEASE_TAG, str(mp4), str(png), str(small), str(cover), "--clobber"],
                        check=True, cwd=HERE)
         item = {"id": item_id, "kind": "yourturn", "page": PAGE_ID, "script": sid, "title": meta["title"],
-                "series": meta.get("series"), "caption": cap, "cover": True, **stats, "checks": checks,
-                "status": "pending" if all(checks.values()) else "rejected",
+                "series": meta.get("series"), "lang": meta.get("lang", "de"), "caption": cap, "cover": True, **stats,
+                "checks": checks, "status": "pending" if all(checks.values()) else "rejected",
                 "review": None if all(checks.values()) else "failed automatic checks", "created": now()}
         q["items"].append(item)
         save(QUEUE, q)
@@ -507,6 +507,13 @@ def next_item(slot=None, kind=None):
         approved.sort(key=lambda it: it.get("number", 0))
     if kind == "story":  # Adam -> Muhammad ﷺ, each prophet's parts in order
         approved.sort(key=lambda it: it.get("order", 0))
+    cycle = PAGE_CFG.get("lang_cycle")
+    if cycle and approved:  # languages take turns (page.json lang_cycle, e.g. de en de ar de), counted over the posts so far
+        n = sum(1 for it in q["items"] if it["kind"] == kind and it["status"] == "posted")
+        for k in range(len(cycle)):
+            pick = [it for it in approved if it.get("lang", "de") == cycle[(n + k) % len(cycle)]]
+            if pick:
+                return pick[0]
     return approved[0] if approved else None
 
 

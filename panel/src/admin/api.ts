@@ -1,10 +1,13 @@
 export type Status = 'pending' | 'approved' | 'rejected' | 'posted' | 'failed';
+export type Lang = 'de' | 'en' | 'ar';
 export type Kind = 'ayah' | 'dua' | 'asma' | 'tasbih' | 'quiz' | 'story' | 'yourturn';
 
 // ---------- Reel Studio pages ----------
 /** One Instagram page managed here. Its slots are on its own clock (tz). Same as pipeline.py / pages/<id>/page.json. */
 export interface PageInfo {
   id: 'tilawah' | 'yourturn'; name: string; handle: string; tz: string; tzLabel: string;
+  /** reel languages taking turns, counted over the posts so far (same as lang_cycle in pages/<id>/page.json) */
+  langCycle?: Lang[];
   make: string; review: string; kinds: Kind[];
   slots: { time: string; kind: Kind; label: string; days?: number[] }[];
 }
@@ -21,7 +24,7 @@ export const PAGES: PageInfo[] = [
       { time: '21:00', kind: 'quiz', label: 'Quiz' },
     ] },
   { id: 'yourturn', name: 'YourTurn', handle: 'yourturnbell', tz: 'Europe/Berlin', tzLabel: 'Berlin', make: '04:00', review: '04:30',
-    kinds: ['yourturn'],
+    kinds: ['yourturn'], langCycle: ['de', 'en', 'de', 'ar', 'de'],
     slots: [{ time: '15:00', kind: 'yourturn', label: 'YourTurn reel' }] },
 ];
 const PAGE_KEY = 'rs.page';
@@ -52,6 +55,8 @@ export interface Reel {
   size_mb?: number;
   mean_volume_db?: number;
   checks: Record<string, boolean>;
+  /** YourTurn: language of the voice-over and on-screen text */
+  lang?: Lang;
   status: Status;
   review: string | null;
   created: string;
@@ -276,6 +281,7 @@ export const slotKey = (at: Date, time: string) => `${new Date(at.getTime() + TZ
  */
 export function upcoming(items: Reel[], n: number, from = new Date(), slots: Record<string, SlotEntry> = {}): Upcoming[] {
   const left = items.filter((i) => i.status === 'approved' && !i.post_at);
+  const taken: Partial<Record<Kind, number>> = {};
   const take = (kind: Kind, day: Date) => {
     let pool = left.filter((r) => r.kind === kind);
     if (kind === 'asma') pool.sort((x, y) => (x.number ?? 0) - (y.number ?? 0));
@@ -286,8 +292,16 @@ export function upcoming(items: Reel[], n: number, from = new Date(), slots: Rec
       const want = DUA_BY_DAY[tunis.getUTCDay()];
       pool = [...pool.filter((r) => r.category === want), ...pool.filter((r) => r.category !== want)];
     }
+    const cycle = PAGE.langCycle;
+    if (cycle && pool.length) { // languages take turns, as next_item in pipeline.py
+      const n = items.filter((i) => i.kind === kind && i.status === 'posted').length + (taken[kind] ?? 0);
+      for (let k = 0; k < cycle.length; k++) {
+        const hit = pool.filter((r) => (r.lang ?? 'de') === cycle[(n + k) % cycle.length]);
+        if (hit.length) { pool = [...hit, ...pool.filter((r) => !hit.includes(r))]; break; }
+      }
+    }
     const r = pool[0] ?? null;
-    if (r) left.splice(left.indexOf(r), 1);
+    if (r) { left.splice(left.indexOf(r), 1); taken[kind] = (taken[kind] ?? 0) + 1; }
     return r;
   };
   // the story slot counts once a story is in the queue (as in pipeline.py slots_on)

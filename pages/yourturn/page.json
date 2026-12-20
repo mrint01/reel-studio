@@ -8,5 +8,6 @@
   "release": "yourturn-queue",
   "secrets_suffix": "YOURTURN",
   "stock": 5,
-  "languages": ["de", "en", "ar"]
+  "languages": ["de", "en", "ar"],
+  "lang_cycle": ["de", "en", "de", "ar", "de"]
 }

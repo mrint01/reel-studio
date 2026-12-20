@@ -127,7 +127,7 @@ export default function OverviewPage() {
                 {p.reel ? <Thumb state={s} reel={p.reel} className="h-12 w-[27px]" /> : <span className="h-12 w-[27px] shrink-0 rounded bg-paper-alt" />}
                 <span className="min-w-0 flex-1">
                   <span className={cn('block truncate', p.reel ? 'font-medium' : 'italic text-ink-mute')}>{p.reel ? p.reel.title : `Nothing approved yet: skipped`}</span>
-                  <span className="flex items-center gap-1.5 text-xs text-ink-mute"><KindBadge kind={p.kind} /> {p.reel ? `${p.reel.duration}s` : ''}</span>
+                  <span className="flex items-center gap-1.5 text-xs text-ink-mute"><KindBadge kind={p.kind} lang={p.reel?.lang} /> {p.reel ? `${p.reel.duration}s` : ''}</span>
                 </span>
                 <span className="flex shrink-0 items-center gap-1 text-xs text-ink-mute"><Clock3 className="h-3.5 w-3.5" aria-hidden="true" /> {s.config.enabled ? slotText(p) : 'paused'}</span>
               </li>

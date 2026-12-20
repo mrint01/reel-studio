@@ -1229,5 +1229,844 @@
       "#gastro",
       "#digitalisierung"
     ]
+  },
+  {
+    "id": "yt-025",
+    "lang": "ar",
+    "series": "for-business",
+    "title": "لأصحاب محلات الشاورما",
+    "scenes": [
+      {
+        "type": "hook",
+        "say": "إلى كل صاحب *محل شاورما*.",
+        "data": {
+          "lines": [
+            "إلى كل صاحب",
+            "محل شاورما"
+          ],
+          "accent": [
+            1
+          ],
+          "emoji": "🌯"
+        }
+      },
+      {
+        "type": "hook",
+        "say": "وقت الذروة، والكل يسأل: *طلبي جاهز؟*",
+        "data": {
+          "lines": [
+            "وقت الذروة…",
+            "«طلبي",
+            "جاهز؟»"
+          ],
+          "accent": [
+            1,
+            2
+          ]
+        }
+      },
+      {
+        "type": "phone_ready",
+        "say": "مع YourTurn يجلس ضيفك مرتاحًا، و*يرنّ هاتفه* عندما يجهز الطلب.",
+        "data": {
+          "readyAt": 0.4,
+          "number": "23",
+          "place": "شاورما الشام"
+        },
+        "speak": "مع يور تيرن يجلس ضيفك مرتاحًا، ويرنّ هاتفه عندما يجهز الطلب."
+      },
+      {
+        "type": "cta",
+        "say": "بدون تطبيق وبدون أجهزة. *مجانًا* في مرحلة الإطلاق.",
+        "data": {}
+      }
+    ],
+    "caption_de": "Mittags ist die Theke voll und jeder fragt: „Ist meins fertig?“ 🌯 Mit YourTurn klingelt das Handy deiner Gäste, sobald die Bestellung fertig ist. Ohne App, ohne Pager.",
+    "caption_en": "Lunch rush, a full counter, and everyone asks \"is mine ready?\" 🌯 With YourTurn your guests' phone rings when the order is ready. No app, no pagers.",
+    "caption_ar": "وقت الذروة، الكاونتر ممتلئ والجميع يسأل: «طلبي جاهز؟» 🌯\nمع YourTurn يجلس ضيفك مرتاحًا ويرنّ هاتفه عندما يجهز طلبه. بدون تطبيق، بدون أجهزة نداء، وبدون بيانات شخصية.",
+    "tags": [
+      "#شاورما",
+      "#مطاعم_ألمانيا",
+      "#أصحاب_المطاعم",
+      "#döner",
+      "#gastronomie"
+    ]
+  },
+  {
+    "id": "yt-026",
+    "lang": "ar",
+    "series": "pager-vs-phone",
+    "title": "وداعًا لأجهزة النداء",
+    "scenes": [
+      {
+        "type": "hook",
+        "say": "ما زلت تستخدم *أجهزة النداء*؟",
+        "data": {
+          "lines": [
+            "ما زلت تستخدم",
+            "أجهزة النداء؟"
+          ],
+          "accent": [
+            1
+          ],
+          "emoji": "📟"
+        }
+      },
+      {
+        "type": "pager",
+        "say": "البطارية فارغة، والجهاز يضيع، والجديد غالٍ.",
+        "data": {}
+      },
+      {
+        "type": "phone_ready",
+        "say": "مع YourTurn يرنّ *هاتف ضيفك* بدلًا من الجهاز.",
+        "data": {
+          "readyAt": 0.35,
+          "number": "42",
+          "place": "مطعم الأصيل"
+        },
+        "speak": "مع يور تيرن يرنّ هاتف ضيفك بدلًا من الجهاز."
+      },
+      {
+        "type": "steps",
+        "say": "اكتب الرقم. الضيف يمسح الرمز. *جاهز*.",
+        "data": {}
+      },
+      {
+        "type": "cta",
+        "say": "بدون تطبيق وبدون أجهزة. ابدأ الآن *مجانًا*.",
+        "data": {}
+      }
+    ],
+    "caption_de": "Pager gehen verloren, Akkus sind leer – und neue kosten ab ca. 300 €. 📟 Mit YourTurn klingelt das eigene Handy deiner Gäste. Ohne App, ohne Hardware.",
+    "caption_en": "Pagers get lost, batteries die, and new ones cost from about €300. 📟 With YourTurn your guests' own phone rings. No app, no hardware.",
+    "caption_ar": "أجهزة النداء تضيع وتفرغ بطارياتها، وثمن الجديد منها يبدأ من نحو 300 يورو. 📟\nمع YourTurn يرنّ هاتف الضيف نفسه عندما يجهز الطلب. اكتب الرقم، الضيف يمسح رمز QR، وانتهى.",
+    "tags": [
+      "#مطاعم",
+      "#أصحاب_المطاعم",
+      "#مطاعم_ألمانيا",
+      "#gastronomie",
+      "#restaurant"
+    ]
+  },
+  {
+    "id": "yt-027",
+    "lang": "ar",
+    "series": "compare",
+    "title": "أجهزة النداء مقابل YourTurn",
+    "scenes": [
+      {
+        "type": "hook",
+        "say": "أجهزة النداء أم *YourTurn*؟",
+        "data": {
+          "lines": [
+            "أجهزة النداء",
+            "أم YourTurn؟"
+          ],
+          "accent": [
+            1
+          ],
+          "emoji": "🤔"
+        },
+        "speak": "أجهزة النداء أم يور تيرن؟"
+      },
+      {
+        "type": "compare",
+        "say": "أجهزة النداء تكلّف وتضيع وتحتاج إلى شحن. أمّا YourTurn فيعمل على *هاتف الضيف*.",
+        "data": {},
+        "speak": "أجهزة النداء تكلّف وتضيع وتحتاج إلى شحن. أمّا يور تيرن فيعمل على هاتف الضيف."
+      },
+      {
+        "type": "cta",
+        "say": "*مجانًا* في مرحلة الإطلاق. الرابط في البايو.",
+        "data": {}
+      }
+    ],
+    "caption_de": "Pager vs. YourTurn: keine Anschaffung, nichts zu laden, nichts zu verlieren – und deine Gäste können draußen sitzen.",
+    "caption_en": "Pagers vs. YourTurn: nothing to buy, nothing to charge, nothing to lose – and your guests can sit outside.",
+    "caption_ar": "أجهزة النداء مقابل YourTurn ⚖️\nلا شراء، لا شحن، لا أجهزة تضيع – ويمكن لضيوفك الجلوس في الخارج. ينقر الضيف «استلمت» وانتهى الأمر.",
+    "tags": [
+      "#مطاعم",
+      "#أصحاب_المطاعم",
+      "#مطاعم_ألمانيا",
+      "#gastronomie",
+      "#restaurant"
+    ]
+  },
+  {
+    "id": "yt-028",
+    "lang": "ar",
+    "series": "three-steps",
+    "title": "ثلاث خطوات فقط",
+    "scenes": [
+      {
+        "type": "hook",
+        "say": "جهاز نداء رقمي في *ثلاث خطوات*.",
+        "data": {
+          "lines": [
+            "جهاز نداء رقمي",
+            "في ثلاث خطوات"
+          ],
+          "accent": [
+            1
+          ],
+          "emoji": "⚡"
+        }
+      },
+      {
+        "type": "steps",
+        "say": "اكتب رقم الطلب. الضيف يمسح رمز QR. وعندما يجهز، *يرنّ هاتفه*.",
+        "data": {}
+      },
+      {
+        "type": "cta",
+        "say": "بدون تطبيق وبدون تسجيل. جرّبه *مجانًا*.",
+        "data": {}
+      }
+    ],
+    "caption_de": "So einfach geht's: Nummer eintippen, Gast scannt, „Fertig!“ – und das Handy klingelt. ⚡",
+    "caption_en": "That simple: type the number, guest scans, tap \"Ready\" – and their phone rings. ⚡",
+    "caption_ar": "بهذه البساطة ⚡\n١. يكتب فريقك رقم الطلب\n٢. يمسح الضيف رمز QR عند الكاونتر\n٣. نقرة على «جاهز» – ويرنّ هاتف الضيف\nبدون تطبيق وبدون تسجيل.",
+    "tags": [
+      "#مطاعم",
+      "#أصحاب_المطاعم",
+      "#مطاعم_ألمانيا",
+      "#gastronomie",
+      "#restaurant"
+    ]
+  },
+  {
+    "id": "yt-029",
+    "lang": "ar",
+    "series": "for-business",
+    "title": "للمخابز ومحلات الحلويات",
+    "scenes": [
+      {
+        "type": "hook",
+        "say": "للمخابز ومحلات *الحلويات*.",
+        "data": {
+          "lines": [
+            "للمخابز",
+            "ومحلات",
+            "الحلويات"
+          ],
+          "accent": [
+            2
+          ],
+          "emoji": "🥐"
+        }
+      },
+      {
+        "type": "phone_ready",
+        "say": "يجلس الزبون، ويصله التنبيه على *هاتفه* عندما يجهز طلبه.",
+        "data": {
+          "readyAt": 0.4,
+          "number": "8",
+          "place": "حلويات الشام"
+        }
+      },
+      {
+        "type": "feature",
+        "say": "ومع بطاقة الأختام الرقمية يعود إليك *الزبائن الدائمون*.",
+        "data": {
+          "kind": "stamp",
+          "tag": "جديد",
+          "title": "بطاقة أختام *رقمية*",
+          "place": "حلويات الشام"
+        }
+      },
+      {
+        "type": "cta",
+        "say": "بدون تطبيق وبدون أجهزة. *مجانًا* في مرحلة الإطلاق.",
+        "data": {}
+      }
+    ],
+    "caption_de": "Für Bäckereien und Konditoreien 🥐 Das Handy klingelt, wenn die Bestellung fertig ist – und die digitale Stempelkarte bringt Stammgäste zurück.",
+    "caption_en": "For bakeries and sweet shops 🥐 The phone rings when the order is ready – and the digital stamp card brings regulars back.",
+    "caption_ar": "للمخابز ومحلات الحلويات 🥐\nيصل التنبيه إلى هاتف الزبون عندما يجهز طلبه، وكل طلب يضيف ختمًا على بطاقة الأختام الرقمية. عندما تمتلئ البطاقة: وجبة مجانية. بدون تطبيق وبدون تسجيل.",
+    "tags": [
+      "#حلويات",
+      "#مخبز",
+      "#مطاعم_ألمانيا",
+      "#أصحاب_المطاعم",
+      "#bäckerei"
+    ]
+  },
+  {
+    "id": "yt-030",
+    "lang": "ar",
+    "series": "feature",
+    "title": "بدون بيانات شخصية",
+    "scenes": [
+      {
+        "type": "hook",
+        "say": "بدون اسم. بدون *رقم هاتف*.",
+        "data": {
+          "lines": [
+            "بدون اسم.",
+            "بدون",
+            "رقم هاتف."
+          ],
+          "accent": [
+            2
+          ],
+          "emoji": "🔒"
+        }
+      },
+      {
+        "type": "feature",
+        "say": "لا اسم، ولا رقم هاتف، ولا حساب. وكل شيء يُحذف خلال *30 يومًا*.",
+        "data": {
+          "kind": "nodata",
+          "tag": "حماية البيانات",
+          "title": "بدون *بيانات شخصية*"
+        }
+      },
+      {
+        "type": "cta",
+        "say": "متوافق مع حماية البيانات. جرّبه *مجانًا*.",
+        "data": {}
+      }
+    ],
+    "caption_de": "Kein Name, keine Telefonnummer, kein Konto. 🔒 YourTurn speichert keine persönlichen Daten deiner Gäste – nach spätestens 30 Tagen ist alles gelöscht.",
+    "caption_en": "No name, no phone number, no account. 🔒 YourTurn stores no personal data about your guests – everything is deleted after 30 days at the latest.",
+    "caption_ar": "لا اسم، لا رقم هاتف، لا حساب. 🔒\nلا يحفظ YourTurn أي بيانات شخصية عن ضيوفك – ويُحذف كل شيء خلال 30 يومًا على الأكثر. مثالي لقوانين حماية البيانات في ألمانيا.",
+    "tags": [
+      "#مطاعم",
+      "#أصحاب_المطاعم",
+      "#مطاعم_ألمانيا",
+      "#gastronomie",
+      "#restaurant"
+    ]
+  },
+  {
+    "id": "yt-031",
+    "lang": "ar",
+    "series": "feature",
+    "title": "أربع لغات",
+    "scenes": [
+      {
+        "type": "hook",
+        "say": "ضيوفك يتكلمون *لغات مختلفة*؟",
+        "data": {
+          "lines": [
+            "ضيوفك يتكلمون",
+            "لغات مختلفة؟"
+          ],
+          "accent": [
+            1
+          ],
+          "emoji": "🌍"
+        }
+      },
+      {
+        "type": "feature",
+        "say": "الألمانية والإنجليزية والتركية والعربية، تلقائيًا *حسب لغة هاتف* الضيف.",
+        "data": {
+          "kind": "languages",
+          "tag": "أربع لغات",
+          "title": "كل ضيف *بلغته*"
+        }
+      },
+      {
+        "type": "cta",
+        "say": "بدون تطبيق وبدون أجهزة. *مجانًا* في مرحلة الإطلاق.",
+        "data": {}
+      }
+    ],
+    "caption_de": "Deutsch, Englisch, Türkisch und Arabisch – YourTurn passt sich automatisch der Sprache des Handys an. 🌍",
+    "caption_en": "German, English, Turkish and Arabic – YourTurn matches your guests' phone language automatically. 🌍",
+    "caption_ar": "الألمانية والإنجليزية والتركية والعربية 🌍\nصفحة الطلب تظهر تلقائيًا بلغة هاتف ضيفك – فيفهم كل ضيف متى يجهز طلبه.",
+    "tags": [
+      "#مطاعم",
+      "#أصحاب_المطاعم",
+      "#مطاعم_ألمانيا",
+      "#gastronomie",
+      "#restaurant"
+    ]
+  },
+  {
+    "id": "yt-032",
+    "lang": "ar",
+    "series": "feature",
+    "title": "تقييمات Google أكثر",
+    "scenes": [
+      {
+        "type": "hook",
+        "say": "تريد *تقييمات أكثر* على Google؟",
+        "data": {
+          "lines": [
+            "تريد",
+            "تقييمات أكثر",
+            "على Google؟"
+          ],
+          "accent": [
+            1
+          ],
+          "emoji": "⭐"
+        }
+      },
+      {
+        "type": "feature",
+        "say": "بعد الاستلام نطلب من الضيوف الراضين *تقييمًا على Google*.",
+        "data": {
+          "kind": "reviews",
+          "tag": "تقييمات Google",
+          "title": "تقييمات *5 نجوم* أكثر"
+        }
+      },
+      {
+        "type": "cta",
+        "say": "كل هذا بدون تطبيق. *مجانًا* في مرحلة الإطلاق.",
+        "data": {}
+      }
+    ],
+    "caption_de": "Mehr 5-Sterne-Bewertungen: Nach der Abholung bittet YourTurn zufriedene Gäste um eine Google-Bewertung. ⭐",
+    "caption_en": "More 5-star reviews: after pickup, YourTurn asks happy guests for a Google review. ⭐",
+    "caption_ar": "تقييمات 5 نجوم أكثر ⭐\nبعد استلام الطلب يطلب YourTurn من الضيوف الراضين تقييم مطعمك على Google – تلقائيًا.",
+    "tags": [
+      "#مطاعم",
+      "#أصحاب_المطاعم",
+      "#مطاعم_ألمانيا",
+      "#gastronomie",
+      "#restaurant"
+    ]
+  },
+  {
+    "id": "yt-033",
+    "lang": "en",
+    "series": "pager-vs-phone",
+    "title": "Still handing out pagers?",
+    "scenes": [
+      {
+        "type": "hook",
+        "say": "Still handing out *pagers*?",
+        "data": {
+          "lines": [
+            "Still handing",
+            "out pagers?"
+          ],
+          "accent": [
+            1
+          ],
+          "emoji": "📟"
+        }
+      },
+      {
+        "type": "pager",
+        "say": "Dead batteries. Lost devices. And they cost a lot.",
+        "data": {
+          "labels": [
+            "Battery dead",
+            "Lost",
+            "from ~€300"
+          ]
+        }
+      },
+      {
+        "type": "phone_ready",
+        "say": "With YourTurn, your *guest's own phone* rings instead.",
+        "data": {
+          "readyAt": 0.35,
+          "number": "42",
+          "place": "Burger Haus"
+        }
+      },
+      {
+        "type": "cta",
+        "say": "No app. No hardware. *Free* during our launch phase.",
+        "data": {}
+      }
+    ],
+    "caption_de": "Pager gehen verloren, Akkus sind leer – und neue kosten ab ca. 300 €. 📟 Mit YourTurn klingelt das Handy deiner Gäste. Ohne App, ohne Hardware.",
+    "caption_en": "Pagers get lost, batteries die, and new ones cost from about €300. 📟\nWith YourTurn your guests' own phone rings when the food is ready. No app, no hardware, no personal data.",
+    "caption_ar": "أجهزة النداء تضيع وتفرغ بطارياتها، والجديد منها يبدأ من نحو 300 يورو. 📟 مع YourTurn يرنّ هاتف الضيف نفسه. بدون تطبيق وبدون أجهزة.",
+    "tags": [
+      "#restaurantowner",
+      "#foodbusiness",
+      "#restaurant",
+      "#hospitality",
+      "#smallbusiness"
+    ]
+  },
+  {
+    "id": "yt-034",
+    "lang": "en",
+    "series": "for-business",
+    "title": "For bubble tea shops",
+    "scenes": [
+      {
+        "type": "hook",
+        "say": "Running a *bubble tea* shop?",
+        "data": {
+          "lines": [
+            "Running a",
+            "bubble tea",
+            "shop?"
+          ],
+          "accent": [
+            1
+          ],
+          "emoji": "🧋"
+        }
+      },
+      {
+        "type": "hook",
+        "say": "Crowded counter. Everyone asking: *is mine ready?*",
+        "data": {
+          "lines": [
+            "Crowded counter.",
+            "“Is mine",
+            "ready?”"
+          ],
+          "accent": [
+            1,
+            2
+          ]
+        }
+      },
+      {
+        "type": "phone_ready",
+        "say": "With YourTurn, guests relax and their *phone rings* when it's ready.",
+        "data": {
+          "readyAt": 0.4,
+          "number": "58",
+          "place": "Boba Lab"
+        }
+      },
+      {
+        "type": "cta",
+        "say": "No app. No hardware. *Free* during our launch phase.",
+        "data": {}
+      }
+    ],
+    "caption_de": "Volle Theke im Bubble-Tea-Laden? 🧋 Mit YourTurn klingelt das Handy deiner Gäste, sobald ihr Drink fertig ist.",
+    "caption_en": "Crowded counter at your bubble tea shop? 🧋\nWith YourTurn guests relax, and their phone rings as soon as their drink is ready. No app, no pagers, no names to shout.",
+    "caption_ar": "كاونتر مزدحم في محل البابل تي؟ 🧋 مع YourTurn يرنّ هاتف الضيف عندما يجهز مشروبه. بدون تطبيق وبدون أجهزة.",
+    "tags": [
+      "#bubbletea",
+      "#bobatea",
+      "#foodbusiness",
+      "#restaurantowner",
+      "#smallbusiness"
+    ]
+  },
+  {
+    "id": "yt-035",
+    "lang": "en",
+    "series": "for-business",
+    "title": "For burger shops",
+    "scenes": [
+      {
+        "type": "hook",
+        "say": "For *burger* shops.",
+        "data": {
+          "lines": [
+            "For",
+            "burger shops"
+          ],
+          "accent": [
+            1
+          ],
+          "emoji": "🍔"
+        }
+      },
+      {
+        "type": "phone_ready",
+        "say": "Type the order number. When it's done, the *guest's phone rings*.",
+        "data": {
+          "readyAt": 0.45,
+          "number": "31",
+          "place": "Smash Bros"
+        }
+      },
+      {
+        "type": "feature",
+        "say": "Every order adds a stamp. *No paper cards*, no app.",
+        "data": {
+          "kind": "stamp",
+          "tag": "New",
+          "title": "Digital *stamp card*",
+          "place": "Smash Bros"
+        }
+      },
+      {
+        "type": "cta",
+        "say": "Get started *free* today. Link in bio.",
+        "data": {}
+      }
+    ],
+    "caption_de": "Für Burgerläden 🍔 Das Handy klingelt, wenn der Burger fertig ist – und jede Bestellung gibt automatisch einen Stempel.",
+    "caption_en": "For burger shops 🍔\nThe guest's phone rings when the burger is ready – and every order adds a stamp to their digital stamp card. When it's full: 1 free menu. No app, no sign-up.",
+    "caption_ar": "لمحلات البرغر 🍔 يرنّ هاتف الضيف عندما يجهز البرغر، وكل طلب يضيف ختمًا على بطاقة الأختام الرقمية.",
+    "tags": [
+      "#burger",
+      "#burgershop",
+      "#foodbusiness",
+      "#restaurantowner",
+      "#hospitality"
+    ]
+  },
+  {
+    "id": "yt-036",
+    "lang": "en",
+    "series": "for-business",
+    "title": "For coffee shops",
+    "scenes": [
+      {
+        "type": "hook",
+        "say": "Busy *coffee shop*?",
+        "data": {
+          "lines": [
+            "Busy",
+            "coffee shop?"
+          ],
+          "accent": [
+            1
+          ],
+          "emoji": "☕"
+        }
+      },
+      {
+        "type": "phone_ready",
+        "say": "Call every order *without shouting* names.",
+        "data": {
+          "readyAt": 0.35,
+          "number": "12",
+          "place": "Café Nova"
+        }
+      },
+      {
+        "type": "feature",
+        "say": "And every guest page shows *your logo and colors*.",
+        "data": {
+          "kind": "brand",
+          "tag": "Your brand",
+          "title": "Your *logo & colors*",
+          "place": "Café Nova",
+          "number": "12"
+        }
+      },
+      {
+        "type": "cta",
+        "say": "No app. No hardware. *Free* during our launch phase.",
+        "data": {}
+      }
+    ],
+    "caption_de": "Kein Namenrufen mehr im Café ☕ Mit YourTurn klingelt das Handy deiner Gäste – mit deinem Logo und deinen Farben.",
+    "caption_en": "No more shouting names across your café ☕\nWith YourTurn your guests' phone rings when their order is ready – on a page with your own logo and colors.",
+    "caption_ar": "لا مزيد من النداء بالأسماء في المقهى ☕ مع YourTurn يرنّ هاتف الضيف – في صفحة تحمل شعارك وألوانك.",
+    "tags": [
+      "#coffeeshop",
+      "#cafe",
+      "#foodbusiness",
+      "#smallbusiness",
+      "#hospitality"
+    ]
+  },
+  {
+    "id": "yt-037",
+    "lang": "en",
+    "series": "for-business",
+    "title": "For food courts",
+    "scenes": [
+      {
+        "type": "hook",
+        "say": "Running a *food court* stall?",
+        "data": {
+          "lines": [
+            "Running a",
+            "food court",
+            "stall?"
+          ],
+          "accent": [
+            1
+          ],
+          "emoji": "🍜"
+        }
+      },
+      {
+        "type": "phone_ready",
+        "say": "Guests find a seat, and their *phone rings* when it's ready.",
+        "data": {
+          "readyAt": 0.4,
+          "number": "77",
+          "place": "Wok Street"
+        }
+      },
+      {
+        "type": "feature",
+        "say": "A TV shows live which orders are *ready for pickup*.",
+        "data": {
+          "kind": "tv",
+          "tag": "Pickup screen",
+          "title": "Numbers on *the TV*"
+        }
+      },
+      {
+        "type": "cta",
+        "say": "No app. No hardware. *Free* during our launch phase.",
+        "data": {}
+      }
+    ],
+    "caption_de": "Food-Court? 🍜 Deine Gäste suchen sich einen Platz – und ihr Handy klingelt, wenn das Essen fertig ist.",
+    "caption_en": "Food court stall? 🍜\nGuests find a seat anywhere, and their phone rings when the food is ready. Plus a TV that shows live which orders are ready.",
+    "caption_ar": "قاعة طعام؟ 🍜 يجلس الضيف حيث يشاء، ويرنّ هاتفه عندما يجهز الطعام.",
+    "tags": [
+      "#foodcourt",
+      "#streetfood",
+      "#foodbusiness",
+      "#restaurantowner",
+      "#hospitality"
+    ]
+  },
+  {
+    "id": "yt-038",
+    "lang": "en",
+    "series": "compare",
+    "title": "Pagers vs. YourTurn",
+    "scenes": [
+      {
+        "type": "hook",
+        "say": "Pagers vs. *YourTurn*",
+        "data": {
+          "lines": [
+            "Pagers",
+            "vs. YourTurn"
+          ],
+          "accent": [
+            1
+          ],
+          "emoji": "⚖️"
+        }
+      },
+      {
+        "type": "compare",
+        "say": "Pagers cost money, get lost and need charging. YourTurn runs on your *guest's phone*.",
+        "data": {}
+      },
+      {
+        "type": "cta",
+        "say": "Switch for *free* during our launch phase.",
+        "data": {}
+      }
+    ],
+    "caption_de": "Pager vs. YourTurn: keine Anschaffung, nichts zu laden, nichts zu verlieren.",
+    "caption_en": "Pagers vs. YourTurn ⚖️\nNothing to buy, nothing to charge, nothing to lose – and your guests can sit outside. They just tap \"Got it\".",
+    "caption_ar": "أجهزة النداء مقابل YourTurn: لا شراء، لا شحن، لا شيء يضيع.",
+    "tags": [
+      "#restaurantowner",
+      "#foodbusiness",
+      "#smallbusiness",
+      "#hospitality",
+      "#restaurant"
+    ]
+  },
+  {
+    "id": "yt-039",
+    "lang": "en",
+    "series": "three-steps",
+    "title": "A digital pager in 3 steps",
+    "scenes": [
+      {
+        "type": "hook",
+        "say": "A digital pager in *3 steps*.",
+        "data": {
+          "lines": [
+            "A digital pager",
+            "in 3 steps"
+          ],
+          "accent": [
+            1
+          ],
+          "emoji": "⚡"
+        }
+      },
+      {
+        "type": "steps",
+        "say": "Type the number. Guest scans. Tap ready, and their *phone rings*.",
+        "data": {}
+      },
+      {
+        "type": "fact",
+        "say": "Entering an order takes *two seconds*.",
+        "data": {
+          "value": 2,
+          "from": 0,
+          "suffix": " s",
+          "label": "to enter an *order*"
+        }
+      },
+      {
+        "type": "cta",
+        "say": "No app. No hardware. *Free* during our launch phase.",
+        "data": {}
+      }
+    ],
+    "caption_de": "So einfach: Nummer eintippen, Gast scannt, „Fertig!“ – 2 Sekunden pro Bestellung. ⚡",
+    "caption_en": "That simple ⚡\n1. Your team types the receipt number\n2. The guest scans the QR code at the counter\n3. One tap on \"Ready\" – their phone rings\nTwo seconds per order.",
+    "caption_ar": "بهذه البساطة: اكتب الرقم، الضيف يمسح، «جاهز!» – ثانيتان لكل طلب. ⚡",
+    "tags": [
+      "#restaurantowner",
+      "#foodbusiness",
+      "#smallbusiness",
+      "#hospitality",
+      "#restaurant"
+    ]
+  },
+  {
+    "id": "yt-040",
+    "lang": "en",
+    "series": "demo",
+    "title": "Try the live demo",
+    "scenes": [
+      {
+        "type": "hook",
+        "say": "Not sure? *Try it yourself*.",
+        "data": {
+          "lines": [
+            "Not sure?",
+            "Try it",
+            "yourself."
+          ],
+          "accent": [
+            1,
+            2
+          ],
+          "emoji": "👀"
+        }
+      },
+      {
+        "type": "steps",
+        "say": "Counter screen on one side, guest phone on the other. Three steps.",
+        "data": {}
+      },
+      {
+        "type": "phone_ready",
+        "say": "Tap ready, and *watch the phone*.",
+        "data": {
+          "readyAt": 0.3,
+          "number": "7",
+          "place": "Live Demo"
+        }
+      },
+      {
+        "type": "cta",
+        "say": "Try the *live demo* now. Link in bio.",
+        "data": {
+          "button": "Live demo in bio 👆"
+        }
+      }
+    ],
+    "caption_de": "Probier's selbst aus: In der Live-Demo auf yourturnbell.com siehst du in 10 Sekunden, was deine Gäste erleben. 👀",
+    "caption_en": "Try it yourself 👀\nThe live demo on yourturnbell.com shows your counter screen and a guest phone side by side. Three steps, ten seconds – that's what your guests will feel.",
+    "caption_ar": "جرّبه بنفسك 👀 العرض المباشر على yourturnbell.com يريك ما سيشعر به ضيوفك خلال عشر ثوانٍ.",
+    "tags": [
+      "#restaurantowner",
+      "#foodbusiness",
+      "#smallbusiness",
+      "#hospitality",
+      "#restaurant"
+    ]
   }
 ]
