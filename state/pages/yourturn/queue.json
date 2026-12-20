@@ -624,5 +624,19 @@
       "created": "2026-12-20T00:48:32+00:00",
       "reviewed": "2026-12-20T00:51:31+00:00"
     }
-  ]
+  ],
+  "slots": {
+    "2026-12-18 15:00": {
+      "kind": "yourturn",
+      "status": "missed",
+      "reason": "GitHub never started the posting run (its scheduler skipped it for 3 hours)",
+      "at": "2026-12-18T15:00:00+01:00"
+    },
+    "2026-12-19 15:00": {
+      "kind": "yourturn",
+      "status": "missed",
+      "reason": "GitHub never started the posting run (its scheduler skipped it for 3 hours)",
+      "at": "2026-12-19T15:00:00+01:00"
+    }
+  }
 }
