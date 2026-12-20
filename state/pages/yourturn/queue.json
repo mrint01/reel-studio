@@ -638,5 +638,6 @@
       "reason": "GitHub never started the posting run (its scheduler skipped it for 3 hours)",
       "at": "2026-12-19T15:00:00+01:00"
     }
-  }
+  },
+  "last_auto": "2026-12-20"
 }
