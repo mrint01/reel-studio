@@ -50,11 +50,15 @@
         "file_under_100mb": true,
         "caption_ok": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Checked by Claude (preview sheet) when the page was set up",
       "created": "2026-12-20T00:47:29+00:00",
       "reviewed": "2026-12-20T00:51:29+00:00",
-      "lang": "de"
+      "lang": "de",
+      "posted": "2026-12-20T21:02:22+00:00",
+      "ig_media_id": "18107124587442432",
+      "permalink": "https://www.instagram.com/reel/DhL0irFJBRS/",
+      "made_up": "2026-12-20 15:00"
     },
     {
       "id": "20261220-010002-yourturn",
@@ -1100,9 +1104,14 @@
     },
     "2026-12-20 15:00": {
       "kind": "yourturn",
-      "status": "missed",
+      "status": "posted",
       "reason": "GitHub never started the posting run (its scheduler skipped it for 3 hours)",
-      "at": "2026-12-20T15:00:00+01:00"
+      "at": "2026-12-20T15:00:00+01:00",
+      "recovered": true,
+      "id": "20261220-010001-yourturn",
+      "title": "So einfach geht's: 3 Schritte",
+      "posted": "2026-12-20T21:02:22+00:00",
+      "late_min": 422
     }
   },
   "last_auto": "2026-12-20"
