@@ -126,7 +126,7 @@ function qrSvg() { // a fixed decorative QR-like pattern (not a real code)
 }
 
 S.feature = (d) => {
-  const el = $(`<div class="scene"><div class="f-title">${d.tag ? `<span class="tag">${esc(d.tag)}</span>` : ''}<div class="t">${accent(d.title || '')}</div></div><div class="vis"></div></div>`);
+  const el = $(`<div class="scene"><div class="f-title">${d.tag ? `<span class="tag">${esc(d.tag)}</span>` : ''}<div class="t">${accent((d.title || '').replace(/-/g, '\u2011'))}</div></div><div class="vis"></div></div>`);
   const vis = el.querySelector('.vis'), head = el.querySelector('.f-title');
   const kind = d.kind || 'stamp';
   let upd = () => {};
@@ -160,14 +160,14 @@ S.feature = (d) => {
     upd = (t, dur) => { const k = p(t, .3, dur * .7); bars.forEach((b, i) => { b.style.height = vals[i] * 3.4 * clamp(k * 1.3 - i * .05) + 'px'; }); tot.textContent = String(Math.round(184 * k)); };
   } else if (kind === 'brand') {
     const cols = ['#c2410c', '#1d4ed8', '#15803d', '#7c3aed'];
-    const ph = phone(ticket(d.number || '17', d.place || 'Café Nova'), { x: 280, y: 520 }); ph.style.transform = 'scale(.72)'; ph.style.transformOrigin = 'top center';
+    const ph = phone(ticket(d.number || '17', d.place || 'Café Nova'), { x: 280, y: 610 }); ph.style.transform = 'scale(.62)'; ph.style.transformOrigin = 'top center';
     vis.appendChild(ph); const band = ph.querySelector('.band');
     upd = (t, dur) => { band.style.background = cols[Math.floor(t / (dur / 4)) % 4]; };
   } else if (kind === 'menu') {
     const items = d.items || [['Classic Burger', '8,90 €'], ['Cheese Burger', '9,50 €'], ['Pommes', '3,50 €'], ['Cola 0,5 l', '2,90 €']];
     const ph = phone(`<div class="band" style="padding-bottom:30px"><div class="place"><div class="tile">B</div>Burger Haus</div><div class="lbl">SPEISEKARTE</div></div>
-      <div style="padding:30px">${items.map(([n, pr]) => `<div class="mi" style="display:flex;justify-content:space-between;padding:26px 6px;border-bottom:2px solid var(--line);font-size:32px;font-weight:600"><span>${esc(n)}</span><span style="color:var(--yt)">${esc(pr)}</span></div>`).join('')}</div>`, { x: 280, y: 520 });
-    ph.style.transform = 'scale(.72)'; ph.style.transformOrigin = 'top center'; vis.appendChild(ph); const mi = [...ph.querySelectorAll('.mi')];
+      <div style="padding:30px">${items.map(([n, pr]) => `<div class="mi" style="display:flex;justify-content:space-between;padding:26px 6px;border-bottom:2px solid var(--line);font-size:32px;font-weight:600"><span>${esc(n)}</span><span style="color:var(--yt)">${esc(pr)}</span></div>`).join('')}</div>`, { x: 280, y: 610 });
+    ph.style.transform = 'scale(.62)'; ph.style.transformOrigin = 'top center'; vis.appendChild(ph); const mi = [...ph.querySelectorAll('.mi')];
     upd = (t) => mi.forEach((m, i) => { const k = p(t, .4 + i * .25, .8 + i * .25); style(m, { opacity: k, transform: `translateX(${(1 - k) * 60}px)` }); });
   } else if (kind === 'languages') {
     const L = [['DE', 'Deine Bestellung ist fertig!'], ['EN', 'Your order is ready!'], ['TR', 'Siparişin hazır!'], ['AR', 'طلبك جاهز!']];
@@ -239,6 +239,8 @@ function subtitleAt(sc, lt) {
   const words = marked.split(/\s+/).filter(Boolean); const chunks = []; let cur = [];
   for (const w of words) { cur.push(w); if (cur.length >= 6 || /[.!?,:;–]\*?$/.test(w) && cur.length >= 3) { chunks.push(cur.join(' ')); cur = []; } }
   if (cur.length) chunks.push(cur.join(' '));
+  // no lone last word ("sitzen."): it joins the chunk before
+  while (chunks.length > 1 && !/\s/.test(chunks[chunks.length - 1].trim())) { const w = chunks.pop(); chunks[chunks.length - 1] += ' ' + w; }
   for (let i = 0; i < chunks.length; i++) chunks[i] = chunks[i].replace(/\* \*/g, ' ');
   const total = chunks.reduce((a, c) => a + c.length, 0); const span = sc.audio || sc.dur; let acc = 0;
   for (const c of chunks) { acc += c.length / total * span; if (lt < acc) return c; }

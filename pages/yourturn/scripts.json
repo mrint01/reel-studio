@@ -880,8 +880,8 @@
         "say": "Und nach spätestens *dreißig Tagen* wird alles gelöscht.",
         "data": {
           "value": 30,
-          "suffix": " Tage",
-          "label": "dann wird alles gelöscht",
+          "suffix": "",
+          "label": "Tage – dann wird alles gelöscht",
           "sub": "Automatisch",
           "from": 0
         }

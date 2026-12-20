@@ -20,7 +20,7 @@ export const PAGES: PageInfo[] = [
       { time: '18:00', kind: 'tasbih', label: 'Tasbih' },
       { time: '21:00', kind: 'quiz', label: 'Quiz' },
     ] },
-  { id: 'yourturn', name: 'YourTurn', handle: 'yourturnbell', tz: 'Europe/Berlin', tzLabel: 'Berlin', make: '04:00', review: '05:30',
+  { id: 'yourturn', name: 'YourTurn', handle: 'yourturnbell', tz: 'Europe/Berlin', tzLabel: 'Berlin', make: '04:00', review: '04:30',
     kinds: ['yourturn'],
     slots: [{ time: '15:00', kind: 'yourturn', label: 'YourTurn reel' }] },
 ];
