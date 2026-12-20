@@ -1,4 +1,5 @@
 name: Post at an exact time
+run-name: ${{ inputs.page == 'yourturn' && 'Post at an exact time · YourTurn' || 'Post at an exact time' }}
 
 # Vercel crons start at a random minute inside their hour (on our plan), so a slot would go out up to 59 min late.
 # The panel's cron (panel/api/tick.js, job=post_at) starts this during the hour before a slot: it waits here

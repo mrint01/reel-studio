@@ -18,9 +18,8 @@ export default async function handler(req, res) {
       // live progress of a post ("Publish now" / the scheduled slots), written by pipeline.py into the release
       fetch(`${ASSETS}posting.json?t=${Date.now()}`, { cache: 'no-store' }).then((r) => (r.ok ? r.json() : null)).catch(() => null),
     ]);
-    // runs of this page only: YourTurn has its own reel making; posting runs say their page in their title
-    const mine = (r) => (r.name === 'Generate reels (YourTurn)') === !tilawah
-      && (r.name !== 'Post next reel' || /yourturn/i.test(r.display_title || '') === !tilawah);
+    // runs of this page only: YourTurn's runs say "YourTurn" in their workflow name or run title
+    const mine = (r) => (r.name === 'Generate reels (YourTurn)' || /yourturn/i.test(r.display_title || '')) === !tilawah;
     send(res, 200, {
       page: P.id,
       repo: REPO,

@@ -1,4 +1,5 @@
 name: Instagram check
+run-name: ${{ inputs.page == 'yourturn' && 'Instagram check · YourTurn' || 'Instagram check' }}
 
 # Read-only: shows the connected account, the last posts and today's publishing quota.
 on:
