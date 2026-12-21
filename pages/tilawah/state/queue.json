@@ -9451,6 +9451,179 @@
       "review": "Claude routine: rendering clean, checks pass, Arabic and layout correct",
       "created": "2026-12-20T02:52:59+00:00",
       "reviewed": "2026-12-20T03:33:43+00:00"
+    },
+    {
+      "id": "20261221-083352-ayah",
+      "kind": "ayah",
+      "caption": "Exalt the name of your Lord, the Most High.\n\nSurah Al-A'la (The Most High) · 87:1-19\nRecited by Maher Al-Muaiqly\n\nListen till the end and share it with someone who needs it today 🤍\n\n#quran #quranrecitation #islam #alala #almuaiqly",
+      "duration": 72.7,
+      "passage": [
+        87,
+        1
+      ],
+      "ref": "87:1-19",
+      "whole_surah": true,
+      "surah": "Al-A'la",
+      "reciter": "Maher Al-Muaiqly",
+      "title": "Surah Al-A'la 87:1-19 · Maher Al-Muaiqly",
+      "background": "flowers meadow",
+      "cover": true,
+      "size_mb": 49.7,
+      "mean_volume_db": -19.3,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_whole_surah": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-21T08:34:12+00:00"
+    },
+    {
+      "id": "20261221-083439-dua",
+      "kind": "dua",
+      "caption": "Say this after your salah 🤍\n\nO Allah, forgive me for those sins which have come to pass as well as those which shall come to pass, and those I have committed in secret as well as those I have made public, and where I have exceeded all bounds as well as those things about which You are more knowledgeable. You are Al-Muqaddim and Al-Mu-akhkhir. None has the right to be worshipped except You.\n\nHisn al-Muslim\n\nSave it and send it to someone you love 🤍\n\n#afterSalah #dua #adhkar #salah #islam",
+      "duration": 25.8,
+      "category": "after_salah",
+      "dua_id": 58,
+      "source": "Hisn al-Muslim",
+      "title": "Dua after salah · O Allah, forgive me for those sins which have…",
+      "cover": true,
+      "size_mb": 1.7,
+      "mean_volume_db": -22.5,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_10_60s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-21T08:34:46+00:00"
+    },
+    {
+      "id": "20261221-083513-dua",
+      "kind": "dua",
+      "caption": "Start your morning with this dhikr 🤍\n\nO Allah, I ask You for knowledge which is beneficial and sustenance which is good, and deeds which are acceptable.\n\nIbn Majah\n\nSave it and send it to someone you love 🤍\n\n#morningadhkar #adhkar #dua #dhikr #islam",
+      "duration": 28.0,
+      "category": "morning",
+      "dua_id": 95,
+      "source": "Ibn Majah",
+      "title": "Morning adhkar · O Allah, I ask You for knowledge which is…",
+      "cover": true,
+      "size_mb": 1.7,
+      "mean_volume_db": -20.9,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_10_60s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-21T08:35:21+00:00"
+    },
+    {
+      "id": "20261221-083858-asma",
+      "kind": "asma",
+      "caption": "الْعَدْلُ · Al 'Adl\nThe Just\n\nName 29 of 99. Follow so you don't miss the next one 🤍\n\n\"And the word of your Lord has been fulfilled in truth and in justice. None can alter His words, and He is the Hearing, the Knowing.\" (Al-An'am 6:115)\n\nThe Prophet ﷺ said: Allah has ninety-nine names; whoever learns them will enter Paradise (Bukhari & Muslim).\n\n#asmaulhusna #99namesofallah #allah #islam #quran",
+      "duration": 15.3,
+      "number": 29,
+      "reciter": "Maher Al-Muaiqly",
+      "title": "Name 29 of 99 · Al 'Adl · The Just",
+      "cover": true,
+      "size_mb": 1.0,
+      "mean_volume_db": -17.9,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_8_75s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-21T08:39:04+00:00"
+    },
+    {
+      "id": "20261221-083950-tasbih",
+      "kind": "tasbih",
+      "caption": "The Prophet ﷺ sought forgiveness more than 70 times a day. Repeat this 3 times for 100 🤍\n\n33× Astaghfirullah. Count along with the beads and send it to someone you love.\n\nComment \"الحمد لله\" when you finish 🤍\n\n#astaghfirullah #istighfar #dhikr #tasbih #islam",
+      "duration": 60.0,
+      "set": "astaghfirullah",
+      "title": "33× Astaghfirullah",
+      "cover": true,
+      "size_mb": 4.9,
+      "mean_volume_db": -40.5,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_60s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-21T08:40:01+00:00"
+    },
+    {
+      "id": "20261221-084106-quiz",
+      "kind": "quiz",
+      "caption": "Guess the surah 🤍 5 questions, level: easy.\n\nListen to the ayah and pick before the timer ends. How many did you get? Comment your score!\n\nAnswers: 1) Ad-Duhaa · 2) Al-Qari'ah · 3) At-Takwir · 4) Al-Mutaffifin · 5) Al-Ma'un\n\nFollow for a new quiz every night.\n\n#quranquiz #guessthesurah #quran #islamicquiz #islam",
+      "duration": 98.8,
+      "level": "easy",
+      "questions": [
+        [
+          93,
+          3,
+          4
+        ],
+        [
+          101,
+          4,
+          5
+        ],
+        [
+          81,
+          7,
+          9
+        ],
+        [
+          83,
+          19,
+          20
+        ],
+        [
+          107,
+          4,
+          5
+        ]
+      ],
+      "reciter": "Mishary Alafasy",
+      "title": "Guess the surah · easy · Ad-Duhaa, Al-Qari'ah, At-Takwir, Al-Mutaffifin, Al-Ma'un",
+      "cover": true,
+      "size_mb": 3.4,
+      "mean_volume_db": -20.8,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_50_150s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-21T08:41:21+00:00"
     }
   ],
   "slots": {
@@ -11165,5 +11338,5 @@
       "late_min": 3
     }
   },
-  "last_auto": "2026-12-20"
+  "last_auto": "2026-12-21"
 }
