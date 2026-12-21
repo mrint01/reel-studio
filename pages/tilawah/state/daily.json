@@ -1088,18 +1088,25 @@
     "2026-12-20": {
       "followers": 130,
       "posts_total": 164,
-      "views": 435,
-      "reach": 352,
+      "views": 442,
+      "reach": 354,
       "likes": 91,
       "comments": 0,
       "shares": 0,
-      "saves": 5,
-      "total_interactions": 98
+      "saves": 6,
+      "total_interactions": 99
     },
     "2026-12-21": {
       "followers": 130,
-      "posts_total": 166
+      "posts_total": 168,
+      "views": 275,
+      "reach": 233,
+      "likes": 64,
+      "comments": 0,
+      "shares": 0,
+      "saves": 1,
+      "total_interactions": 67
     }
   },
-  "updated": "2026-12-21T06:20:04+00:00"
+  "updated": "2026-12-21T16:14:51+00:00"
 }
