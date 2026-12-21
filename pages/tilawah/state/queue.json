@@ -9481,9 +9481,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-21T08:34:12+00:00"
+      "status": "approved",
+      "review": "Claude routine: renders cleanly, checks all true, no overlap",
+      "created": "2026-12-21T08:34:12+00:00",
+      "reviewed": "2026-12-21T12:33:39+00:00"
     },
     {
       "id": "20261221-083439-dua",
@@ -9505,9 +9506,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-21T08:34:46+00:00"
+      "status": "approved",
+      "review": "Claude routine: renders cleanly, checks all true, no overlap",
+      "created": "2026-12-21T08:34:46+00:00",
+      "reviewed": "2026-12-21T12:33:39+00:00"
     },
     {
       "id": "20261221-083513-dua",
@@ -9529,9 +9531,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-21T08:35:21+00:00"
+      "status": "approved",
+      "review": "Claude routine: renders cleanly, checks all true, no overlap",
+      "created": "2026-12-21T08:35:21+00:00",
+      "reviewed": "2026-12-21T12:33:39+00:00"
     },
     {
       "id": "20261221-083858-asma",
@@ -9552,9 +9555,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-21T08:39:04+00:00"
+      "status": "approved",
+      "review": "Claude routine: renders cleanly, checks all true, no overlap",
+      "created": "2026-12-21T08:39:04+00:00",
+      "reviewed": "2026-12-21T12:33:40+00:00"
     },
     {
       "id": "20261221-083950-tasbih",
@@ -9574,9 +9578,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-21T08:40:01+00:00"
+      "status": "approved",
+      "review": "Claude routine: renders cleanly, checks all true, no overlap",
+      "created": "2026-12-21T08:40:01+00:00",
+      "reviewed": "2026-12-21T12:33:40+00:00"
     },
     {
       "id": "20261221-084106-quiz",
@@ -9624,9 +9629,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-21T08:41:21+00:00"
+      "status": "approved",
+      "review": "Claude routine: renders cleanly, checks all true, no overlap",
+      "created": "2026-12-21T08:41:21+00:00",
+      "reviewed": "2026-12-21T12:33:40+00:00"
     }
   ],
   "slots": {
