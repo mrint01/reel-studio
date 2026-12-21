@@ -3478,10 +3478,13 @@
       },
       "cover": true,
       "reciter": "Mishary Alafasy",
-      "status": "approved",
+      "status": "posted",
       "review": "approved by owner",
       "created": "2026-11-27T15:26:25+00:00",
-      "reviewed": "2026-11-27T18:38:47+00:00"
+      "reviewed": "2026-11-27T18:38:47+00:00",
+      "posted": "2026-12-21T14:06:35+00:00",
+      "ig_media_id": "17962091205301232",
+      "permalink": "https://www.instagram.com/reel/DhNphhvTMm7/"
     },
     {
       "id": "20261127-152724-story",
@@ -11357,6 +11360,18 @@
       "reason": null,
       "posted": "2026-12-21T11:03:21+00:00",
       "late_min": 3
+    },
+    "2026-12-21 15:00": {
+      "kind": "story",
+      "status": "posted",
+      "id": "20261127-152557-story",
+      "title": "Stories of the Prophets 6/25 · Ibrahim · Part 1 of 5 · The search",
+      "tries": 1,
+      "started": "2026-12-21T14:00:31+00:00",
+      "at": "2026-12-21T15:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-21T14:06:35+00:00",
+      "late_min": 6
     }
   },
   "last_auto": "2026-12-21"
