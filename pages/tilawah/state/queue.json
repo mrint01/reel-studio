@@ -9645,6 +9645,131 @@
       "review": "Claude routine: renders cleanly, checks all true, no overlap",
       "created": "2026-12-21T08:41:21+00:00",
       "reviewed": "2026-12-21T12:33:40+00:00"
+    },
+    {
+      "id": "20261222-024854-ayah",
+      "kind": "ayah",
+      "caption": "About what are they asking one another?.\n\nSurah An-Naba (The Tidings) · 78:1-19\nRecited by Maher Al-Muaiqly\n\nListen till the end and share it with someone who needs it today 🤍\n\n#quran #quranrecitation #islam #annaba #almuaiqly",
+      "duration": 77.0,
+      "passage": [
+        78,
+        1
+      ],
+      "ref": "78:1-19",
+      "whole_surah": false,
+      "surah": "An-Naba",
+      "reciter": "Maher Al-Muaiqly",
+      "title": "Surah An-Naba 78:1-19 · Maher Al-Muaiqly",
+      "background": "sunset sky",
+      "cover": true,
+      "size_mb": 23.9,
+      "mean_volume_db": -19.5,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_60_90s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-22T02:49:10+00:00"
+    },
+    {
+      "id": "20261222-024919-asma",
+      "kind": "asma",
+      "caption": "اللَّطِيفُ · Al Lateef\nThe Subtle One\n\nName 30 of 99. Follow so you don't miss the next one 🤍\n\n\"Does He who created not know, while He is the Subtle, the Aware?\" (Al-Mulk 67:14)\n\nThe Prophet ﷺ said: Allah has ninety-nine names; whoever learns them will enter Paradise (Bukhari & Muslim).\n\n#asmaulhusna #99namesofallah #allah #islam #quran",
+      "duration": 10.7,
+      "number": 30,
+      "reciter": "Mishary Alafasy",
+      "title": "Name 30 of 99 · Al Lateef · The Subtle One",
+      "cover": true,
+      "size_mb": 0.8,
+      "mean_volume_db": -22.7,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_8_75s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-22T02:49:24+00:00"
+    },
+    {
+      "id": "20261222-025011-tasbih",
+      "kind": "tasbih",
+      "caption": "Send one salawat and Allah sends ten blessings upon you (Muslim). Here are 33 🤍\n\n33× Salawat upon the Prophet ﷺ. Count along with the beads and send it to someone you love.\n\nComment \"الحمد لله\" when you finish 🤍\n\n#salawat #durood #dhikr #prophetmuhammad #islam",
+      "duration": 60.0,
+      "set": "salawat",
+      "title": "33× Salawat upon the Prophet ﷺ",
+      "cover": true,
+      "size_mb": 5.0,
+      "mean_volume_db": -40.5,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_60s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-22T02:50:22+00:00"
+    },
+    {
+      "id": "20261222-025131-quiz",
+      "kind": "quiz",
+      "caption": "Guess the surah 🤍 5 questions, level: easy.\n\nListen to the ayah and pick before the timer ends. How many did you get? Comment your score!\n\nAnswers: 1) Al-Inshiqaq · 2) 'Abasa · 3) Al-Ikhlas · 4) Al-'Alaq · 5) At-Takathur\n\nFollow for a new quiz every night.\n\n#quranquiz #guessthesurah #quran #islamicquiz #islam",
+      "duration": 94.9,
+      "level": "easy",
+      "questions": [
+        [
+          84,
+          8,
+          9
+        ],
+        [
+          80,
+          22,
+          23
+        ],
+        [
+          112,
+          3,
+          4
+        ],
+        [
+          96,
+          10,
+          12
+        ],
+        [
+          102,
+          4,
+          5
+        ]
+      ],
+      "reciter": "Mishary Alafasy",
+      "title": "Guess the surah · easy · Al-Inshiqaq, 'Abasa, Al-Ikhlas, Al-'Alaq, At-Takathur",
+      "cover": true,
+      "size_mb": 3.2,
+      "mean_volume_db": -23.1,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_50_150s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-22T02:51:44+00:00"
     }
   ],
   "slots": {
@@ -11419,5 +11544,5 @@
       "late_min": 4
     }
   },
-  "last_auto": "2026-12-21"
+  "last_auto": "2026-12-22"
 }
