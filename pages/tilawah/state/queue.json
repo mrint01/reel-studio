@@ -9417,10 +9417,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: rendering clean, checks pass, Arabic and layout correct",
       "created": "2026-12-20T02:51:47+00:00",
-      "reviewed": "2026-12-20T03:33:43+00:00"
+      "reviewed": "2026-12-20T03:33:43+00:00",
+      "posted": "2026-12-22T17:02:56+00:00",
+      "ig_media_id": "18150083455631324",
+      "permalink": "https://www.instagram.com/reel/DhQitG8g2ig/"
     },
     {
       "id": "20261220-025248-quiz",
@@ -11575,6 +11578,18 @@
       "at": "2026-12-22T12:00:00+01:00",
       "reason": null,
       "posted": "2026-12-22T11:02:51+00:00",
+      "late_min": 2
+    },
+    "2026-12-22 18:00": {
+      "kind": "tasbih",
+      "status": "posted",
+      "id": "20261220-025137-tasbih",
+      "title": "33× SubhanAllahi wa bihamdihi",
+      "tries": 1,
+      "started": "2026-12-22T17:00:28+00:00",
+      "at": "2026-12-22T18:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-22T17:02:56+00:00",
       "late_min": 2
     }
   },
