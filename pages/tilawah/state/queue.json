@@ -9391,10 +9391,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: rendering clean, checks pass, Arabic and layout correct",
       "created": "2026-12-20T02:50:55+00:00",
-      "reviewed": "2026-12-20T03:33:43+00:00"
+      "reviewed": "2026-12-20T03:33:43+00:00",
+      "posted": "2026-12-22T11:02:51+00:00",
+      "ig_media_id": "18087465737547009",
+      "permalink": "https://www.instagram.com/reel/DhP5gRqBKyR/"
     },
     {
       "id": "20261220-025137-tasbih",
@@ -11561,6 +11564,18 @@
       "reason": null,
       "posted": "2026-12-22T05:03:18+00:00",
       "late_min": 3
+    },
+    "2026-12-22 12:00": {
+      "kind": "asma",
+      "status": "posted",
+      "id": "20261220-025047-asma",
+      "title": "Name 28 of 99 · Al Hakam · The Judge",
+      "tries": 1,
+      "started": "2026-12-22T11:00:34+00:00",
+      "at": "2026-12-22T12:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-22T11:02:51+00:00",
+      "late_min": 2
     }
   },
   "last_auto": "2026-12-22"
