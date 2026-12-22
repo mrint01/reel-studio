@@ -9339,10 +9339,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: rendering clean, checks pass, Arabic and layout correct",
       "created": "2026-12-20T02:49:38+00:00",
-      "reviewed": "2026-12-20T03:33:43+00:00"
+      "reviewed": "2026-12-20T03:33:43+00:00",
+      "posted": "2026-12-22T23:06:10+00:00",
+      "ig_media_id": "18122475133812712",
+      "permalink": "https://www.instagram.com/reel/DhRMJkFPEiI/"
     },
     {
       "id": "20261220-025017-dua",
@@ -11606,6 +11609,18 @@
       "reason": null,
       "posted": "2026-12-22T20:04:12+00:00",
       "late_min": 4
+    },
+    "2026-12-23 00:00": {
+      "kind": "ayah",
+      "status": "posted",
+      "id": "20261220-024917-ayah",
+      "title": "Surah Taha 20:25-39 · Mishary Alafasy",
+      "tries": 1,
+      "started": "2026-12-22T23:00:29+00:00",
+      "at": "2026-12-23T00:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-22T23:06:10+00:00",
+      "late_min": 6
     }
   },
   "last_auto": "2026-12-22"
