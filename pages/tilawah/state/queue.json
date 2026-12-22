@@ -9672,9 +9672,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-22T02:49:10+00:00"
+      "status": "approved",
+      "review": "Claude routine: Arabic/English clean, sunset/mountain/cloud nature background, refs match",
+      "created": "2026-12-22T02:49:10+00:00",
+      "reviewed": "2026-12-22T03:33:48+00:00"
     },
     {
       "id": "20261222-024919-asma",
@@ -9695,9 +9696,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-22T02:49:24+00:00"
+      "status": "approved",
+      "review": "Claude routine: dark green design, name 30/99 and dots correct, no overlap",
+      "created": "2026-12-22T02:49:24+00:00",
+      "reviewed": "2026-12-22T03:33:49+00:00"
     },
     {
       "id": "20261222-025011-tasbih",
@@ -9717,9 +9719,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-22T02:50:22+00:00"
+      "status": "approved",
+      "review": "Claude routine: countdown 30 to 1 decreasing, Kaaba and ﷺ render fine",
+      "created": "2026-12-22T02:50:22+00:00",
+      "reviewed": "2026-12-22T03:33:49+00:00"
     },
     {
       "id": "20261222-025131-quiz",
@@ -9767,9 +9770,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-22T02:51:44+00:00"
+      "status": "approved",
+      "review": "Claude routine: quiz layout, answer boxes and timer render correctly",
+      "created": "2026-12-22T02:51:44+00:00",
+      "reviewed": "2026-12-22T03:33:49+00:00"
     }
   ],
   "slots": {
