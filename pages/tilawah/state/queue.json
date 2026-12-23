@@ -9789,6 +9789,155 @@
       "review": "Claude routine: quiz layout, answer boxes and timer render correctly",
       "created": "2026-12-22T02:51:44+00:00",
       "reviewed": "2026-12-22T03:33:49+00:00"
+    },
+    {
+      "id": "20261223-024723-ayah",
+      "kind": "ayah",
+      "caption": "And your Lord says, Call upon Me; I will respond to you.\n\nSurah Ghafir (The Forgiver) · 40:60-63\nRecited by Ahmed Al-Ajamy\n\nListen till the end and share it with someone who needs it today 🤍\n\n#quran #quranrecitation #islam #ghafir #alajamy",
+      "duration": 65.3,
+      "passage": [
+        40,
+        60
+      ],
+      "ref": "40:60-63",
+      "whole_surah": false,
+      "surah": "Ghafir",
+      "reciter": "Ahmed Al-Ajamy",
+      "title": "Surah Ghafir 40:60-63 · Ahmed Al-Ajamy",
+      "background": "flowers meadow",
+      "cover": true,
+      "size_mb": 15.3,
+      "mean_volume_db": -16.9,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_60_90s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-23T02:47:34+00:00"
+    },
+    {
+      "id": "20261223-024809-dua",
+      "kind": "dua",
+      "caption": "Start your morning with this dhikr 🤍\n\nWe have reached the morning and at this very time unto Allah, belongs all sovereignty, and all praise is for Allah. None has the right to be worshipped except Allah, alone, without any partner, to Him belong all sovereignty and praise and He is over all things omnipotent. My Lord, I ask You for the good of this day and the good of what follows it and I take refuge in You from the evil of this day and the evil of what follows it. My Lord, I take refuge in You from laziness and senility. My Lord, I take refuge in You from torment in the Fire and punishment in the grave.\n\nHisn al-Muslim\n\nSave it and send it to someone you love 🤍\n\n#morningadhkar #adhkar #dua #dhikr #islam",
+      "duration": 56.7,
+      "category": "morning",
+      "dua_id": 77,
+      "source": "Hisn al-Muslim",
+      "title": "Morning adhkar · We have reached the morning and at this very…",
+      "cover": true,
+      "size_mb": 3.2,
+      "mean_volume_db": -21.8,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_10_60s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-23T02:48:16+00:00"
+    },
+    {
+      "id": "20261223-024823-asma",
+      "kind": "asma",
+      "caption": "الْخَبِيرُ · Al Khabeer\nThe All Aware\n\nName 31 of 99. Follow so you don't miss the next one 🤍\n\n\"Does He who created not know, while He is the Subtle, the Aware?\" (Al-Mulk 67:14)\n\nThe Prophet ﷺ said: Allah has ninety-nine names; whoever learns them will enter Paradise (Bukhari & Muslim).\n\n#asmaulhusna #99namesofallah #allah #islam #quran",
+      "duration": 10.7,
+      "number": 31,
+      "reciter": "Mishary Alafasy",
+      "title": "Name 31 of 99 · Al Khabeer · The All Aware",
+      "cover": true,
+      "size_mb": 0.8,
+      "mean_volume_db": -22.7,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_8_75s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-23T02:48:27+00:00"
+    },
+    {
+      "id": "20261223-024900-tasbih",
+      "kind": "tasbih",
+      "caption": "The best dhikr is La ilaha illallah (Tirmidhi). Count down with me 🤍\n\n33× La ilaha illallah. Count along with the beads and send it to someone you love.\n\nComment \"الحمد لله\" when you finish 🤍\n\n#dhikr #tawheed #tasbih #islam #reminder",
+      "duration": 60.0,
+      "set": "tahlil",
+      "title": "33× La ilaha illallah",
+      "cover": true,
+      "size_mb": 4.9,
+      "mean_volume_db": -40.6,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_60s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-23T02:49:07+00:00"
+    },
+    {
+      "id": "20261223-025006-quiz",
+      "kind": "quiz",
+      "caption": "Guess the surah 🤍 5 questions, level: easy.\n\nListen to the ayah and pick before the timer ends. How many did you get? Comment your score!\n\nAnswers: 1) Az-Zalzalah · 2) At-Tariq · 3) An-Nazi'at · 4) Al-Fajr · 5) Al-'Alaq\n\nFollow for a new quiz every night.\n\n#quranquiz #guessthesurah #quran #islamicquiz #islam",
+      "duration": 101.5,
+      "level": "easy",
+      "questions": [
+        [
+          99,
+          3,
+          4
+        ],
+        [
+          86,
+          5,
+          6
+        ],
+        [
+          79,
+          34,
+          35
+        ],
+        [
+          89,
+          4,
+          6
+        ],
+        [
+          96,
+          3,
+          5
+        ]
+      ],
+      "reciter": "Mishary Alafasy",
+      "title": "Guess the surah · easy · Az-Zalzalah, At-Tariq, An-Nazi'at, Al-Fajr, Al-'Alaq",
+      "cover": true,
+      "size_mb": 3.5,
+      "mean_volume_db": -24.5,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_50_150s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-23T02:50:15+00:00"
     }
   ],
   "slots": {
@@ -11623,5 +11772,5 @@
       "late_min": 6
     }
   },
-  "last_auto": "2026-12-22"
+  "last_auto": "2026-12-23"
 }
