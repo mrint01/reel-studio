@@ -9668,10 +9668,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: renders cleanly, checks all true, no overlap",
       "created": "2026-12-21T08:41:21+00:00",
-      "reviewed": "2026-12-21T12:33:40+00:00"
+      "reviewed": "2026-12-21T12:33:40+00:00",
+      "posted": "2026-12-23T20:18:01+00:00",
+      "ig_media_id": "18106169636421604",
+      "permalink": "https://www.instagram.com/reel/DhTdtKfh7RK/"
     },
     {
       "id": "20261222-024854-ayah",
@@ -11835,6 +11838,18 @@
       "reason": null,
       "posted": "2026-12-23T17:04:33+00:00",
       "late_min": 4
+    },
+    "2026-12-23 21:00": {
+      "kind": "quiz",
+      "status": "posted",
+      "id": "20261221-084106-quiz",
+      "title": "Guess the surah · easy · Ad-Duhaa, Al-Qari'ah, At-Takwir, Al-Mutaffifin, Al-Ma'un",
+      "tries": 1,
+      "started": "2026-12-23T20:00:32+00:00",
+      "at": "2026-12-23T21:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-23T20:18:01+00:00",
+      "late_min": 18
     }
   },
   "last_auto": "2026-12-23"
