@@ -45,7 +45,16 @@
       "comment": "Examples from my projects: https://hatem-sfar.vercel.app",
       "files": {
         "cover": "20261223-195822-linkedin-cover.jpg",
-        "pdf": "20261223-195822-linkedin.pdf"
+        "pdf": "20261223-195822-linkedin.pdf",
+        "slides": [
+          "20261223-195822-linkedin-s1.jpg",
+          "20261223-195822-linkedin-s2.jpg",
+          "20261223-195822-linkedin-s3.jpg",
+          "20261223-195822-linkedin-s4.jpg",
+          "20261223-195822-linkedin-s5.jpg",
+          "20261223-195822-linkedin-s6.jpg",
+          "20261223-195822-linkedin-s7.jpg"
+        ]
       },
       "slides": 7,
       "checks": {
@@ -74,7 +83,16 @@
       "comment": "Live demo: https://yourturn-six.vercel.app\nPart 1 and more: https://hatem-sfar.vercel.app",
       "files": {
         "cover": "20261223-195827-linkedin-cover.jpg",
-        "pdf": "20261223-195827-linkedin.pdf"
+        "pdf": "20261223-195827-linkedin.pdf",
+        "slides": [
+          "20261223-195827-linkedin-s1.jpg",
+          "20261223-195827-linkedin-s2.jpg",
+          "20261223-195827-linkedin-s3.jpg",
+          "20261223-195827-linkedin-s4.jpg",
+          "20261223-195827-linkedin-s5.jpg",
+          "20261223-195827-linkedin-s6.jpg",
+          "20261223-195827-linkedin-s7.jpg"
+        ]
       },
       "slides": 7,
       "checks": {
@@ -135,7 +153,15 @@
       "comment": "The apps: https://hatem-sfar.vercel.app",
       "files": {
         "cover": "20261223-195922-linkedin-cover.jpg",
-        "pdf": "20261223-195922-linkedin.pdf"
+        "pdf": "20261223-195922-linkedin.pdf",
+        "slides": [
+          "20261223-195922-linkedin-s1.jpg",
+          "20261223-195922-linkedin-s2.jpg",
+          "20261223-195922-linkedin-s3.jpg",
+          "20261223-195922-linkedin-s4.jpg",
+          "20261223-195922-linkedin-s5.jpg",
+          "20261223-195922-linkedin-s6.jpg"
+        ]
       },
       "slides": 6,
       "checks": {
@@ -164,7 +190,15 @@
       "comment": "Live demo: https://yourturn-six.vercel.app\nAll projects: https://hatem-sfar.vercel.app",
       "files": {
         "cover": "20261223-195928-linkedin-cover.jpg",
-        "pdf": "20261223-195928-linkedin.pdf"
+        "pdf": "20261223-195928-linkedin.pdf",
+        "slides": [
+          "20261223-195928-linkedin-s1.jpg",
+          "20261223-195928-linkedin-s2.jpg",
+          "20261223-195928-linkedin-s3.jpg",
+          "20261223-195928-linkedin-s4.jpg",
+          "20261223-195928-linkedin-s5.jpg",
+          "20261223-195928-linkedin-s6.jpg"
+        ]
       },
       "slides": 6,
       "checks": {
