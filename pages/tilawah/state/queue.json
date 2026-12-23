@@ -9816,9 +9816,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-23T02:47:34+00:00"
+      "status": "approved",
+      "review": "Claude routine: rendering clean, checks pass, all frames fine",
+      "created": "2026-12-23T02:47:34+00:00",
+      "reviewed": "2026-12-23T03:33:43+00:00"
     },
     {
       "id": "20261223-024809-dua",
@@ -9840,9 +9841,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-23T02:48:16+00:00"
+      "status": "approved",
+      "review": "Claude routine: rendering clean, checks pass, all frames fine",
+      "created": "2026-12-23T02:48:16+00:00",
+      "reviewed": "2026-12-23T03:33:43+00:00"
     },
     {
       "id": "20261223-024823-asma",
@@ -9863,9 +9865,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-23T02:48:27+00:00"
+      "status": "approved",
+      "review": "Claude routine: rendering clean, checks pass, all frames fine",
+      "created": "2026-12-23T02:48:27+00:00",
+      "reviewed": "2026-12-23T03:33:43+00:00"
     },
     {
       "id": "20261223-024900-tasbih",
@@ -9885,9 +9888,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-23T02:49:07+00:00"
+      "status": "approved",
+      "review": "Claude routine: rendering clean, checks pass, all frames fine",
+      "created": "2026-12-23T02:49:07+00:00",
+      "reviewed": "2026-12-23T03:33:43+00:00"
     },
     {
       "id": "20261223-025006-quiz",
@@ -9935,9 +9939,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-23T02:50:15+00:00"
+      "status": "approved",
+      "review": "Claude routine: rendering clean, checks pass, all frames fine",
+      "created": "2026-12-23T02:50:15+00:00",
+      "reviewed": "2026-12-23T03:33:43+00:00"
     }
   ],
   "slots": {
