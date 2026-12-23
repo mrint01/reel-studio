@@ -1124,6 +1124,12 @@
       "status": "off",
       "reason": "Automation was OFF",
       "at": "2026-12-22T15:00:00+01:00"
+    },
+    "2026-12-23 15:00": {
+      "kind": "yourturn",
+      "status": "off",
+      "reason": "Automation was OFF",
+      "at": "2026-12-23T15:00:00+01:00"
     }
   },
   "last_auto": "2026-12-21"
