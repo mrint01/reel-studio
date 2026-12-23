@@ -11,7 +11,7 @@ const acc = (s) => esc(s).replace(/\*([^*]+)\*/g, '<span class="acc">$1</span>')
 const bold = (s) => esc(s).replace(/\*([^*]+)\*/g, '<b>$1</b>');
 const img = (p) => `../media/${encodeURI(p)}`;
 
-const AV = '<div class="av">HS</div>';
+const AV = '<img class="av" src="avatar.jpg" alt="">';  // his avatar (render/avatar.jpg, 320x320)
 
 function browser(src, url, maxH) {
   return `<div class="browser a"><div class="bar3"><i style="background:#ff5f57"></i><i style="background:#febc2e"></i><i style="background:#28c840"></i>

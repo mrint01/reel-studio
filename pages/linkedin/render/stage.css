@@ -23,8 +23,8 @@ body { font-family: Plex, system-ui, sans-serif; color: var(--ink); -webkit-font
 
 /* top bar: avatar + name, series chip */
 #top { position: absolute; left: 72px; right: 72px; top: 60px; display: flex; align-items: center; gap: 18px; z-index: 5; }
-.av { width: 64px; height: 64px; border-radius: 50%; background: var(--grad); display: flex; align-items: center; justify-content: center;
-  font-weight: 700; font-size: 24px; color: #fff; }
+.av { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; display: block; flex-shrink: 0;
+  background: var(--grad); padding: 3px; }  /* the gradient shows as a thin violet ring around the photo */
 .who b { display: block; font-size: 26px; font-weight: 700; letter-spacing: -.01em; }
 .who span { display: block; font-size: 19px; color: var(--mute); }
 .chip { margin-left: auto; padding: 10px 20px; border-radius: 999px; border: 1px solid rgba(192,132,252,.45);
@@ -93,7 +93,7 @@ body { font-family: Plex, system-ui, sans-serif; color: var(--ink); -webkit-font
 
 /* end card */
 .end { align-items: center; text-align: center; justify-content: center; }
-.end .av { width: 150px; height: 150px; font-size: 56px; margin-bottom: 36px; }
+.end .av { width: 190px; height: 190px; padding: 5px; margin: 0 auto 36px; box-shadow: 0 0 0 10px rgba(139,92,246,.16); }
 .end .name { font-size: 76px; font-weight: 700; letter-spacing: -.03em; }
 .end .role { font-size: 34px; color: var(--soft); margin-top: 12px; }
 .open { display: inline-flex; align-items: center; gap: 14px; margin-top: 44px; padding: 18px 32px; border-radius: 999px;

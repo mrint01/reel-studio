@@ -12,8 +12,8 @@
       "text": "Restaurants pay around €300 for a set of buzzing pagers. Then the batteries die, guests walk off with them, and nobody can wait outside.\n\nSo I built YourTurn: the guest's own phone becomes the pager.\n\nHow it works:\n1. Staff type the order number on a tablet\n2. The guest scans a QR code at the counter and enters the same number\n3. When the food is ready, their phone rings, even with the screen locked\n\nNo app to install. No hardware. No personal data: no name, no phone number, no account.\n\nUnder the hood it's a multi-tenant SaaS: React and TypeScript, Supabase in Frankfurt, Postgres row-level security for tenant isolation, live status over Realtime, and Web Push for the lock-screen alert.\n\nThis is part 1 of a short series. Next: how I made sure one restaurant can never see another restaurant's data, and how I proved it with tests.\n\nI'm currently open to Full-Stack roles in Germany, so if your team builds products like this, let's talk.\n\n#SaaS #React #Supabase",
       "comment": "Live demo: https://yourturn-six.vercel.app\nMore projects: https://hatem-sfar.vercel.app",
       "files": {
-        "cover": "20261223-195732-linkedin-cover.jpg",
-        "video": "20261223-195732-linkedin.mp4"
+        "cover": "20261223-234747-linkedin-cover.jpg",
+        "video": "20261223-234747-linkedin.mp4"
       },
       "duration": 28.1,
       "size_mb": 2.2,
@@ -44,16 +44,16 @@
       "text": "Every roadmap has an \"add AI\" item right now. Ask these 5 questions first.\n\nI've shipped AI features in four of my own products, and most of the value came from asking a few boring questions before writing any code.\n\nThe 5 I ask every time:\n\n1. Can a plain rule do it? Rules are free, fast and predictable. Use the model only for what rules can't judge.\n2. What does one call cost, and how many will we make? Log the cost of every call from day one.\n3. What happens when the model is wrong? Design the fallback before the feature.\n4. Can it run on the device? On-device means no server bill, no latency and no data leaving the phone.\n5. How will we know it works? Without a measurement, it's a demo, not a feature.\n\nIn my job search pipeline, question 1 alone cut the model calls a lot: fixed rules drop the clear misfits, and the model only scores what's left.\n\nThe full checklist with examples is in the slides.\n\nWhich question would you add?\n\n#AI #ProductEngineering #SoftwareArchitecture",
       "comment": "Examples from my projects: https://hatem-sfar.vercel.app",
       "files": {
-        "cover": "20261223-195822-linkedin-cover.jpg",
-        "pdf": "20261223-195822-linkedin.pdf",
+        "cover": "20261223-234838-linkedin-cover.jpg",
+        "pdf": "20261223-234838-linkedin.pdf",
         "slides": [
-          "20261223-195822-linkedin-s1.jpg",
-          "20261223-195822-linkedin-s2.jpg",
-          "20261223-195822-linkedin-s3.jpg",
-          "20261223-195822-linkedin-s4.jpg",
-          "20261223-195822-linkedin-s5.jpg",
-          "20261223-195822-linkedin-s6.jpg",
-          "20261223-195822-linkedin-s7.jpg"
+          "20261223-234838-linkedin-s1.jpg",
+          "20261223-234838-linkedin-s2.jpg",
+          "20261223-234838-linkedin-s3.jpg",
+          "20261223-234838-linkedin-s4.jpg",
+          "20261223-234838-linkedin-s5.jpg",
+          "20261223-234838-linkedin-s6.jpg",
+          "20261223-234838-linkedin-s7.jpg"
         ]
       },
       "slides": 7,
@@ -95,16 +95,16 @@
       "text": "In a multi-tenant SaaS, the worst bug isn't a crash. It's one customer seeing another customer's data.\n\nIn YourTurn, every restaurant shares one Postgres database. Here's how I made sure they can never see each other's orders:\n\n→ Row-level security on every table, so the database itself checks who may read each row. Not just the API, not just the frontend.\n→ The tenant comes from the signed-in user, never from a value the browser sends.\n→ pgTAP tests that sign in as restaurant A and try to read, change and delete restaurant B's data. Every attempt must fail.\n\nThat last point is the one I'd recommend to any team: don't just say \"we use RLS\". Write the test that proves it, and let CI run it on every change.\n\nPart 2 of my YourTurn series. Next: lock-screen notifications in the browser, with no app.\n\nI'm open to Full-Stack roles in Germany. If you care about this kind of detail, I'd love to talk.\n\n#PostgreSQL #Security #SaaS",
       "comment": "Live demo: https://yourturn-six.vercel.app\nPart 1 and more: https://hatem-sfar.vercel.app",
       "files": {
-        "cover": "20261223-195827-linkedin-cover.jpg",
-        "pdf": "20261223-195827-linkedin.pdf",
+        "cover": "20261223-234844-linkedin-cover.jpg",
+        "pdf": "20261223-234844-linkedin.pdf",
         "slides": [
-          "20261223-195827-linkedin-s1.jpg",
-          "20261223-195827-linkedin-s2.jpg",
-          "20261223-195827-linkedin-s3.jpg",
-          "20261223-195827-linkedin-s4.jpg",
-          "20261223-195827-linkedin-s5.jpg",
-          "20261223-195827-linkedin-s6.jpg",
-          "20261223-195827-linkedin-s7.jpg"
+          "20261223-234844-linkedin-s1.jpg",
+          "20261223-234844-linkedin-s2.jpg",
+          "20261223-234844-linkedin-s3.jpg",
+          "20261223-234844-linkedin-s4.jpg",
+          "20261223-234844-linkedin-s5.jpg",
+          "20261223-234844-linkedin-s6.jpg",
+          "20261223-234844-linkedin-s7.jpg"
         ]
       },
       "slides": 7,
@@ -133,11 +133,11 @@
       "text": "\"Your food is ready\" is useless if the guest's phone is in their pocket with the screen off.\n\nThat was the hardest part of YourTurn: getting a real lock-screen notification from a website, with no app in the store.\n\nWhat made it work:\n→ The page is an installable PWA with its own service worker\n→ The guest allows notifications once, with one tap\n→ When staff tap \"Ready\", a Supabase Edge Function sends a Web Push message (VAPID)\n→ The service worker shows the notification, even when the browser is closed\n→ While the page is open, Realtime updates the countdown live\n\nThe lesson: before you plan a native app, check what the web platform can do today. For many use cases, the answer is \"enough\", and you skip two app stores.\n\nPart 3 of my YourTurn series. Last one next week: what it takes to run this in production.\n\nOpen to Full-Stack roles in Germany. Happy to talk to any team that ships products like this.\n\n#WebPush #PWA #React",
       "comment": "Try it: https://yourturn-six.vercel.app\nMore: https://hatem-sfar.vercel.app",
       "files": {
-        "cover": "20261223-195837-linkedin-cover.jpg",
-        "video": "20261223-195837-linkedin.mp4"
+        "cover": "20261223-234850-linkedin-cover.jpg",
+        "video": "20261223-234850-linkedin.mp4"
       },
       "duration": 25.2,
-      "size_mb": 2,
+      "size_mb": 2.0,
       "checks": {
         "size_1080x1350": true,
         "h264": true,
@@ -165,15 +165,15 @@
       "text": "The cheapest server is the one you never need.\n\nThree of my apps do their \"heavy\" work directly on the device:\n\n→ Wardrobe cuts every clothing photo out of its background on the iPhone. No upload, no AI service, zero cost per user.\n→ Ahki translates speech in 58 languages offline, with Google ML Kit in a custom native module (Kotlin + Swift).\n→ Malak, my desktop voice assistant, runs Whisper speech recognition locally on a 4-core CPU with no GPU.\n\nWhat that buys a business:\n1. Costs that don't grow with users\n2. No personal data on your servers, which makes GDPR much simpler\n3. It works offline, in the basement and on the train\n4. Lower latency, because there's no round trip\n\nThe trade-off is real: bigger app size, older phones are slower, and you test on real devices, not just in the cloud. But for many features, \"run it on the device\" should be the first option on the table, not the last.\n\nWhat's a feature in your product that could move to the device?\n\n#MobileDevelopment #Privacy #CloudCosts",
       "comment": "The apps: https://hatem-sfar.vercel.app",
       "files": {
-        "cover": "20261223-195922-linkedin-cover.jpg",
-        "pdf": "20261223-195922-linkedin.pdf",
+        "cover": "20261223-234936-linkedin-cover.jpg",
+        "pdf": "20261223-234936-linkedin.pdf",
         "slides": [
-          "20261223-195922-linkedin-s1.jpg",
-          "20261223-195922-linkedin-s2.jpg",
-          "20261223-195922-linkedin-s3.jpg",
-          "20261223-195922-linkedin-s4.jpg",
-          "20261223-195922-linkedin-s5.jpg",
-          "20261223-195922-linkedin-s6.jpg"
+          "20261223-234936-linkedin-s1.jpg",
+          "20261223-234936-linkedin-s2.jpg",
+          "20261223-234936-linkedin-s3.jpg",
+          "20261223-234936-linkedin-s4.jpg",
+          "20261223-234936-linkedin-s5.jpg",
+          "20261223-234936-linkedin-s6.jpg"
         ]
       },
       "slides": 6,
@@ -202,15 +202,15 @@
       "text": "A demo works on your laptop. A product works on a Friday night with 40 orders and a stressed kitchen.\n\nThe last part of my YourTurn series: what I put in place before calling it production-ready.\n\n→ Tests on three levels: Vitest for logic, pgTAP for the database rules, and a Playwright flow from ticket to pickup\n→ Error tracking with Sentry, with personal data scrubbed before it leaves the browser\n→ Hosting in Frankfurt, no guest personal data at all: GDPR by design, not by paperwork\n→ Four languages, including right-to-left Arabic, because restaurant staff and guests in Germany speak many\n→ An owner dashboard: stats, branding with contrast checks, printable QR posters, tablet and TV board links\n\nIf I had to pick one: the end-to-end Playwright test. It walks through the exact path a real guest takes, so it's the one test I trust before every release.\n\nThanks for following this series. Next up: Wardrobe, an iOS app that cuts out your clothes on the phone.\n\nOpen to Full-Stack roles in Germany. If your team needs someone who thinks about production from day one, let's talk.\n\n#Testing #Playwright #SaaS",
       "comment": "Live demo: https://yourturn-six.vercel.app\nAll projects: https://hatem-sfar.vercel.app",
       "files": {
-        "cover": "20261223-195928-linkedin-cover.jpg",
-        "pdf": "20261223-195928-linkedin.pdf",
+        "cover": "20261223-234943-linkedin-cover.jpg",
+        "pdf": "20261223-234943-linkedin.pdf",
         "slides": [
-          "20261223-195928-linkedin-s1.jpg",
-          "20261223-195928-linkedin-s2.jpg",
-          "20261223-195928-linkedin-s3.jpg",
-          "20261223-195928-linkedin-s4.jpg",
-          "20261223-195928-linkedin-s5.jpg",
-          "20261223-195928-linkedin-s6.jpg"
+          "20261223-234943-linkedin-s1.jpg",
+          "20261223-234943-linkedin-s2.jpg",
+          "20261223-234943-linkedin-s3.jpg",
+          "20261223-234943-linkedin-s4.jpg",
+          "20261223-234943-linkedin-s5.jpg",
+          "20261223-234943-linkedin-s6.jpg"
         ]
       },
       "slides": 6,
@@ -239,11 +239,11 @@
       "text": "Most of us wear the same few outfits, because we forget what's in the closet.\n\nSo I built Wardrobe, an iOS app: photograph your clothes, and every piece is cut out of its background and sorted on your phone. Then you build an outfit in seconds, one bubble per category.\n\nWhat I'm proud of:\n→ The cut-out runs on the iPhone itself. No server, no AI service, no cost per user.\n→ Add pieces straight from a shop link or the iOS share sheet\n→ A flat-lay preview of the whole outfit, saved looks and an outfit calendar\n→ \"Surprise me\" picks a look from the local weather: coat and scarf when it's cold\n→ No account at all. Everything stays on the phone, with backup to one file\n\nBuilt with Expo SDK 58, React Native 0.88, React 19, TypeScript and Reanimated 4.\n\nPart 1 of the Wardrobe series. Next: how on-device cut-out works, and why I didn't use a cloud API.\n\nI'm open to Full-Stack and mobile roles in Germany. Let's connect.\n\n#ReactNative #iOS #MobileDevelopment",
       "comment": "More projects: https://hatem-sfar.vercel.app",
       "files": {
-        "cover": "20261223-195933-linkedin-cover.jpg",
-        "video": "20261223-195933-linkedin.mp4"
+        "cover": "20261223-234948-linkedin-cover.jpg",
+        "video": "20261223-234948-linkedin.mp4"
       },
       "duration": 28.7,
-      "size_mb": 3.3,
+      "size_mb": 3.4,
       "checks": {
         "size_1080x1350": true,
         "h264": true,
@@ -271,8 +271,8 @@
       "text": "I'm looking for my next role as a Full-Stack Software Engineer, and I'd be grateful for your help.\n\nA quick intro for anyone who doesn't know me yet:\n\n→ 5+ years building web and mobile products end to end\n→ Java / Spring Boot and Node.js on the backend, React and TypeScript on the frontend, React Native for mobile\n→ AWS, Docker, CI/CD, PostgreSQL, and AI features that solve real problems\n→ I've led a team, and I like owning a feature from the first sketch to production\n\nWhat I build in my free time says more than a list of skills: a SaaS that replaces restaurant pagers with the guest's own phone, mobile apps with on-device translation and image processing, and a job search pipeline that reads 3,000+ career pages every day. I'll share how I built them here over the next weeks.\n\nWhat I'm looking for:\n• Full-Stack, Backend (Java) or Frontend (React) roles\n• Cologne, Düsseldorf, Bonn or remote in Germany\n• English-speaking teams (my German is B1, exam in January)\n• EU Blue Card holder, available with a short notice period\n\nIf your team is hiring, or you know someone who is, a message or a share means a lot. Thank you!\n\n#OpenToWork #SoftwareEngineer #FullStack",
       "comment": "Portfolio, projects and resume: https://hatem-sfar.vercel.app",
       "files": {
-        "cover": "20261223-200058-linkedin-cover.jpg",
-        "image": "20261223-200058-linkedin.png"
+        "cover": "20261223-235043-linkedin-cover.jpg",
+        "image": "20261223-235043-linkedin.png"
       },
       "checks": {
         "hook_under_150": true,
@@ -298,8 +298,8 @@
       "text": "My last phone interviews ended the same way: \"Your profile is great, but we need fluent German.\"\n\nFair enough. So instead of just complaining about it, I treated it like an engineering problem.\n\nI built Lumi, an AI German teacher on my iPhone:\n→ I talk to her by voice, every day\n→ She answers with Claude and corrects me as we go\n→ A second background call pulls out new words, my mistakes and my progress, and saves them locally\n→ So the next lesson starts from what I actually got wrong yesterday\n\nWhere I am: B1 now, exam in January, C1 is the goal.\n\nTwo things I learned building it:\n1. Cost matters even in a personal app. The fastest, cheapest model is the default; I switch to a bigger one only when I need it.\n2. Memory is what makes it a teacher and not a chatbot.\n\nIn the meantime, I'm looking for an English-speaking team in Germany that values what I can build today. If that's your team, let's talk.\n\n#LearningGerman #AI #ReactNative",
       "comment": "My projects and resume: https://hatem-sfar.vercel.app",
       "files": {
-        "cover": "20261223-200102-linkedin-cover.jpg",
-        "image": "20261223-200102-linkedin.png"
+        "cover": "20261223-235048-linkedin-cover.jpg",
+        "image": "20261223-235048-linkedin.png"
       },
       "checks": {
         "hook_under_150": true,

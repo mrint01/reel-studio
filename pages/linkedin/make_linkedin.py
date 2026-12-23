@@ -4,6 +4,7 @@
     python3 make_linkedin.py preview <post_id>                          # render one post into staging/linkedin/preview
     python3 make_linkedin.py stats                                      # read reactions and comments of posted links
     python3 make_linkedin.py write [--count N]                          # ask Claude (local CLI) for the next posts
+    python3 make_linkedin.py remake [--id <item_id>]                    # render waiting posts again (design change)
     python3 make_linkedin.py chat <item_id>                             # do what the last chat message of a post asks
     python3 make_linkedin.py status
 
@@ -380,6 +381,47 @@ Media you can use:
     return reply, new
 
 
+def render_item(post, local=False):
+    """Renders a post's media under new names (browsers and the video route cache by name), uploads it and returns
+    the item fields that change. Raises ValueError when the new media fails its checks."""
+    stamp = datetime.now().strftime("%Y%m%d-%H%M%S") + "-linkedin"
+    work = STAGING / stamp
+    files, checks, stats = build_media(post, work)
+    checks |= text_checks(post)
+    if not all(checks.values()):
+        raise ValueError("the new media failed its checks: " + ", ".join(k for k, v in checks.items() if not v))
+    names, paths = place_files(files, stamp)
+    if paths and not local:
+        upload(paths)
+    shutil.rmtree(work, ignore_errors=True)
+    time.sleep(1)  # names are per second
+    return {"files": names, "checks": checks, "duration": stats.get("duration"), "slides": stats.get("slides"), "size_mb": stats.get("size_mb")}
+
+
+def set_fields(it, changes):
+    it.update({k: v for k, v in changes.items() if v is not None})
+    for k in ("duration", "slides", "size_mb"):
+        if k in changes and changes[k] is None:
+            it.pop(k, None)
+
+
+def cmd_remake(args):
+    """Renders the media of queue items again (after a design change, e.g. the avatar), keeping their status,
+    planned day, text edits and chat. Posted items are left alone unless named."""
+    posts = {p["id"]: p for p in bank()}
+    items = [i for i in queue()["items"] if (i["id"] in args.id if args.id else i["status"] in ("pending", "approved"))]
+    for it in items:
+        post = {**posts[it["post"]], "title": it["title"], "text": it["text"], "comment": it.get("comment", ""), "format": it["format"]}
+        if post["format"] == "text":
+            continue
+        changes = render_item(post, args.local)
+        q = queue()  # the panel may have changed it meanwhile
+        cur = next(i for i in q["items"] if i["id"] == it["id"])
+        set_fields(cur, changes)
+        save(QUEUE, q)
+        print(f"{it['id']}: {it['title'][:40]} -> {changes['files'].get('video') or changes['files'].get('pdf') or changes['files'].get('image')}")
+
+
 def cmd_chat(args):
     """Runs on GitHub Actions when he sends a chat message in the panel: changes the post, renders it again if needed,
     uploads the new files and writes the reply into the item's chat."""
@@ -395,21 +437,12 @@ def cmd_chat(args):
             remake = any(new.get(k) != post.get(k) for k in media_keys) or (new.get("format") != item["format"])
             changes = {"title": new.get("title", item["title"]), "text": new["text"], "comment": new.get("comment", ""), "format": new["format"]}
             if remake:
-                stamp = datetime.now().strftime("%Y%m%d-%H%M%S") + "-linkedin"  # new names: browsers and the video route cache by name
-                work = STAGING / stamp
-                files, checks, stats = build_media(new, work)
-                checks |= text_checks(new)
-                if not all(checks.values()):
-                    raise ValueError("the new media failed its checks: " + ", ".join(k for k, v in checks.items() if not v))
-                names, paths = place_files(files, stamp)
-                if paths and not args.local:
-                    upload(paths)
-                shutil.rmtree(work, ignore_errors=True)
+                rendered = render_item(new, args.local)
+                stats = {"duration": rendered["duration"], "slides": rendered["slides"]}
                 made = {"video": f"a {stats.get('duration')} s video", "carousel": f"{stats.get('slides')} slides", "image": "an image"}.get(new["format"])
                 if made:
                     reply += f" New preview: {made}."
-                changes |= {"files": names, "checks": checks, "duration": stats.get("duration"),
-                            "slides": stats.get("slides"), "size_mb": stats.get("size_mb")}
+                changes |= rendered
             else:
                 changes["checks"] = {**item.get("checks", {}), **text_checks(new)}
             save(BANK, [new if p["id"] == post["id"] else p for p in posts])
@@ -418,10 +451,7 @@ def cmd_chat(args):
         state, msg = "failed", f"I could not do that: {str(e)[:300]}"
     q = queue()
     it = next(i for i in q["items"] if i["id"] == args.id)
-    it.update({k: v for k, v in changes.items() if v is not None})
-    for k in ("duration", "slides", "size_mb"):
-        if k in changes and changes[k] is None:
-            it.pop(k, None)
+    set_fields(it, changes)
     it.setdefault("chat", []).append({"role": "claude", "text": msg, "at": now()})
     it["chat_state"] = state
     if changes:
@@ -493,9 +523,10 @@ def main():
     sub.add_parser("stats").add_argument("--force", action="store_true")
     w = sub.add_parser("write"); w.add_argument("--count", type=int, default=6); w.add_argument("--model", default="opus")
     sub.add_parser("status")
+    r = sub.add_parser("remake"); r.add_argument("--id", action="append"); r.add_argument("--local", action="store_true", help="do not upload")
     c = sub.add_parser("chat"); c.add_argument("id"); c.add_argument("--model"); c.add_argument("--local", action="store_true", help="do not upload")
     args = ap.parse_args()
-    {"make": cmd_make, "preview": cmd_preview, "stats": cmd_stats, "write": cmd_write, "status": cmd_status, "chat": cmd_chat}[args.cmd](args)
+    {"make": cmd_make, "preview": cmd_preview, "stats": cmd_stats, "write": cmd_write, "status": cmd_status, "chat": cmd_chat, "remake": cmd_remake}[args.cmd](args)
 
 
 if __name__ == "__main__":
