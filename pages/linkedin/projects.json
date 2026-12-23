@@ -1,0 +1,319 @@
+[
+ {
+  "id": "yourturn",
+  "title": "YourTurn",
+  "tagline": "Digital pickup pager for restaurants — SaaS",
+  "description": "Guests scan a QR code at the counter, type their order number and get notified on their own phone when the food is ready — no app, no hardware, no personal data.",
+  "longDescription": "YourTurn replaces the buzzing plastic pagers in restaurants, cafés and food trucks with the guest's own phone. Staff type the order number and wait time on a tablet; the guest scans the counter QR code, enters the same number and sees a live countdown. One tap on “Ready” and the guest's phone rings and vibrates — even with the screen locked, via Web Push. It's a multi-tenant SaaS built for the German market: Supabase in Frankfurt, row-level security for strict tenant isolation, four languages including right-to-left Arabic, and an owner dashboard with stats, branding, QR posters and counter-tablet links.",
+  "highlights": [
+   "Multi-tenant SaaS on Supabase (EU/Frankfurt) with Postgres row-level security and pgTAP tests proving cross-tenant isolation",
+   "Live order status over Supabase Realtime and lock-screen notifications via Web Push (VAPID) from a Deno Edge Function",
+   "Installable PWA with a custom service worker, plus a live two-sided demo (counter screen + guest phone) on the website",
+   "Owner dashboard: stats, branding with contrast checks, printable QR posters, counter-tablet and TV board links",
+   "Fully localized in German, English, Turkish and Arabic (RTL); GDPR-friendly with no guest personal data",
+   "Tested end to end: Vitest unit tests, pgTAP database tests and a Playwright flow from ticket to pickup; Sentry with PII scrubbing"
+  ],
+  "tech": [
+   "React",
+   "TypeScript",
+   "Vite",
+   "Tailwind CSS",
+   "Supabase",
+   "PostgreSQL",
+   "Realtime",
+   "Edge Functions",
+   "Web Push",
+   "PWA",
+   "i18next",
+   "Sentry",
+   "Playwright",
+   "Vitest"
+  ],
+  "demo": "https://yourturn-six.vercel.app/",
+  "status": "Live"
+ },
+ {
+  "id": "jobhawk",
+  "title": "JobHawk",
+  "tagline": "Multi-source job search & application tracker",
+  "description": "One-click job search across LinkedIn, StepStone, Xing, Indeed and JobRiver, with live progress, an interview pipeline and AI-written cover letters.",
+  "longDescription": "JobHawk replaces slow board-by-board searching with a single action. The Express backend drives headless browsers (Puppeteer + Playwright) against five job boards in parallel, streams progress to the UI over Server-Sent Events, and merges the results into a per-user store. From there every offer can be tracked through applied, HR interview, technical interview and final outcome, with reminders and analytics along the way.",
+  "highlights": [
+   "Aggregates listings from 5 boards (LinkedIn, StepStone, Xing, Indeed, JobRiver) in seconds with a single search",
+   "Live per-platform progress streamed to the UI with Server-Sent Events",
+   "Interview pipeline with status history, interview dates and email reminders",
+   "AI-generated cover letters in German or English, downloadable per job",
+   "Analytics by day, city and platform, plus an admin view across all users",
+   "Supabase-backed accounts with bcrypt-hashed passwords and admin/standard roles"
+  ],
+  "tech": [
+   "React",
+   "TypeScript",
+   "Tailwind CSS",
+   "Vite",
+   "Node.js",
+   "Express",
+   "Puppeteer",
+   "Playwright",
+   "Supabase",
+   "SSE",
+   "Recharts",
+   "Claude API"
+  ],
+  "demo": "https://job-hawk.vercel.app/",
+  "github": "https://github.com/mrint01/JobHawk",
+  "status": "Live"
+ },
+ {
+  "id": "progresspal",
+  "title": "ProgressPal",
+  "tagline": "Body-progress & nutrition tracking app",
+  "description": "iOS & Android app to track body measurements on an interactive 3D figure, log meals by barcode, and follow calories and macros — offline-first with cloud sync.",
+  "longDescription": "ProgressPal combines body measurements, weight and food logging in one app that works on the train with no signal and syncs the moment it has one. Measurements are shown on a procedurally built 3D human figure you can spin with your finger, with callouts that follow each body part. The food diary supports barcode scanning and food search, calorie targets and macro breakdowns. A separate React admin console and the public website share the same Supabase backend.",
+  "highlights": [
+   "Interactive 3D body (Three.js / react-three-fiber) with 12 measurement callouts that track their body part as it rotates",
+   "Food diary with barcode scanning, USDA & Open Food Facts search, calorie ring and macro split",
+   "Offline-first storage with background sync to Supabase (Postgres, Auth, Edge Functions)",
+   "Progress charts and full history for every measurement and meal",
+   "Private admin web console secured with row-level security and admin-only database functions",
+   "Load and security tested; crash reporting with Sentry"
+  ],
+  "tech": [
+   "React Native",
+   "Expo",
+   "TypeScript",
+   "Expo Router",
+   "Three.js",
+   "Reanimated",
+   "Supabase",
+   "PostgreSQL",
+   "Edge Functions",
+   "Sentry",
+   "Jest",
+   "Vite"
+  ],
+  "demo": "https://www.progresspalapp.com/",
+  "status": "Live"
+ },
+ {
+  "id": "ahki",
+  "title": "Ahki — Live Voice Translator",
+  "tagline": "Two-way voice interpreter in your pocket",
+  "description": "Two people, two languages, one phone: Ahki listens, translates and speaks for each person in turn — 58 languages on-device, including Tunisian Arabic.",
+  "longDescription": "Ahki (احكي, \"speak\") sits between two people who don't share a language. It runs a half-duplex interpreter loop like a human interpreter: listen to one person, detect the end of the phrase, translate, speak it aloud, then open the mic for the other person — never hearing itself. Translation runs on the phone with Google ML Kit through a custom native module, falls back to a free online API, and can route Tunisian Derja to an optional Claude-powered cloud endpoint.",
+  "highlights": [
+   "Automatic turn-taking: phrase-end detection, translation, speech, then hand-over to the other speaker",
+   "58 languages translated on-device and offline with a custom Expo native module (Kotlin + Swift) around Google ML Kit",
+   "Tunisian Arabic support through an optional serverless translation API (Vercel + Claude)",
+   "Camera translation: photograph a sign or menu, OCR on the device, then translate and listen",
+   "Downloadable offline language packs and a typing fallback for noisy places",
+   "Marketing website with privacy policy and terms, deployed on Vercel"
+  ],
+  "tech": [
+   "React Native",
+   "Expo",
+   "TypeScript",
+   "Kotlin",
+   "Swift",
+   "Google ML Kit",
+   "Speech Recognition",
+   "Text-to-Speech",
+   "Claude API",
+   "Vercel",
+   "React",
+   "Vite"
+  ],
+  "demo": "https://ahki-talk.vercel.app/",
+  "status": "Live"
+ },
+ {
+  "id": "tapslate",
+  "title": "Tapslate",
+  "tagline": "Translate anything on your screen",
+  "description": "Android & iPhone app that translates emails, chats, websites, documents and photos from any app — on the device, free, and without an account.",
+  "longDescription": "Tapslate lets you understand anything on your screen without copying, pasting or leaving the app you're in. On Android an optional floating button translates the whole screen (including text in pictures via on-device OCR); on both platforms you can select text or share it to Tapslate. Translation runs locally with Google ML Kit on Android and Apple's Translation framework in the iOS extension, so text never leaves the phone.",
+  "highlights": [
+   "Android floating button over any app, built as a native Accessibility Service in Kotlin",
+   "iOS \"Translate with Tapslate\" Action extension in Swift, using Apple's on-device Translation framework",
+   "On-device OCR for text in images (ML Kit on Android, Apple Vision on iPhone)",
+   "Text-selection menu, share sheet and paste-to-translate flows on both platforms",
+   "Provider-agnostic translation layer — ML Kit by default, opt-in online fallback",
+   "Privacy by design: no servers, no analytics, no account"
+  ],
+  "tech": [
+   "React Native",
+   "Expo",
+   "TypeScript",
+   "Kotlin",
+   "Swift",
+   "Google ML Kit",
+   "Apple Translation",
+   "Accessibility Service",
+   "React",
+   "Vite"
+  ],
+  "demo": "https://tapslate.vercel.app/",
+  "status": "Live"
+ },
+ {
+  "id": "ai-ticket-assistant",
+  "title": "AI-Powered Support Ticket Platform",
+  "tagline": "Support desk with AI triage and suggested replies",
+  "description": "Full-stack ticket platform where OpenAI summarizes, classifies and prioritizes each ticket and drafts a reply for the support agent.",
+  "longDescription": "A production-style support system built from scratch: a React (TypeScript) frontend, a NestJS API for auth, tickets and AI, and a Spring Boot microservice that owns ticket workflows and status transitions, all on PostgreSQL. Every service is containerized with Docker and deployed to AWS, with GitHub Actions building, testing and shipping each push.",
+  "highlights": [
+   "OpenAI integration that summarizes, classifies and prioritizes tickets and suggests responses",
+   "JWT authentication with role-based access control (user / admin) and protected routes",
+   "Spring Boot microservice for ticket workflows and status history",
+   "Admin panel with status / priority filters, conversations and internal notes",
+   "Dockerized services deployed to AWS (EC2, S3, RDS) with a GitHub Actions CI/CD pipeline",
+   "Unit and end-to-end tests with Jest and Supertest, DTO validation throughout"
+  ],
+  "tech": [
+   "React",
+   "TypeScript",
+   "Tailwind CSS",
+   "NestJS",
+   "Spring Boot",
+   "Java",
+   "PostgreSQL",
+   "TypeORM",
+   "OpenAI API",
+   "JWT",
+   "Docker",
+   "AWS",
+   "GitHub Actions"
+  ],
+  "github": "https://github.com/mrint01/AI-Powered-Support-Ticket-Assistant",
+  "status": "Open source"
+ },
+ {
+  "id": "malak",
+  "title": "Malak — Desktop Voice Assistant",
+  "tagline": "Private, fast voice assistant for Ubuntu",
+  "description": "Say \"malak\" and talk: a voice assistant for Ubuntu with local speech recognition, on-device face recognition, memory, and 30+ skills that drive the computer.",
+  "longDescription": "Malak is a voice assistant that lives in a small pill at the top of the screen. Speech recognition (Whisper) and text-to-speech (Piper) run locally, so microphone audio never leaves the machine. Instead of a wake-word model, the name is matched in the transcript, which lets you wake her and give the command in one breath. The pipeline is engineered for a 4-thread CPU with no GPU: one decode at a time, bounded work, cheap rejections first and hallucination filtering.",
+  "highlights": [
+   "Local speech-to-text (faster-whisper) and text-to-speech (Piper) — audio never leaves the machine",
+   "Conversation mode: keeps listening for ~30 seconds after each answer, no wake word needed",
+   "30+ skills: launch apps, type and click, media and volume control, web search, screenshots, music",
+   "Looks at the screen or the webcam and learns faces entirely on-device with OpenCV (YuNet + SFace)",
+   "Local long-term memory with remember / recall / forget",
+   "Optional LLM routing with per-request cost tracking and spending caps; runs as a systemd service"
+  ],
+  "tech": [
+   "Python",
+   "faster-whisper",
+   "Piper TTS",
+   "WebRTC VAD",
+   "OpenCV",
+   "GTK",
+   "Claude API",
+   "systemd",
+   "pytest"
+  ],
+  "status": "Personal tool"
+ },
+ {
+  "id": "linkcom-technology",
+  "title": "Linkcom Technology",
+  "tagline": "E-commerce store & admin panel",
+  "description": "Online store for an electronic-security and networking retailer in Tunisia: catalog, promotions, cart and cash-on-delivery checkout, with a full admin back office.",
+  "longDescription": "A complete e-commerce platform delivered for a client selling surveillance cameras, alarm systems, networking and smart-home equipment. Shoppers browse by category, filter by price and promotions, and check out with cash on delivery. The admin panel manages products, categories, orders and site branding, all backed by Supabase.",
+  "highlights": [
+   "Storefront with categories, search, price filters, promotions, cart and checkout",
+   "Admin panel for products, categories, orders and store settings",
+   "Supabase database, auth, storage and edge functions",
+   "PDF order documents generated in the browser (jsPDF)",
+   "Dynamic branding and contact details loaded from the database",
+   "Light, dark and system themes"
+  ],
+  "tech": [
+   "React",
+   "Vite",
+   "Tailwind CSS",
+   "Supabase",
+   "PostgreSQL",
+   "React Hook Form",
+   "Zod",
+   "Framer Motion",
+   "Recharts",
+   "jsPDF"
+  ],
+  "demo": "https://linkcom-technology.vercel.app/",
+  "status": "Live"
+ },
+ {
+  "id": "wardrobe",
+  "title": "Wardrobe: Outfit Builder",
+  "tagline": "Photograph your clothes. Build a look in seconds.",
+  "description": "iOS app: every piece you own, cut out and sorted on your phone. Build outfits with one bubble per category, preview them laid flat, save looks, and let the weather pick one.",
+  "highlights": [
+   "On-device background cut-out of every photo: no server, no AI service, no cost per user",
+   "Outfit builder with floating bubbles per category (hat, glasses, scarf, outerwear, top, bottom, shoes, watch, bag)",
+   "Add pieces from a shop link or the iOS share sheet",
+   "Flat-lay preview, saved looks, outfit calendar, snap a photo of yourself in the look",
+   "Surprise me: picks an outfit from the local weather",
+   "Private by design: no account, data stays on the phone, backup to a single file; EN, DE, FR; light and dark"
+  ],
+  "tech": [
+   "Expo SDK 58",
+   "React Native 0.88",
+   "React 19",
+   "Expo Router",
+   "TypeScript",
+   "Reanimated 4",
+   "Gesture Handler",
+   "react-native-svg"
+  ],
+  "status": "TestFlight"
+ },
+ {
+  "id": "sidekick",
+  "title": "Sidekick: Lumi, AI companion and German teacher",
+  "tagline": "Talk to an AI teacher that remembers you",
+  "description": "iOS app: an animated companion you talk to by voice. She answers with Claude, remembers what you teach her in a local SQLite database and teaches German from A0 to C1.",
+  "highlights": [
+   "Voice conversation with an animated character",
+   "Claude for replies, model switch by voice (Haiku default for cost, Sonnet, Opus)",
+   "Two calls per turn: the streamed reply and a background call that extracts memories, vocabulary, mistakes and progress",
+   "Local SQLite memory of vocabulary, mistakes and progress",
+   "API key kept only in the iOS Keychain, never in source, database or logs",
+   "Built by Hatem to reach German C1 faster: German is his blocker in the job market"
+  ],
+  "tech": [
+   "Expo SDK 58",
+   "React Native 0.88",
+   "TypeScript",
+   "Claude API",
+   "SQLite",
+   "Azure Speech",
+   "expo-secure-store"
+  ],
+  "status": "Personal app"
+ },
+ {
+  "id": "job-automation",
+  "title": "Job search automation (JobHawk pipeline)",
+  "tagline": "A job search that runs itself",
+  "description": "Python pipeline on his PC: finds new software jobs in Germany from the job agency API, Arbeitnow and 3,000+ company career pages, filters them with fixed rules, scores each against his CV with Claude, finds the company's application address, writes a custom CV, cover letter and email, and reports every evening. A React dashboard on Vercel shows everything on the phone.",
+  "highlights": [
+   "Reads 3,000+ company career feeds (Personio, Ashby, Greenhouse, Lever, Recruitee) every round",
+   "Fixed rules first (title, city, salary, citizenship, skills), Claude only for what rules cannot judge: cheaper and predictable",
+   "Claude scores the fit 0-100 and reads the German level the ad asks for",
+   "Learned from its own data: jobs that ask for fluent German gave 0 interviews, so they are skipped and English jobs go first",
+   "262 automated tests; systemd timers; usage and cost logged per call"
+  ],
+  "tech": [
+   "Python",
+   "SQLite",
+   "Claude",
+   "React",
+   "TypeScript",
+   "Vercel",
+   "systemd",
+   "pytest"
+  ],
+  "status": "Personal tool"
+ }
+]

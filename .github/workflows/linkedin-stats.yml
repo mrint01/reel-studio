@@ -1,0 +1,51 @@
+name: Read stats (LinkedIn)
+
+# Reads the reaction and comment counts of every posted LinkedIn post from its public page (no login, no account),
+# once a day, into pages/linkedin/state/queue.json. Can also be started from the panel ("Read stats now").
+on:
+  schedule:
+    - cron: "20 17 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: queue-state-linkedin
+  cancel-in-progress: false
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read the numbers
+        run: python3 pages/linkedin/make_linkedin.py stats
+      - name: Save
+        run: |
+          Q=pages/linkedin/state/queue.json
+          git config user.name "reel-studio-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          cp "$Q" /tmp/mine.json
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            python3 - <<'PY'
+          import json
+          Q = "pages/linkedin/state/queue.json"
+          mine = json.load(open("/tmp/mine.json"))
+          cur = json.load(open(Q))
+          fresh = {it["id"]: it for it in mine["items"]}
+          for it in cur["items"]:  # only the numbers come from this run; everything else may have changed in the panel
+              m = fresh.get(it["id"])
+              if m and m.get("stats") and m.get("url") == it.get("url"):
+                  it.update({k: m[k] for k in ("stats", "reactions", "comments") if k in m})
+          cur["stats_run"] = mine.get("stats_run")
+          open(Q, "w").write(json.dumps(cur, indent=2, ensure_ascii=False) + "\n")
+          PY
+            git add "$Q"
+            git diff --cached --quiet && exit 0
+            git commit -qm "LinkedIn: stats"
+            git push && exit 0
+            sleep 5
+          done
+          exit 1

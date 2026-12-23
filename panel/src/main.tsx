@@ -4,7 +4,8 @@ import { BrowserRouter, Navigate, Route, Routes, useLocation } from 'react-route
 import { MutationCache, QueryCache, QueryClient, QueryClientProvider, useQuery, useQueryClient } from '@tanstack/react-query';
 import { KeyRound, Loader2 } from 'lucide-react';
 import { AdminLayout, LogoMark } from './admin/AdminLayout';
-import { api, notPosted, SignedOut } from './admin/api';
+import { api, notPosted, PAGE, SignedOut } from './admin/api';
+import LinkedInConsole from './linkedin/LinkedInConsole';
 import { ToastProvider } from './admin/toast';
 import { INPUT } from './admin/ui';
 import OverviewPage from './pages/OverviewPage';
@@ -70,9 +71,10 @@ function Console() {
   const client = useQueryClient();
   const location = useLocation();
   const session = useQuery({ queryKey: ['session'], queryFn: () => true, initialData: true, staleTime: Infinity });
-  const state = useQuery({ queryKey: ['state'], queryFn: api.state, refetchInterval: 30_000, enabled: session.data });
+  const state = useQuery({ queryKey: ['state'], queryFn: api.state, refetchInterval: 30_000, enabled: session.data && PAGE.id !== 'linkedin' });
 
   if (!session.data) return <Login />;
+  if (PAGE.id === 'linkedin') return <LinkedInConsole />;
   const items = state.data?.items ?? [];
   const badges = {
     review: items.filter((i) => i.status === 'pending').length,

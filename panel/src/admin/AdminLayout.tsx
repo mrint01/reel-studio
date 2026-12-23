@@ -3,7 +3,7 @@ import { NavLink, useLocation } from 'react-router-dom';
 import { AnimatePresence, motion, MotionConfig } from 'framer-motion';
 import {
   Activity, AtSign, BellOff, BellRing, Clapperboard, ChevronLeft, ChevronRight, Gauge, Inbox, ListOrdered, LogOut, Menu, Moon,
-  CalendarX2, ChartLine, Send, Settings, Sun, X, type LucideIcon } from 'lucide-react';
+  CalendarX2, CalendarDays, ChartLine, Send, Settings, Sun, Sparkles, X, type LucideIcon } from 'lucide-react';
 import { cn } from './cn';
 import { PAGE, PAGES, switchPage } from './api';
 
@@ -47,6 +47,26 @@ const NAV_GROUPS: { title: string; items: NavItem[] }[] = [
     { to: '/settings', label: 'Settings', icon: Settings },
   ] },
 ];
+
+/** The LinkedIn page has its own menu: posts are made here and posted by hand. */
+const LI_NAV: { title: string; items: NavItem[] }[] = [
+  { title: 'Overview', items: [
+    { to: '/', label: 'Today', icon: Sparkles, end: true },
+    { to: '/analytics', label: 'Analytics', icon: ChartLine },
+  ] },
+  { title: 'Content', items: [
+    { to: '/review', label: 'Review', icon: Inbox, badge: 'review' },
+    { to: '/plan', label: 'Plan', icon: CalendarDays, badge: 'plan' },
+    { to: '/posted', label: 'Posted', icon: Send, badge: 'link', badgeHint: 'posted without a link yet', danger: true },
+  ] },
+  { title: 'System', items: [
+    { to: '/runs', label: 'Workflow runs', icon: Activity, badge: 'failed', badgeHint: 'failed, not fixed yet', danger: true },
+    { to: '/settings', label: 'Settings', icon: Settings },
+  ] },
+];
+const NAV = PAGE.id === 'linkedin' ? LI_NAV : NAV_GROUPS;
+const LINKEDIN = PAGE.id === 'linkedin';
+const PROFILE_URL = LINKEDIN ? 'https://www.linkedin.com/in/me/' : `https://www.instagram.com/${PAGE_HANDLE}/`;
 
 /** Logo mark: a clapperboard on the green tile (Reel Studio works for any number of pages). */
 export function LogoMark({ className }: { className?: string }) {
@@ -140,7 +160,7 @@ export function AdminLayout({ children, email, name, onSignOut, badges = {}, ala
       {/* Page switcher: each page has its own reels, plan, settings and Instagram account */}
       <div className={cn('shrink-0 border-b border-paper-line', compact ? 'flex flex-col items-center gap-1.5 px-2 py-2.5' : 'px-3 py-2.5')}>
         {!compact && <p className="px-1 pb-1.5 text-[10px] font-semibold uppercase tracking-[0.13em] text-ink-mute">Page</p>}
-        <div className={cn(compact ? 'contents' : 'grid gap-1')} role="radiogroup" aria-label="Instagram page">
+        <div className={cn(compact ? 'contents' : 'grid gap-1')} role="radiogroup" aria-label="Page">
           {PAGES.map((p) => {
             const on = p.id === PAGE.id;
             return (
@@ -149,13 +169,13 @@ export function AdminLayout({ children, email, name, onSignOut, badges = {}, ala
                 className={cn('flex cursor-pointer items-center rounded-md border text-start transition-colors duration-150',
                   compact ? 'h-8 w-8 justify-center' : 'gap-2.5 px-2 py-1.5',
                   on ? 'border-accent bg-accent/10 text-accent' : 'border-transparent text-ink-soft hover:bg-paper-alt hover:text-ink')}>
-                <span className={cn('flex h-6 w-6 shrink-0 items-center justify-center rounded-md text-[12px] font-bold text-white', p.id === 'yourturn' ? 'bg-[#c2410c]' : 'bg-[#0f766e]')} aria-hidden="true">
+                <span className={cn('flex h-6 w-6 shrink-0 items-center justify-center rounded-md text-[12px] font-bold text-white', p.id === 'yourturn' ? 'bg-[#c2410c]' : p.id === 'linkedin' ? 'bg-[#0a66c2]' : 'bg-[#0f766e]')} aria-hidden="true">
                   {p.name[0]}
                 </span>
                 {!compact && (
                   <span className="min-w-0 flex-1 leading-tight">
                     <span className="block truncate text-[13px] font-medium">{p.name}</span>
-                    <span className="block truncate text-[12px] text-ink-mute">@{p.handle}</span>
+                    <span className="block truncate text-[12px] text-ink-mute">{p.id === 'linkedin' ? p.handle : `@${p.handle}`}</span>
                   </span>
                 )}
               </button>
@@ -164,7 +184,7 @@ export function AdminLayout({ children, email, name, onSignOut, badges = {}, ala
         </div>
       </div>
       <nav className="flex-1 overflow-y-auto px-2 py-3" aria-label="Admin">
-        {NAV_GROUPS.map((g) => (
+        {NAV.map((g) => (
           <div key={g.title} className="mb-4 last:mb-0">
             {compact ? <div className="mx-3 mb-1.5 border-t border-paper-line" aria-hidden="true" /> : (
               <p className="px-3 pb-1.5 text-[10px] font-semibold uppercase tracking-[0.13em] text-ink-mute">{g.title}</p>
@@ -204,7 +224,7 @@ export function AdminLayout({ children, email, name, onSignOut, badges = {}, ala
       </nav>
       {!compact && (
         <p className="flex shrink-0 flex-wrap gap-x-1.5 border-t border-paper-line px-4 py-2.5 text-[10.5px] text-ink-mute">
-          <a href={`https://www.instagram.com/${PAGE_HANDLE}/`} target="_blank" rel="noreferrer" className="hover:text-ink-soft">Instagram</a>·
+          <a href={PROFILE_URL} target="_blank" rel="noreferrer" className="hover:text-ink-soft">{LINKEDIN ? 'LinkedIn' : 'Instagram'}</a>·
           <a href="https://github.com/mrint01/reel-studio" target="_blank" rel="noreferrer" className="hover:text-ink-soft">GitHub</a>
         </p>
       )}
@@ -238,9 +258,9 @@ export function AdminLayout({ children, email, name, onSignOut, badges = {}, ala
               <Menu className="h-5 w-5" />
             </button>
             <span className="lg:hidden"><LogoMark /></span>
-            <a href={`https://www.instagram.com/${PAGE_HANDLE}/`} target="_blank" rel="noreferrer" title="The Instagram page this console manages"
+            <a href={PROFILE_URL} target="_blank" rel="noreferrer" title={LINKEDIN ? 'Your LinkedIn profile' : 'The Instagram page this console manages'}
               className="flex h-8 min-w-0 items-center gap-1 rounded-md border border-paper-line px-2.5 text-xs font-medium text-ink-soft hover:border-accent hover:text-accent">
-              <AtSign className="h-3.5 w-3.5 shrink-0" aria-hidden="true" /> <span className="truncate">{PAGE_HANDLE}</span>
+              {!LINKEDIN && <AtSign className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />} <span className="truncate">{LINKEDIN ? 'LinkedIn · your profile' : PAGE_HANDLE}</span>
             </a>
             <span className="flex-1" />
             {alarm && (

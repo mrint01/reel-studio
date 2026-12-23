@@ -5,7 +5,7 @@ export type Kind = 'ayah' | 'dua' | 'asma' | 'tasbih' | 'quiz' | 'story' | 'your
 // ---------- Reel Studio pages ----------
 /** One Instagram page managed here. Its slots are on its own clock (tz). Same as pipeline.py / pages/<id>/page.json. */
 export interface PageInfo {
-  id: 'tilawah' | 'yourturn'; name: string; handle: string; tz: string; tzLabel: string;
+  id: 'tilawah' | 'yourturn' | 'linkedin'; name: string; handle: string; tz: string; tzLabel: string;
   /** reel languages taking turns, counted over the posts so far (same as lang_cycle in pages/<id>/page.json) */
   langCycle?: Lang[];
   make: string; review: string; kinds: Kind[];
@@ -26,6 +26,8 @@ export const PAGES: PageInfo[] = [
   { id: 'yourturn', name: 'YourTurn', handle: 'yourturnbell', tz: 'Europe/Berlin', tzLabel: 'Berlin', make: '04:00', review: '04:30',
     kinds: ['yourturn'], langCycle: ['de', 'en', 'de', 'ar', 'de'],
     slots: [{ time: '15:00', kind: 'yourturn', label: 'YourTurn reel' }] },
+  // Hatem's own LinkedIn profile: posts are made here and posted by hand (src/linkedin/)
+  { id: 'linkedin', name: 'LinkedIn', handle: 'Your profile', tz: 'Europe/Berlin', tzLabel: 'Berlin', make: '', review: '', kinds: [], slots: [] },
 ];
 const PAGE_KEY = 'rs.page';
 const readPage = () => { try { return localStorage.getItem(PAGE_KEY) || 'tilawah'; } catch { return 'tilawah'; } };

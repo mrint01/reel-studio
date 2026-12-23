@@ -1,0 +1,70 @@
+name: Make posts (LinkedIn)
+
+# LinkedIn page (Hatem's profile): renders the next written posts of pages/linkedin/posts.json (video, carousel PDF or
+# image) with make_linkedin.py, uploads the files to the 'linkedin-media' release and adds them to the queue as pending.
+# Started from the panel ("Make posts"), and every Sunday as a top-up (makes nothing when 6 posts already wait).
+on:
+  schedule:
+    - cron: "15 18 * * 0"
+  workflow_dispatch:
+    inputs:
+      count:
+        description: "How many posts to make (empty = top up to 6 waiting)"
+        default: ""
+      id:
+        description: "Make this one post again (an id from posts.json, e.g. li-002)"
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: queue-state-linkedin
+  cancel-in-progress: false
+
+jobs:
+  make:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install ffmpeg and the renderer
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          pip install -q pillow
+          cd pages/linkedin/render && npm install --no-audit --no-fund --silent && npx playwright install --with-deps chromium
+      - name: Render, check and upload
+        env:
+          COUNT: ${{ inputs.count }}
+          ID: ${{ inputs.id }}
+        run: python3 pages/linkedin/make_linkedin.py make ${COUNT:+--count "$COUNT"} ${ID:+--id "$ID"}
+      - name: Save the queue
+        run: |
+          Q=pages/linkedin/state/queue.json
+          git config user.name "reel-studio-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          cp "$Q" /tmp/mine.json
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            python3 - <<'PY'
+          import json, os
+          Q = "pages/linkedin/state/queue.json"
+          mine = json.load(open("/tmp/mine.json"))
+          cur = json.load(open(Q)) if os.path.exists(Q) else {"items": []}
+          have = {it["id"] for it in cur["items"]}
+          cur["items"] += [it for it in mine["items"] if it["id"] not in have]
+          open(Q, "w").write(json.dumps(cur, indent=2, ensure_ascii=False) + "\n")
+          PY
+            git add "$Q"
+            git diff --cached --quiet && exit 0
+            git commit -qm "LinkedIn: new posts (pending review)"
+            git push && exit 0
+            sleep 5
+          done
+          exit 1

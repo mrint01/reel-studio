@@ -1,0 +1,11 @@
+{
+  "id": "linkedin",
+  "name": "LinkedIn",
+  "handle": "Hatem Sfar",
+  "tz": "Europe/Berlin",
+  "release": "linkedin-media",
+  "days": [2, 3, 4],
+  "time": "08:30",
+  "stock": 6,
+  "manual": true
+}
