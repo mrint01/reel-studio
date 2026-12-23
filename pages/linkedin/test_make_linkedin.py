@@ -55,5 +55,38 @@ class Posts(unittest.TestCase):
         self.assertEqual((tl["total"], tl["chip"]), (9.2, "YourTurn · Part 2"))
 
 
+class Chat(unittest.TestCase):
+    def setUp(self):
+        self.post = next(p for p in m.bank() if p["format"] == "image")
+        self.item = {"title": self.post["title"], "text": self.post["text"], "comment": self.post.get("comment", ""), "format": "image",
+                     "chat": [{"role": "you", "text": "Make it a video", "at": "x"}]}
+
+    def answer(self, **post):
+        new = {**self.post, **post}
+        return lambda prompt, schema: {"reply": "Now a video.", "changed": True, "post": new}
+
+    def test_message_reaches_claude_and_change_comes_back(self):
+        seen = []
+        scenes = [{"type": "hook", "data": {}}, {"type": "shot", "data": {"img": "yourturn/demo.webp"}}, {"type": "end", "data": {}}]
+        def ask(prompt, schema):
+            seen.append(prompt)
+            return {"reply": "Now a video.", "changed": True, "post": {**self.post, "id": "other", "format": "video", "scenes": scenes}}
+        reply, new = m.apply_chat(self.item, self.post, ask)
+        self.assertIn("<chat>\nYOU: Make it a video", seen[0])
+        self.assertEqual((reply, new["format"], new["id"], new["kind"]), ("Now a video.", "video", self.post["id"], self.post["kind"]))
+
+    def test_question_changes_nothing(self):
+        reply, new = m.apply_chat(self.item, self.post, lambda p, s: {"reply": "It is 4:5.", "changed": False})
+        self.assertEqual((reply, new), ("It is 4:5.", None))
+
+    def test_bad_change_is_refused(self):
+        with self.assertRaises(ValueError):
+            m.apply_chat(self.item, self.post, self.answer(scenes=[{"type": "shot", "data": {"img": "../../secret.webp"}}]))
+        with self.assertRaises(ValueError):
+            m.apply_chat(self.item, self.post, self.answer(text="x" * 200))
+        with self.assertRaises(ValueError):
+            m.apply_chat(self.item, self.post, self.answer(scenes=[{"type": "explode", "data": {}}]))
+
+
 if __name__ == "__main__":
     unittest.main()

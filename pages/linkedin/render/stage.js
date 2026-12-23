@@ -113,7 +113,9 @@ function show(i, local, dur, finished) {
   });
   el.querySelectorAll('.zoom').forEach((z) => { z.style.transform = `scale(${finished ? 1 : 1 + 0.045 * clamp(local / dur)})`; z.style.transformOrigin = '50% 0'; });
   el.querySelectorAll('.count').forEach((c) => {
-    const m = /^(\D*)([\d.,]+)(.*)$/.exec(c.dataset.v);
+    // count up real numbers only (€300, 20%), not labels that hold a digit (B1, Web3)
+    const m = /^([^\p{L}\d]*)([\d.,]+)(.*)$/u.exec(c.dataset.v);
+    if (m && /^\p{L}/u.test(m[3])) return;
     if (!m) return;
     const target = parseFloat(m[2].replace(',', '.'));
     const pr = finished ? 1 : easeOut((local - 0.2) / 1.2);

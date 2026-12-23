@@ -11,7 +11,7 @@ export interface LiItem {
   id: string; post: string; kind: LiKind; format: LiFormat; project?: string | null; series?: string | null; part?: number | null;
   title: string; text: string; comment: string;
   /** file names in the linkedin-media release, by role */
-  files: { cover?: string; video?: string; pdf?: string; image?: string };
+  files: { cover?: string; video?: string; pdf?: string; image?: string; slides?: string[] };
   duration?: number; slides?: number; checks: Record<string, boolean>;
   status: LiStatus; review: string | null; created: string; reviewed?: string; edited?: string;
   /** the Berlin day it is meant to go out (YYYY-MM-DD) */
@@ -19,6 +19,9 @@ export interface LiItem {
   posted?: string; url?: string;
   reactions?: number; comments?: number; views?: number;
   stats?: { at: string; reactions: number; comments: number }[];
+  /** the post's chat with Claude; working while the GitHub workflow runs */
+  chat?: { role: 'you' | 'claude'; text: string; at: string }[];
+  chat_state?: 'working' | 'done' | 'failed';
 }
 export interface LiRun { id: number; name: string; status: string; conclusion: string | null; created: string; url: string }
 export interface LiConfig { enabled: boolean; days: number[]; time: string; start: string }
@@ -34,6 +37,7 @@ export type LiAction =
   | { type: 'plan'; id: string; date: string }
   | { type: 'posted'; id: string; url: string }
   | { type: 'views'; id: string; views: number }
+  | { type: 'chat'; id: string; text: string }
   | { type: 'make'; count: number }
   | { type: 'stats' }
   | { type: 'settings'; days?: number[]; time?: string; start?: string; enabled?: boolean };
@@ -51,7 +55,9 @@ export const liApi = {
   act: (a: LiAction) => call<{ ok: true; counts?: { reactions: number; comments: number } | null }>({ method: 'POST', body: JSON.stringify(a) }),
 };
 
-export const useLi = () => useQuery({ queryKey: ['li'], queryFn: liApi.state, refetchInterval: 30_000 });
+// every 10 s while Claude works on a chat message, else every 30 s
+export const useLi = () => useQuery({ queryKey: ['li'], queryFn: liApi.state,
+  refetchInterval: (q) => (q.state.data?.items.some((i) => i.chat_state === 'working') ? 10_000 : 30_000) });
 
 export function useLiAct(success?: string | ((a: LiAction) => string)) {
   const qc = useQueryClient();
@@ -72,6 +78,7 @@ export function useLiAct(success?: string | ((a: LiAction) => string)) {
         if (a.type === 'posted') { it.status = 'posted'; it.url = a.url; it.posted = new Date().toISOString(); }
         if (a.type === 'unpost') { it.status = 'approved'; delete it.url; delete it.posted; }
         if (a.type === 'views') it.views = a.views;
+        if (a.type === 'chat') { (it.chat ??= []).push({ role: 'you', text: a.text, at: new Date().toISOString() }); it.chat_state = 'working'; }
       }
       qc.setQueryData(['li'], next);
       return { prev };

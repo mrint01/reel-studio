@@ -1,5 +1,5 @@
-import { useState, type ReactNode } from 'react';
-import { Check, Clipboard, Download, FileText, Film, Image as ImageIcon, MessageSquare, Pencil, Type, X } from 'lucide-react';
+import { useRef, useState, type ReactNode } from 'react';
+import { Check, ChevronLeft, ChevronRight, Clipboard, Download, FileText, Film, Image as ImageIcon, Loader2, MessageSquare, Pencil, Send, Sparkles, Type, X } from 'lucide-react';
 import { Badge } from '../admin/ui';
 import { cn } from '../admin/cn';
 import { useToast } from '../admin/toast';
@@ -34,12 +34,42 @@ export function MediaPreview({ s, it, className }: { s: LiState; it: LiItem; cla
     // through /api/video: GitHub sends release files as downloads, which iPhone Safari won't play
     return <video src={`/api/video?li=${encodeURIComponent(it.files.video)}`} poster={cover} controls playsInline preload="metadata" className={cn('aspect-[4/5] w-full rounded-xl bg-black object-cover', className)} />;
   }
+  if (it.format === 'carousel' && it.files.slides?.length) return <Slides s={s} names={it.files.slides} className={className} />;
   return (
     <div className={cn('relative', className)}>
       <img src={cover} alt="" loading="lazy" className="aspect-[4/5] w-full rounded-xl object-cover" />
       {it.format === 'carousel' && (
         <span className="absolute bottom-2 end-2 rounded-full bg-black/70 px-2 py-0.5 text-[11px] font-semibold text-white">{it.slides ?? '?'} slides</span>
       )}
+    </div>
+  );
+}
+
+/** Every carousel slide, swipeable, with arrows and a counter. */
+function Slides({ s, names, className }: { s: LiState; names: string[]; className?: string }) {
+  const box = useRef<HTMLDivElement>(null);
+  const [at, setAt] = useState(0);
+  // arrows step from where the strip really is (swiping moves it too) and jump; a finger swipe stays smooth
+  const step = (dir: number) => {
+    const el = box.current;
+    if (!el) return;
+    const n = Math.max(0, Math.min(names.length - 1, Math.round(el.scrollLeft / Math.max(1, el.clientWidth)) + dir));
+    el.scrollTo({ left: n * el.clientWidth });
+    setAt(n);
+  };
+  const arrow = 'absolute top-1/2 flex h-8 w-8 -translate-y-1/2 cursor-pointer items-center justify-center rounded-full bg-black/60 text-white hover:bg-black/80 disabled:hidden';
+  return (
+    <div className={cn('relative', className)} role="group" aria-roledescription="carousel" aria-label={`${names.length} slides`}>
+      <div ref={box} onScroll={(e) => setAt(Math.round(e.currentTarget.scrollLeft / Math.max(1, e.currentTarget.clientWidth)))}
+        className="flex aspect-[4/5] w-full snap-x snap-mandatory overflow-x-auto rounded-xl [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+        {names.map((n, k) => (
+          <img key={n} src={fileUrl(s, n)} alt={`Slide ${k + 1} of ${names.length}`} loading={k < 2 ? 'eager' : 'lazy'}
+            className="h-full w-full shrink-0 snap-center object-cover" />
+        ))}
+      </div>
+      <button type="button" onClick={() => step(-1)} disabled={at === 0} aria-label="Previous slide" className={cn(arrow, 'start-2')}><ChevronLeft className="h-4 w-4" /></button>
+      <button type="button" onClick={() => step(1)} disabled={at >= names.length - 1} aria-label="Next slide" className={cn(arrow, 'end-2')}><ChevronRight className="h-4 w-4" /></button>
+      <span className="num absolute bottom-2 end-2 rounded-full bg-black/70 px-2 py-0.5 text-[11px] font-semibold text-white">{at + 1} / {names.length}</span>
     </div>
   );
 }
@@ -104,12 +134,68 @@ export function PostText({ it, editable = true }: { it: LiItem; editable?: boole
       </div>
       <div className="flex gap-3 text-xs">
         <button type="button" onClick={() => setOpen(!open)} className="cursor-pointer font-medium text-accent hover:underline">{open ? 'Show less' : 'Show all'}</button>
-        {editable && <button type="button" onClick={() => setEdit(true)} className="flex cursor-pointer items-center gap-1 font-medium text-ink-soft hover:text-accent"><Pencil className="h-3 w-3" />Edit text</button>}
+        {editable && <button type="button" onClick={() => { setText(it.text); setComment(it.comment); setEdit(true); }} className="flex cursor-pointer items-center gap-1 font-medium text-ink-soft hover:text-accent"><Pencil className="h-3 w-3" />Edit text</button>}
       </div>
       {it.comment && (
         <p className="rounded-lg bg-paper-alt p-2.5 text-xs text-ink-soft"><span className="font-semibold">First comment: </span><span className="whitespace-pre-line">{it.comment}</span></p>
       )}
     </div>
+  );
+}
+
+const IDEAS = ['Make it a video instead', 'Shorter, punchier hook', 'Make it a carousel', 'Fix the wording of the text'];
+
+/** A chat with Claude about this one post. Claude runs in a GitHub workflow on the Pro plan and changes the post,
+ *  renders the media again when needed, and answers here (about 2-4 minutes). */
+export function PostChat({ it }: { it: LiItem }) {
+  const act = useLiAct();
+  const chat = it.chat ?? [];
+  const working = it.chat_state === 'working';
+  const [open, setOpen] = useState(chat.length > 0);
+  const [text, setText] = useState('');
+  const send = (msg: string) => {
+    const t = msg.trim();
+    if (!t || working) return;
+    act.mutate({ type: 'chat', id: it.id, text: t }, { onSuccess: () => setText('') });
+  };
+  if (!open) {
+    return (
+      <button type="button" onClick={() => setOpen(true)} className="flex w-fit cursor-pointer items-center gap-1.5 text-xs font-medium text-accent hover:underline">
+        <Sparkles className="h-3.5 w-3.5" />Ask Claude to change this post
+      </button>
+    );
+  }
+  return (
+    <section aria-label="Chat with Claude about this post" className="flex flex-col gap-2 rounded-lg border border-paper-line bg-paper-alt/50 p-3">
+      <div className="flex items-center justify-between">
+        <p className="flex items-center gap-1.5 text-xs font-semibold"><Sparkles className="h-3.5 w-3.5 text-accent" />Claude</p>
+        {!chat.length && <button type="button" onClick={() => setOpen(false)} aria-label="Close" className="cursor-pointer text-ink-mute hover:text-ink"><X className="h-3.5 w-3.5" /></button>}
+      </div>
+      {chat.length > 0 && (
+        <ol className="flex max-h-64 flex-col gap-1.5 overflow-y-auto">
+          {chat.map((m, k) => (
+            <li key={k} className={cn('max-w-[85%] whitespace-pre-line rounded-lg px-2.5 py-1.5 text-xs leading-relaxed',
+              m.role === 'you' ? 'self-end bg-accent text-white' : 'self-start border border-paper-line bg-paper')}>{m.text}</li>
+          ))}
+        </ol>
+      )}
+      {working && <p role="status" className="flex items-center gap-1.5 text-xs text-ink-soft"><Loader2 className="h-3.5 w-3.5 animate-spin" />Claude is working on it. A new video or carousel takes 2-4 minutes.</p>}
+      {!chat.length && (
+        <div className="flex flex-wrap gap-1.5">
+          {IDEAS.map((x) => <button key={x} type="button" onClick={() => setText(x)} className="cursor-pointer rounded-full border border-paper-line bg-paper px-2.5 py-1 text-[11px] text-ink-soft hover:border-accent hover:text-accent">{x}</button>)}
+        </div>
+      )}
+      <form onSubmit={(e) => { e.preventDefault(); send(text); }} className="flex items-end gap-2">
+        <textarea value={text} onChange={(e) => setText(e.target.value)} rows={2} maxLength={1000} disabled={working}
+          onKeyDown={(e) => { if (e.key === 'Enter' && (e.metaKey || e.ctrlKey)) { e.preventDefault(); send(text); } }}
+          placeholder="e.g. make this a video, change slide 3, shorter text" aria-label="Message to Claude"
+          className="min-h-[2.5rem] flex-1 resize-y rounded-lg border border-paper-line bg-paper p-2 text-sm focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/30 disabled:opacity-60" />
+        <button type="submit" disabled={working || act.isPending || !text.trim()} aria-label="Send to Claude"
+          className="flex h-10 w-10 shrink-0 cursor-pointer items-center justify-center rounded-lg bg-accent text-white hover:bg-accent-dark disabled:cursor-default disabled:opacity-50">
+          {act.isPending ? <Loader2 className="h-4 w-4 animate-spin" /> : <Send className="h-4 w-4" />}
+        </button>
+      </form>
+    </section>
   );
 }
 
@@ -125,6 +211,7 @@ export function PostCard({ s, it, actions, tools = true, editable = true }: { s:
         </div>
         {it.review && it.status === 'rejected' && <p className="rounded-lg bg-danger-light p-2 text-xs text-danger">{it.review}</p>}
         <PostText it={it} editable={editable} />
+        {editable && <PostChat it={it} />}
         {tools && <PostTools s={s} it={it} />}
         {actions && <div className="mt-auto flex flex-wrap gap-2 border-t border-paper-line pt-3">{actions}</div>}
       </div>

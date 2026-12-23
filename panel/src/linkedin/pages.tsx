@@ -1,4 +1,5 @@
 import { useMemo, useState, type FormEvent } from 'react';
+import { useNavigate } from 'react-router-dom';
 import { Activity, CalendarDays, CheckCircle2, ExternalLink, Heart, Inbox, Link2, Loader2, MessageCircle, RefreshCw, Send, Sparkles, Trophy, Undo2, Wand2, XCircle, Eye } from 'lucide-react';
 import { Badge, Empty, FilterTabs, INPUT, KpiCard, PageHeader, Panel, Skeleton, ago, int } from '../admin/ui';
 import { cn } from '../admin/cn';
@@ -33,6 +34,7 @@ function LinkForm({ it, done }: { it: LiItem; done?: () => void }) {
 // ---------- Today ----------
 export function TodayPage() {
   const { data: s } = useLi();
+  const nav = useNavigate();
   const act = useLiAct('Making posts on GitHub: they show up in Review in a few minutes');
   const copy = useCopy();
   if (!s) return <Loading />;
@@ -89,10 +91,10 @@ export function TodayPage() {
       )}
 
       <div className="grid grid-cols-2 gap-3 lg:grid-cols-4">
-        <KpiCard icon={Send} label="Posts published" value={done.length} />
-        <KpiCard icon={Heart} label="Reactions" value={reactions} tone="red" delay={0.05} />
-        <KpiCard icon={MessageCircle} label="Comments" value={comments} tone="blue" delay={0.1} />
-        <KpiCard icon={CalendarDays} label="Planned" value={plan.length} tone="violet" delay={0.15} footer={pending ? `${pending} waiting in Review` : undefined} />
+        <KpiCard icon={Send} label="Posts published" value={done.length} onClick={() => nav('/posted')} />
+        <KpiCard icon={Heart} label="Reactions" value={reactions} tone="red" delay={0.05} onClick={() => nav('/analytics')} />
+        <KpiCard icon={MessageCircle} label="Comments" value={comments} tone="blue" delay={0.1} onClick={() => nav('/analytics')} />
+        <KpiCard icon={CalendarDays} label="Planned" value={plan.length} tone="violet" delay={0.15} footer={pending ? `${pending} waiting in Review` : undefined} onClick={() => nav('/plan')} />
       </div>
       {best && score(best) > 0 && (
         <Panel title={<span className="flex items-center gap-2"><Trophy className="h-4 w-4 text-amber-500" />Best post so far</span>}>

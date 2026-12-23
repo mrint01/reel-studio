@@ -2,7 +2,8 @@ import { REPO, fail, gh, guard, readBody, readJson, send, updateJson } from './_
 
 // The LinkedIn page (Hatem's own profile). Posts are made by pages/linkedin/make_linkedin.py and posted by hand:
 // GET  /api/linkedin            -> queue items, settings, latest runs
-// POST /api/linkedin {type,...} -> approve, reject, requeue, edit, plan, posted, unpost, views, refresh, make, stats, settings
+// POST /api/linkedin {type,...} -> approve, reject, requeue, edit, plan, posted, unpost, views, refresh, chat, make, stats, settings
+// chat: saves his message on the post and starts linkedin-chat.yml, where Claude (his Pro plan) changes the post
 const QUEUE = 'pages/linkedin/state/queue.json';
 const CONFIG = 'pages/linkedin/state/config.json';
 const RELEASE = 'linkedin-media';
@@ -151,6 +152,17 @@ export default async function handler(req, res) {
           it.views = Math.round(v); it.views_at = stamp;
           break;
         }
+        case 'chat': {
+          const text = String(b.text || '').trim();
+          if (!text) stop('Write what Claude should do.');
+          if (text.length > 1000) stop('Keep the message under 1000 characters.');
+          const last = it.chat?.at(-1);
+          const busy = it.chat_state === 'working' && last && Date.now() - Date.parse(last.at) < 25 * 60_000; // after 25 min it counts as stuck
+          if (busy) stop('Claude is still working on your last message.');
+          (it.chat ??= []).push({ role: 'you', text, at: stamp });
+          it.chat_state = 'working';
+          break;
+        }
         case 'refresh':
           if (counts) { it.reactions = counts.reactions; it.comments = counts.comments; (it.stats ??= []).push({ at: stamp, ...counts }); }
           else stop('LinkedIn did not show the numbers right now. The daily check tries again.');
@@ -163,6 +175,18 @@ export default async function handler(req, res) {
     } catch (e) {
       if (e instanceof Stop) return send(res, 400, { error: e.message });
       throw e;
+    }
+    if (b.type === 'chat') {
+      try {
+        await dispatch('linkedin-chat.yml', { id: b.id });
+      } catch (e) {
+        await updateJson(QUEUE, (q) => {
+          const it = q.items.find((i) => i.id === b.id);
+          if (it) { it.chat_state = 'failed'; (it.chat ??= []).push({ role: 'claude', text: 'The workflow could not be started. Try again in a minute.', at: new Date().toISOString() }); }
+          return q;
+        }, `LinkedIn: chat failed ${b.id}`, { items: [] });
+        throw e;
+      }
     }
     return send(res, 200, { ok: true, counts: counts ?? null });
   } catch (e) {

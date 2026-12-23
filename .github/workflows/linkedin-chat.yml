@@ -1,0 +1,95 @@
+name: Post chat (LinkedIn)
+
+# Started by the panel when Hatem sends a chat message on a LinkedIn post ("make it a video", "shorter hook" ...).
+# Claude Code runs on his Pro plan (CLAUDE_CODE_OAUTH_TOKEN from `claude setup-token`, not the paid API) with no tools:
+# it only answers with the new post as JSON. make_linkedin.py checks it, renders the media again when needed,
+# uploads the files and writes the reply into the post's chat.
+on:
+  workflow_dispatch:
+    inputs:
+      id:
+        description: "The queue item (e.g. 20261223-195732-linkedin)"
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: queue-state-linkedin
+  cancel-in-progress: false
+
+jobs:
+  chat:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Check the item id
+        env:
+          ID: ${{ inputs.id }}
+        run: echo "$ID" | grep -Eq '^[0-9]{8}-[0-9]{6}-linkedin$'
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install Claude Code, ffmpeg and the renderer
+        run: |
+          npm install -g --silent @anthropic-ai/claude-code
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          pip install -q pillow
+          cd pages/linkedin/render && npm install --no-audit --no-fund --silent && npx playwright install --with-deps chromium
+      - name: Do what the message asks
+        env:
+          ID: ${{ inputs.id }}
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+        run: |
+          if [ -z "$CLAUDE_CODE_OAUTH_TOKEN" ]; then
+            python3 - <<'PY'
+          import json, os, datetime
+          Q = "pages/linkedin/state/queue.json"
+          q = json.load(open(Q))
+          it = next(i for i in q["items"] if i["id"] == os.environ["ID"])
+          it.setdefault("chat", []).append({"role": "claude", "at": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"),
+              "text": "I can't run yet: the CLAUDE_CODE_OAUTH_TOKEN secret is missing. Run `claude setup-token` on your PC and add it to the repo's secrets."})
+          it["chat_state"] = "failed"
+          open(Q, "w").write(json.dumps(q, indent=2, ensure_ascii=False) + "\n")
+          PY
+          else
+            python3 pages/linkedin/make_linkedin.py chat "$ID"
+          fi
+      - name: Save the post and the queue
+        env:
+          ID: ${{ inputs.id }}
+        run: |
+          Q=pages/linkedin/state/queue.json
+          B=pages/linkedin/posts.json
+          git config user.name "reel-studio-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          cp "$Q" /tmp/mine.json
+          cp "$B" /tmp/bank.json
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            cp /tmp/bank.json "$B"
+            python3 - <<'PY'
+          import json, os
+          Q = "pages/linkedin/state/queue.json"
+          mine = next(i for i in json.load(open("/tmp/mine.json"))["items"] if i["id"] == os.environ["ID"])
+          cur = json.load(open(Q))
+          it = next((i for i in cur["items"] if i["id"] == mine["id"]), None)
+          if it is not None:
+              # this item's content and chat from the run; status, plan and stats stay as the panel has them now
+              keep = {k: it[k] for k in ("status", "planned", "reviewed", "review", "posted", "url", "reactions", "comments", "views", "stats") if k in it}
+              msgs = mine.get("chat", [])
+              newer = [m for m in it.get("chat", []) if m not in msgs]  # messages he sent while this ran
+              it.clear(); it.update({**mine, **keep, "chat": msgs + newer})
+          open(Q, "w").write(json.dumps(cur, indent=2, ensure_ascii=False) + "\n")
+          PY
+            git add "$Q" "$B"
+            git diff --cached --quiet && exit 0
+            git commit -qm "LinkedIn: chat on $ID"
+            git push && exit 0
+            sleep 5
+          done
+          exit 1
