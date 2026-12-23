@@ -31,7 +31,8 @@ export function MediaPreview({ s, it, className }: { s: LiState; it: LiItem; cla
     return <div className={cn('flex aspect-[4/5] items-center justify-center rounded-xl bg-paper-alt text-ink-mute', className)}><Type className="h-8 w-8" /></div>;
   }
   if (it.format === 'video' && it.files.video) {
-    return <video src={fileUrl(s, it.files.video)} poster={cover} controls playsInline preload="none" className={cn('aspect-[4/5] w-full rounded-xl bg-black object-cover', className)} />;
+    // through /api/video: GitHub sends release files as downloads, which iPhone Safari won't play
+    return <video src={`/api/video?li=${encodeURIComponent(it.files.video)}`} poster={cover} controls playsInline preload="metadata" className={cn('aspect-[4/5] w-full rounded-xl bg-black object-cover', className)} />;
   }
   return (
     <div className={cn('relative', className)}>

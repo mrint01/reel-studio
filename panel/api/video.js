@@ -48,15 +48,21 @@ async function load(name, ASSETS) {
   return buf;
 }
 
+// LinkedIn videos (~2 MB, 4:5) from the 'linkedin-media' release: ?li=20261223-195732-linkedin.mp4
+const LI_NAME = /^\d{8}-\d{6}-linkedin\.mp4$/;
+const LI_ASSETS = `https://github.com/${REPO}/releases/download/linkedin-media/`;
+
 export default async function handler(req, res) {
   if (!guard(req, res)) return;
   const url = new URL(req.url, 'http://x');
   const id = url.searchParams.get('id') || '';
+  const li = url.searchParams.get('li');
   const full = url.searchParams.get('full') === '1';
-  if (WEEKLY_ID.test(id)) return weekly(req, res, id);
-  if (!ID.test(id)) return send(res, 400, { error: 'bad id' });
-  const ASSETS = assetsOf(id.endsWith('-yourturn') ? PAGES.yourturn : PAGES.tilawah);
-  const name = full ? `${id}.mp4` : `${id}-preview.mp4`;
+  if (li !== null && !LI_NAME.test(li)) return send(res, 400, { error: 'bad file' });
+  if (li === null && WEEKLY_ID.test(id)) return weekly(req, res, id);
+  if (li === null && !ID.test(id)) return send(res, 400, { error: 'bad id' });
+  const ASSETS = li !== null ? LI_ASSETS : assetsOf(id.endsWith('-yourturn') ? PAGES.yourturn : PAGES.tilawah);
+  const name = li !== null ? li : full ? `${id}.mp4` : `${id}-preview.mp4`;
   const m = /^bytes=(\d*)-(\d*)$/.exec(req.headers.range || '');
 
   // A plain request for the full file would be too big for one response: send the browser to GitHub.
@@ -67,7 +73,7 @@ export default async function handler(req, res) {
   }
 
   const buf = await load(name, ASSETS);
-  if (!buf) return send(res, 404, { error: full ? 'This video was already removed (posted).' : 'No preview for this reel yet.' });
+  if (!buf) return send(res, 404, { error: li !== null ? 'This LinkedIn video is not in the release.' : full ? 'This video was already removed (posted).' : 'No preview for this reel yet.' });
 
   const size = buf.length;
   res.setHeader('content-type', 'video/mp4');
