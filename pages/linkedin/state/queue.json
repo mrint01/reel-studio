@@ -106,7 +106,7 @@
         "video": "20261223-195837-linkedin.mp4"
       },
       "duration": 25.2,
-      "size_mb": 2.0,
+      "size_mb": 2,
       "checks": {
         "size_1080x1350": true,
         "h264": true,
@@ -234,9 +234,11 @@
         "no_links_in_text": true,
         "has_comment": true
       },
-      "status": "pending",
+      "status": "approved",
       "review": null,
-      "created": "2026-12-23T19:01:01+00:00"
+      "created": "2026-12-23T19:01:01+00:00",
+      "reviewed": "2026-12-23T20:52:12+00:00",
+      "planned": "2027-01-05"
     },
     {
       "id": "20261223-200102-linkedin",
