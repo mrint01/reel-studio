@@ -74,9 +74,14 @@
           "role": "you",
           "text": "Quick check: which slide do you think is the strongest one? Don't change anything.",
           "at": "2026-12-23T22:32:29+00:00"
+        },
+        {
+          "role": "claude",
+          "text": "I'd pick the Question 3 slide (\"What if the model is wrong?\"): it pairs a clear design principle with a concrete example from your pipeline, keeping an email address only if it's really written in the ad. I didn't change anything.",
+          "at": "2026-12-23T22:33:17+00:00"
         }
       ],
-      "chat_state": "working"
+      "chat_state": "done"
     },
     {
       "id": "20261223-195827-linkedin",
