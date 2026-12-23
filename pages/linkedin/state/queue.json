@@ -68,7 +68,15 @@
       },
       "status": "pending",
       "review": null,
-      "created": "2026-12-23T18:58:26+00:00"
+      "created": "2026-12-23T18:58:26+00:00",
+      "chat": [
+        {
+          "role": "you",
+          "text": "Quick check: which slide do you think is the strongest one? Don't change anything.",
+          "at": "2026-12-23T22:32:29+00:00"
+        }
+      ],
+      "chat_state": "working"
     },
     {
       "id": "20261223-195827-linkedin",
