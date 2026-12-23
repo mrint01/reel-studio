@@ -111,7 +111,8 @@ export function ReviewPage() {
   const { data: s } = useLi();
   const act = useLiAct((a) => (a.type === 'approve' ? 'Approved: it got the next free posting day' : a.type === 'reject' ? 'Rejected' : 'Done'));
   if (!s) return <Loading />;
-  const items = s.items.filter((i) => i.status === 'pending');
+  // in the order of the bank (li-001, li-002 ...): approving gives the next free day, so the order of the series stays
+  const items = s.items.filter((i) => i.status === 'pending').sort((a, b) => a.post.localeCompare(b.post, 'en', { numeric: true }));
   const rejected = s.items.filter((i) => i.status === 'rejected').slice(-5).reverse();
   return (
     <div className="flex flex-col gap-4">
