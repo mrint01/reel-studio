@@ -9558,10 +9558,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: renders cleanly, checks all true, no overlap",
       "created": "2026-12-21T08:35:21+00:00",
-      "reviewed": "2026-12-21T12:33:39+00:00"
+      "reviewed": "2026-12-21T12:33:39+00:00",
+      "posted": "2026-12-23T05:02:31+00:00",
+      "ig_media_id": "18396109483229637",
+      "permalink": "https://www.instagram.com/reel/DhR1FZ8SAS1/"
     },
     {
       "id": "20261221-083858-asma",
@@ -11775,6 +11778,18 @@
       "reason": null,
       "posted": "2026-12-22T23:06:10+00:00",
       "late_min": 6
+    },
+    "2026-12-23 06:00": {
+      "kind": "dua",
+      "status": "posted",
+      "id": "20261221-083513-dua",
+      "title": "Morning adhkar · O Allah, I ask You for knowledge which is…",
+      "tries": 1,
+      "started": "2026-12-23T05:00:30+00:00",
+      "at": "2026-12-23T06:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-23T05:02:31+00:00",
+      "late_min": 2
     }
   },
   "last_auto": "2026-12-23"
