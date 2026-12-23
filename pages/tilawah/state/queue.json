@@ -3445,10 +3445,13 @@
       },
       "cover": true,
       "reciter": "Mishary Alafasy",
-      "status": "approved",
+      "status": "posted",
       "review": "approved by owner",
       "created": "2026-11-27T15:26:23+00:00",
-      "reviewed": "2026-11-27T18:38:47+00:00"
+      "reviewed": "2026-11-27T18:38:47+00:00",
+      "posted": "2026-12-23T14:07:02+00:00",
+      "ig_media_id": "18135537067862331",
+      "permalink": "https://www.instagram.com/reel/DhSzDf6Mgig/"
     },
     {
       "id": "20261127-152557-story",
@@ -11805,6 +11808,18 @@
       "reason": null,
       "posted": "2026-12-23T11:03:53+00:00",
       "late_min": 3
+    },
+    "2026-12-23 15:00": {
+      "kind": "story",
+      "status": "posted",
+      "id": "20261127-152604-story",
+      "title": "Stories of the Prophets 6/25 · Ibrahim · Part 2 of 5 · The idols",
+      "tries": 1,
+      "started": "2026-12-23T14:00:53+00:00",
+      "at": "2026-12-23T15:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-23T14:07:02+00:00",
+      "late_min": 7
     }
   },
   "last_auto": "2026-12-23"
