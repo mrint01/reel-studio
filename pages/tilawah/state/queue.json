@@ -9812,10 +9812,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: quiz layout, answer boxes and timer render correctly",
       "created": "2026-12-22T02:51:44+00:00",
-      "reviewed": "2026-12-22T03:33:49+00:00"
+      "reviewed": "2026-12-22T03:33:49+00:00",
+      "posted": "2026-12-24T20:04:40+00:00",
+      "ig_media_id": "17922779511500965",
+      "permalink": "https://www.instagram.com/reel/DhWBEt1vF3F/"
     },
     {
       "id": "20261223-024723-ayah",
@@ -12063,6 +12066,18 @@
       "reason": null,
       "posted": "2026-12-24T17:03:13+00:00",
       "late_min": 3
+    },
+    "2026-12-24 21:00": {
+      "kind": "quiz",
+      "status": "posted",
+      "id": "20261222-025131-quiz",
+      "title": "Guess the surah · easy · Al-Inshiqaq, 'Abasa, Al-Ikhlas, Al-'Alaq, At-Takathur",
+      "tries": 1,
+      "started": "2026-12-24T20:00:45+00:00",
+      "at": "2026-12-24T21:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-24T20:04:40+00:00",
+      "late_min": 4
     }
   },
   "last_auto": "2026-12-24"
