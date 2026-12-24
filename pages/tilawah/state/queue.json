@@ -10148,23 +10148,6 @@
       "posted": "2026-11-25T12:00:29+00:00",
       "late_min": 60
     },
-    "2026-11-24 18:00": {
-      "kind": "tasbih",
-      "status": "resolved",
-      "reason": "Test row (added to preview this page): GitHub never started the posting run",
-      "at": "2026-11-24T18:00:00+01:00",
-      "test": true,
-      "resolved": "2026-11-25T13:13:53.264Z"
-    },
-    "2026-11-24 21:00": {
-      "kind": "quiz",
-      "status": "resolved",
-      "reason": "Test row (added to preview this page): Instagram could not process the video",
-      "tries": 2,
-      "at": "2026-11-24T21:00:00+01:00",
-      "test": true,
-      "resolved": "2026-11-25T13:16:27.689Z"
-    },
     "2026-11-25 18:00": {
       "kind": "tasbih",
       "status": "resolved",
