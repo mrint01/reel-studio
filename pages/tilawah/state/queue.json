@@ -9708,10 +9708,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: Arabic/English clean, sunset/mountain/cloud nature background, refs match",
       "created": "2026-12-22T02:49:10+00:00",
-      "reviewed": "2026-12-22T03:33:48+00:00"
+      "reviewed": "2026-12-22T03:33:48+00:00",
+      "posted": "2026-12-24T23:04:20+00:00",
+      "ig_media_id": "18135198581490117",
+      "permalink": "https://www.instagram.com/reel/DhWVkd6pDw6/"
     },
     {
       "id": "20261222-024919-asma",
@@ -12060,6 +12063,18 @@
       "at": "2026-12-24T21:00:00+01:00",
       "reason": null,
       "posted": "2026-12-24T20:04:40+00:00",
+      "late_min": 4
+    },
+    "2026-12-25 00:00": {
+      "kind": "ayah",
+      "status": "posted",
+      "id": "20261222-024854-ayah",
+      "title": "Surah An-Naba 78:1-19 · Maher Al-Muaiqly",
+      "tries": 1,
+      "started": "2026-12-24T23:00:28+00:00",
+      "at": "2026-12-25T00:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-24T23:04:20+00:00",
       "late_min": 4
     }
   },
