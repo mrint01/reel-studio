@@ -9758,10 +9758,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: countdown 30 to 1 decreasing, Kaaba and ﷺ render fine",
       "created": "2026-12-22T02:50:22+00:00",
-      "reviewed": "2026-12-22T03:33:49+00:00"
+      "reviewed": "2026-12-22T03:33:49+00:00",
+      "posted": "2026-12-24T17:03:13+00:00",
+      "ig_media_id": "18201436081397327",
+      "permalink": "https://www.instagram.com/reel/DhVsSajhZoH/"
     },
     {
       "id": "20261222-025131-quiz",
@@ -12048,6 +12051,18 @@
       "reason": null,
       "posted": "2026-12-24T11:02:32+00:00",
       "late_min": 2
+    },
+    "2026-12-24 18:00": {
+      "kind": "tasbih",
+      "status": "posted",
+      "id": "20261222-025011-tasbih",
+      "title": "33× Salawat upon the Prophet ﷺ",
+      "tries": 1,
+      "started": "2026-12-24T17:00:29+00:00",
+      "at": "2026-12-24T18:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-24T17:03:13+00:00",
+      "late_min": 3
     }
   },
   "last_auto": "2026-12-24"
