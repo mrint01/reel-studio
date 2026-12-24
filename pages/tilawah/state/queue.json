@@ -10012,9 +10012,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-24T02:57:28+00:00"
+      "status": "approved",
+      "review": "Claude routine: arch, Arabic and English render cleanly, text inside arch",
+      "created": "2026-12-24T02:57:28+00:00",
+      "reviewed": "2026-12-24T03:33:49+00:00"
     },
     {
       "id": "20261224-025741-asma",
@@ -10035,9 +10036,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-24T02:57:47+00:00"
+      "status": "approved",
+      "review": "Claude routine: dark green design, name 32/99, dots correct, Arabic joined",
+      "created": "2026-12-24T02:57:47+00:00",
+      "reviewed": "2026-12-24T03:33:49+00:00"
     },
     {
       "id": "20261224-025832-tasbih",
@@ -10057,9 +10059,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-24T02:58:42+00:00"
+      "status": "approved",
+      "review": "Claude routine: countdown 30 to 1 decreases, Kaaba and beads fine",
+      "created": "2026-12-24T02:58:42+00:00",
+      "reviewed": "2026-12-24T03:33:50+00:00"
     },
     {
       "id": "20261224-030103-quiz",
@@ -10107,9 +10110,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-24T03:01:19+00:00"
+      "status": "approved",
+      "review": "Claude routine: dots, level, timer and A-D boxes render correctly",
+      "created": "2026-12-24T03:01:19+00:00",
+      "reviewed": "2026-12-24T03:33:50+00:00"
     }
   ],
   "slots": {
