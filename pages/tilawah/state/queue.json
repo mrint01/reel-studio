@@ -9961,6 +9961,155 @@
       "review": "Claude routine: rendering clean, checks pass, all frames fine",
       "created": "2026-12-23T02:50:15+00:00",
       "reviewed": "2026-12-23T03:33:43+00:00"
+    },
+    {
+      "id": "20261224-025601-ayah",
+      "kind": "ayah",
+      "caption": "And when My servants ask you, [O Muḥammad], concerning Me - indeed I am near.\n\nSurah Al-Baqarah (The Cow) · 2:186-187\nRecited by Maher Al-Muaiqly\n\nListen till the end and share it with someone who needs it today 🤍\n\n#quran #quranrecitation #islam #albaqarah #almuaiqly",
+      "duration": 73.0,
+      "passage": [
+        2,
+        186
+      ],
+      "ref": "2:186-187",
+      "whole_surah": false,
+      "surah": "Al-Baqarah",
+      "reciter": "Maher Al-Muaiqly",
+      "title": "Surah Al-Baqarah 2:186-187 · Maher Al-Muaiqly",
+      "background": "forest sunlight",
+      "cover": true,
+      "size_mb": 115.1,
+      "mean_volume_db": -16.9,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_60_90s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": false
+      },
+      "status": "rejected",
+      "review": "failed automatic checks",
+      "created": "2026-12-24T02:56:28+00:00"
+    },
+    {
+      "id": "20261224-025717-dua",
+      "kind": "dua",
+      "caption": "Start your morning with this dhikr 🤍\n\nO Allah, I have reached the morning and call on You, the bearers of Your throne, Your angels and all of Your creation to witness that You are Allah, none has the right to be worshipped except You, alone, without partner, and that Muhammad is Your servant and Messenger.\n\nSay it 4 times.\n\nHisn al-Muslim\n\nSave it and send it to someone you love 🤍\n\n#morningadhkar #adhkar #dua #dhikr #islam",
+      "duration": 54.0,
+      "category": "morning",
+      "dua_id": 80,
+      "source": "Hisn al-Muslim",
+      "title": "Morning adhkar · O Allah, I have reached the morning and call…",
+      "cover": true,
+      "size_mb": 3.1,
+      "mean_volume_db": -22.8,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_10_60s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-24T02:57:28+00:00"
+    },
+    {
+      "id": "20261224-025741-asma",
+      "kind": "asma",
+      "caption": "الْحَلِيمُ · Al Haleem\nThe Forebearing\n\nName 32 of 99. Follow so you don't miss the next one 🤍\n\n\"Kind speech and forgiveness are better than charity followed by injury. And Allāh is Free of need and Forbearing.\" (Al-Baqarah 2:263)\n\nThe Prophet ﷺ said: Allah has ninety-nine names; whoever learns them will enter Paradise (Bukhari & Muslim).\n\n#asmaulhusna #99namesofallah #allah #islam #quran",
+      "duration": 18.8,
+      "number": 32,
+      "reciter": "Yasser Al-Dosari",
+      "title": "Name 32 of 99 · Al Haleem · The Forebearing",
+      "cover": true,
+      "size_mb": 1.3,
+      "mean_volume_db": -15.7,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_8_75s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-24T02:57:47+00:00"
+    },
+    {
+      "id": "20261224-025832-tasbih",
+      "kind": "tasbih",
+      "caption": "33 SubhanAllah after every salah. Count down with the beads 🤍\n\n33× SubhanAllah. Count along with the beads and send it to someone you love.\n\nComment \"الحمد لله\" when you finish 🤍\n\n#tasbih #dhikr #subhanallah #aftersalah #islam",
+      "duration": 60.0,
+      "set": "subhanallah",
+      "title": "33× SubhanAllah",
+      "cover": true,
+      "size_mb": 4.8,
+      "mean_volume_db": -40.6,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_60s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-24T02:58:42+00:00"
+    },
+    {
+      "id": "20261224-030103-quiz",
+      "kind": "quiz",
+      "caption": "Guess the surah 🤍 5 questions, level: medium.\n\nListen to the ayah and pick before the timer ends. How many did you get? Comment your score!\n\nAnswers: 1) Al-Insan · 2) Al-Muzzammil · 3) Nuh · 4) Ar-Rahman · 5) Al-Waqi'ah\n\nFollow for a new quiz every night.\n\n#quranquiz #guessthesurah #quran #islamicquiz #islam",
+      "duration": 109.1,
+      "level": "medium",
+      "questions": [
+        [
+          76,
+          16,
+          17
+        ],
+        [
+          73,
+          12,
+          13
+        ],
+        [
+          71,
+          15,
+          16
+        ],
+        [
+          55,
+          66,
+          67
+        ],
+        [
+          56,
+          28,
+          29
+        ]
+      ],
+      "reciter": "Mishary Alafasy",
+      "title": "Guess the surah · medium · Al-Insan, Al-Muzzammil, Nuh, Ar-Rahman, Al-Waqi'ah",
+      "cover": true,
+      "size_mb": 3.7,
+      "mean_volume_db": -22.5,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_50_150s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-24T03:01:19+00:00"
     }
   ],
   "slots": {
@@ -11867,5 +12016,5 @@
       "late_min": 4
     }
   },
-  "last_auto": "2026-12-23"
+  "last_auto": "2026-12-24"
 }
