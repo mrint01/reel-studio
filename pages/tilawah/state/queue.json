@@ -10129,6 +10129,185 @@
       "review": "Claude routine: dots, level, timer and A-D boxes render correctly",
       "created": "2026-12-24T03:01:19+00:00",
       "reviewed": "2026-12-24T03:33:50+00:00"
+    },
+    {
+      "id": "20261225-024826-ayah",
+      "kind": "ayah",
+      "caption": "Allāh is the Light of the heavens and the earth.\n\nSurah An-Nur (The Light) · 24:35-36\nRecited by Ahmed Al-Ajamy\n\nListen till the end and share it with someone who needs it today 🤍\n\n#quran #quranrecitation #islam #annur #alajamy",
+      "duration": 84.2,
+      "passage": [
+        24,
+        35
+      ],
+      "ref": "24:35-36",
+      "whole_surah": false,
+      "surah": "An-Nur",
+      "reciter": "Ahmed Al-Ajamy",
+      "title": "Surah An-Nur 24:35-36 · Ahmed Al-Ajamy",
+      "background": "misty forest",
+      "cover": true,
+      "size_mb": 38.8,
+      "mean_volume_db": -16.3,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_60_90s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-25T02:48:53+00:00"
+    },
+    {
+      "id": "20261225-025317-ayah",
+      "kind": "ayah",
+      "caption": "The Most Merciful.\n\nSurah Ar-Rahman (The Beneficent) · 55:1-18\nRecited by Maher Al-Muaiqly\n\nListen till the end and share it with someone who needs it today 🤍\n\n#quran #quranrecitation #islam #arrahman #almuaiqly",
+      "duration": 73.9,
+      "passage": [
+        55,
+        1
+      ],
+      "ref": "55:1-18",
+      "whole_surah": false,
+      "surah": "Ar-Rahman",
+      "reciter": "Maher Al-Muaiqly",
+      "title": "Surah Ar-Rahman 55:1-18 · Maher Al-Muaiqly",
+      "background": "rain leaves",
+      "cover": true,
+      "size_mb": 27.0,
+      "mean_volume_db": -19.3,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_60_90s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-25T02:53:34+00:00"
+    },
+    {
+      "id": "20261225-025352-dua",
+      "kind": "dua",
+      "caption": "Say this after your salah 🤍\n\nO Allah, I have indeed oppressed my soul excessively and none can forgive sin except You, so forgive me a forgiveness from Yourself and have mercy upon me. Surely, You are The Most-Forgiving, The Most-Merciful.\n\nHisn al-Muslim\n\nSave it and send it to someone you love 🤍\n\n#afterSalah #dua #adhkar #salah #islam",
+      "duration": 19.8,
+      "category": "after_salah",
+      "dua_id": 57,
+      "source": "Hisn al-Muslim",
+      "title": "Dua after salah · O Allah, I have indeed oppressed my soul…",
+      "cover": true,
+      "size_mb": 1.4,
+      "mean_volume_db": -22.4,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_10_60s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-25T02:54:00+00:00"
+    },
+    {
+      "id": "20261225-025410-asma",
+      "kind": "asma",
+      "caption": "الْعَظِيمُ · Al 'Azeem\nThe Maginificent\n\nName 33 of 99. Follow so you don't miss the next one 🤍\n\n\"So exalt the name of your Lord, the Most Great.\" (Al-Waqi'ah 56:96)\n\nThe Prophet ﷺ said: Allah has ninety-nine names; whoever learns them will enter Paradise (Bukhari & Muslim).\n\n#asmaulhusna #99namesofallah #allah #islam #quran",
+      "duration": 11.8,
+      "number": 33,
+      "reciter": "Mishary Alafasy",
+      "title": "Name 33 of 99 · Al 'Azeem · The Maginificent",
+      "cover": true,
+      "size_mb": 0.8,
+      "mean_volume_db": -26.3,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_8_75s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-25T02:54:15+00:00"
+    },
+    {
+      "id": "20261225-025503-tasbih",
+      "kind": "tasbih",
+      "caption": "33 Allahu Akbar after your salah. One minute with your Lord 🤍\n\n33× Allahu Akbar. Count along with the beads and send it to someone you love.\n\nComment \"الحمد لله\" when you finish 🤍\n\n#allahuakbar #dhikr #tasbih #aftersalah #islam",
+      "duration": 60.0,
+      "set": "allahuakbar",
+      "title": "33× Allahu Akbar",
+      "cover": true,
+      "size_mb": 4.8,
+      "mean_volume_db": -40.6,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_60s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-25T02:55:13+00:00"
+    },
+    {
+      "id": "20261225-025621-quiz",
+      "kind": "quiz",
+      "caption": "Guess the surah 🤍 5 questions, level: hard.\n\nListen to the ayah and pick before the timer ends. How many did you get? Comment your score!\n\nAnswers: 1) Al-Buruj · 2) Ad-Duhaa · 3) Al-Ikhlas · 4) Al-Ghashiyah · 5) Quraysh\n\nFollow for a new quiz every night.\n\n#quranquiz #guessthesurah #quran #islamicquiz #islam",
+      "duration": 94.9,
+      "level": "hard",
+      "questions": [
+        [
+          85,
+          15,
+          16
+        ],
+        [
+          93,
+          4,
+          5
+        ],
+        [
+          112,
+          1,
+          3
+        ],
+        [
+          88,
+          19,
+          21
+        ],
+        [
+          106,
+          2,
+          3
+        ]
+      ],
+      "reciter": "Mishary Alafasy",
+      "title": "Guess the surah · hard · Al-Buruj, Ad-Duhaa, Al-Ikhlas, Al-Ghashiyah, Quraysh",
+      "cover": true,
+      "size_mb": 3.2,
+      "mean_volume_db": -22.7,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_50_150s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-25T02:56:39+00:00"
     }
   ],
   "slots": {
@@ -12078,5 +12257,5 @@
       "late_min": 4
     }
   },
-  "last_auto": "2026-12-24"
+  "last_auto": "2026-12-25"
 }
