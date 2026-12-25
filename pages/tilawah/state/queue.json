@@ -9981,10 +9981,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: rendering clean, checks pass, all frames fine",
       "created": "2026-12-23T02:50:15+00:00",
-      "reviewed": "2026-12-23T03:33:43+00:00"
+      "reviewed": "2026-12-23T03:33:43+00:00",
+      "posted": "2026-12-25T20:03:17+00:00",
+      "ig_media_id": "17909898828608501",
+      "permalink": "https://www.instagram.com/reel/DhYltUZHaiT/"
     },
     {
       "id": "20261224-025601-ayah",
@@ -12306,6 +12309,18 @@
       "reason": null,
       "posted": "2026-12-25T17:04:48+00:00",
       "late_min": 4
+    },
+    "2026-12-25 21:00": {
+      "kind": "quiz",
+      "status": "posted",
+      "id": "20261223-025006-quiz",
+      "title": "Guess the surah · easy · Az-Zalzalah, At-Tariq, An-Nazi'at, Al-Fajr, Al-'Alaq",
+      "tries": 1,
+      "started": "2026-12-25T20:00:28+00:00",
+      "at": "2026-12-25T21:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-25T20:03:17+00:00",
+      "late_min": 3
     }
   },
   "last_auto": "2026-12-25"
