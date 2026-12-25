@@ -9849,10 +9849,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: rendering clean, checks pass, all frames fine",
       "created": "2026-12-23T02:47:34+00:00",
-      "reviewed": "2026-12-23T03:33:43+00:00"
+      "reviewed": "2026-12-23T03:33:43+00:00",
+      "posted": "2026-12-25T23:04:20+00:00",
+      "ig_media_id": "17944386336408170",
+      "permalink": "https://www.instagram.com/reel/DhY6YRVhu_E/"
     },
     {
       "id": "20261223-024809-dua",
@@ -12272,6 +12275,18 @@
       "reason": null,
       "posted": "2026-12-25T20:03:17+00:00",
       "late_min": 3
+    },
+    "2026-12-26 00:00": {
+      "kind": "ayah",
+      "status": "posted",
+      "id": "20261223-024723-ayah",
+      "title": "Surah Ghafir 40:60-63 · Ahmed Al-Ajamy",
+      "tries": 1,
+      "started": "2026-12-25T23:00:44+00:00",
+      "at": "2026-12-26T00:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-25T23:04:20+00:00",
+      "late_min": 4
     }
   },
   "last_auto": "2026-12-25"
