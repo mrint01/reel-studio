@@ -10156,9 +10156,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-25T02:48:53+00:00"
+      "status": "approved",
+      "review": "Claude routine: misty forest background, Arabic and ayah numbers fine",
+      "created": "2026-12-25T02:48:53+00:00",
+      "reviewed": "2026-12-25T03:33:42+00:00"
     },
     {
       "id": "20261225-025317-ayah",
@@ -10186,9 +10187,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-25T02:53:34+00:00"
+      "status": "approved",
+      "review": "Claude routine: leaf background, no people, text clean",
+      "created": "2026-12-25T02:53:34+00:00",
+      "reviewed": "2026-12-25T03:33:42+00:00"
     },
     {
       "id": "20261225-025352-dua",
@@ -10210,9 +10212,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-25T02:54:00+00:00"
+      "status": "approved",
+      "review": "Claude routine: text inside arch, Arabic joined",
+      "created": "2026-12-25T02:54:00+00:00",
+      "reviewed": "2026-12-25T03:33:42+00:00"
     },
     {
       "id": "20261225-025410-asma",
@@ -10233,9 +10236,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-25T02:54:15+00:00"
+      "status": "approved",
+      "review": "Claude routine: dark green design, 33/99 and dots correct",
+      "created": "2026-12-25T02:54:15+00:00",
+      "reviewed": "2026-12-25T03:33:42+00:00"
     },
     {
       "id": "20261225-025503-tasbih",
@@ -10255,9 +10259,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-25T02:55:13+00:00"
+      "status": "approved",
+      "review": "Claude routine: countdown 30 to 1, Kaaba scene clean",
+      "created": "2026-12-25T02:55:13+00:00",
+      "reviewed": "2026-12-25T03:33:42+00:00"
     },
     {
       "id": "20261225-025621-quiz",
@@ -10305,9 +10310,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-25T02:56:39+00:00"
+      "status": "approved",
+      "review": "Claude routine: 4 options per frame, Arabic clean, timer ok",
+      "created": "2026-12-25T02:56:39+00:00",
+      "reviewed": "2026-12-25T03:33:42+00:00"
     }
   ],
   "slots": {
