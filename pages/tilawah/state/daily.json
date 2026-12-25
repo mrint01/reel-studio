@@ -1132,14 +1132,18 @@
     "2026-12-24": {
       "followers": 131,
       "posts_total": 185,
-      "views": 149,
-      "reach": 119,
-      "likes": 25,
+      "views": 441,
+      "reach": 353,
+      "likes": 79,
       "comments": 0,
       "shares": 1,
-      "saves": 0,
-      "total_interactions": 26
+      "saves": 2,
+      "total_interactions": 82
+    },
+    "2026-12-25": {
+      "followers": 132,
+      "posts_total": 188
     }
   },
-  "updated": "2026-12-24T19:15:20+00:00"
+  "updated": "2026-12-25T06:58:59+00:00"
 }
