@@ -1132,7 +1132,7 @@
     "2026-12-24": {
       "followers": 131,
       "posts_total": 185,
-      "views": 451,
+      "views": 452,
       "reach": 359,
       "likes": 80,
       "comments": 0,
@@ -1143,7 +1143,7 @@
     "2026-12-25": {
       "followers": 132,
       "posts_total": 192,
-      "views": 498,
+      "views": 499,
       "reach": 347,
       "likes": 90,
       "comments": 0,
@@ -1152,16 +1152,16 @@
       "total_interactions": 96
     },
     "2026-12-26": {
-      "followers": 130,
-      "posts_total": 198,
-      "views": 169,
-      "reach": 122,
-      "likes": 41,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "total_interactions": 41
+      "followers": 129,
+      "posts_total": 201,
+      "views": 451,
+      "reach": 344,
+      "likes": 76,
+      "comments": 1,
+      "shares": 1,
+      "saves": 1,
+      "total_interactions": 83
     }
   },
-  "updated": "2026-12-26T13:46:30+00:00"
+  "updated": "2026-12-26T22:26:11+00:00"
 }
