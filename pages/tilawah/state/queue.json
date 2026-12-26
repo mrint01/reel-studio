@@ -10356,9 +10356,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-26T02:48:37+00:00"
+      "status": "rejected",
+      "review": "Claude routine: lake background shows ducks (animals) in frames 4-6; not allowed",
+      "created": "2026-12-26T02:48:37+00:00",
+      "reviewed": "2026-12-26T03:33:41+00:00"
     },
     {
       "id": "20261226-024854-dua",
@@ -10380,9 +10381,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-26T02:49:00+00:00"
+      "status": "approved",
+      "review": "Claude routine: arch, Arabic and English clean, all inside arch",
+      "created": "2026-12-26T02:49:00+00:00",
+      "reviewed": "2026-12-26T03:33:42+00:00"
     },
     {
       "id": "20261226-024904-asma",
@@ -10425,9 +10427,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-26T02:49:49+00:00"
+      "status": "approved",
+      "review": "Claude routine: countdown 30->1 decreasing, Kaaba and Arabic render cleanly",
+      "created": "2026-12-26T02:49:49+00:00",
+      "reviewed": "2026-12-26T03:33:42+00:00"
     },
     {
       "id": "20261226-025145-quiz",
@@ -10475,9 +10478,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-26T02:51:55+00:00"
+      "status": "approved",
+      "review": "Claude routine: Arabic and answer boxes clean, timer and dots fine",
+      "created": "2026-12-26T02:51:55+00:00",
+      "reviewed": "2026-12-26T03:33:42+00:00"
     }
   ],
   "slots": {
