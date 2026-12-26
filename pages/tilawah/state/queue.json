@@ -10069,10 +10069,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: dark green design, name 32/99, dots correct, Arabic joined",
       "created": "2026-12-24T02:57:47+00:00",
-      "reviewed": "2026-12-24T03:33:49+00:00"
+      "reviewed": "2026-12-24T03:33:49+00:00",
+      "posted": "2026-12-26T11:02:52+00:00",
+      "ig_media_id": "18106346855560530",
+      "permalink": "https://www.instagram.com/reel/DhaMtv6oNWZ/"
     },
     {
       "id": "20261224-025832-tasbih",
@@ -12455,6 +12458,18 @@
       "reason": null,
       "posted": "2026-12-26T05:03:02+00:00",
       "late_min": 3
+    },
+    "2026-12-26 12:00": {
+      "kind": "asma",
+      "status": "posted",
+      "id": "20261224-025741-asma",
+      "title": "Name 32 of 99 · Al Haleem · The Forebearing",
+      "tries": 1,
+      "started": "2026-12-26T11:00:39+00:00",
+      "at": "2026-12-26T12:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-26T11:02:52+00:00",
+      "late_min": 2
     }
   },
   "last_auto": "2026-12-26"
