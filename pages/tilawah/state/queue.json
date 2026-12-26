@@ -10329,6 +10329,155 @@
       "review": "Claude routine: 4 options per frame, Arabic clean, timer ok",
       "created": "2026-12-25T02:56:39+00:00",
       "reviewed": "2026-12-25T03:33:42+00:00"
+    },
+    {
+      "id": "20261226-024820-ayah",
+      "kind": "ayah",
+      "caption": "And the servants of the Most Merciful are those who walk upon the earth easily, and when the ignorant address them [harshly], they say [words of] peace.\n\nSurah Al-Furqan (The Criterion) · 25:63-68\nRecited by Yasser Al-Dosari\n\nListen till the end and share it with someone who needs it today 🤍\n\n#quran #quranrecitation #islam #alfurqan #aldosari",
+      "duration": 79.1,
+      "passage": [
+        25,
+        63
+      ],
+      "ref": "25:63-68",
+      "whole_surah": false,
+      "surah": "Al-Furqan",
+      "reciter": "Yasser Al-Dosari",
+      "title": "Surah Al-Furqan 25:63-68 · Yasser Al-Dosari",
+      "background": "lake reflection",
+      "cover": true,
+      "size_mb": 58.7,
+      "mean_volume_db": -15.3,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_60_90s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-26T02:48:37+00:00"
+    },
+    {
+      "id": "20261226-024854-dua",
+      "kind": "dua",
+      "caption": "Start your morning with this dhikr 🤍\n\nO Allah, what blessing I or any of Your creation have risen upon, is from You alone, without partner, so for You is all praise and unto You all thanks.\n\nHisn al-Muslim\n\nSave it and send it to someone you love 🤍\n\n#morningadhkar #adhkar #dua #dhikr #islam",
+      "duration": 26.0,
+      "category": "morning",
+      "dua_id": 81,
+      "source": "Hisn al-Muslim",
+      "title": "Morning adhkar · O Allah, what blessing I or any of Your…",
+      "cover": true,
+      "size_mb": 1.7,
+      "mean_volume_db": -22.7,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_10_60s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-26T02:49:00+00:00"
+    },
+    {
+      "id": "20261226-024904-asma",
+      "kind": "asma",
+      "caption": "الْغَفُورُ · Al Ghafoor\nThe Great Forgiver\n\nName 34 of 99. Follow so you don't miss the next one 🤍\n\n\"And He is the Forgiving, the Affectionate,\" (Al-Buruj 85:14)\n\nThe Prophet ﷺ said: Allah has ninety-nine names; whoever learns them will enter Paradise (Bukhari & Muslim).\n\n#asmaulhusna #99namesofallah #allah #islam #quran",
+      "duration": 6.0,
+      "number": 34,
+      "reciter": "Yasser Al-Dosari",
+      "title": "Name 34 of 99 · Al Ghafoor · The Great Forgiver",
+      "cover": true,
+      "size_mb": 0.4,
+      "mean_volume_db": -17.2,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_8_75s": false,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "rejected",
+      "review": "failed automatic checks",
+      "created": "2026-12-26T02:49:08+00:00"
+    },
+    {
+      "id": "20261226-024942-tasbih",
+      "kind": "tasbih",
+      "caption": "Alhamdulillah fills the scale (Muslim). 33 times, one minute 🤍\n\n33× Alhamdulillah. Count along with the beads and send it to someone you love.\n\nComment \"الحمد لله\" when you finish 🤍\n\n#alhamdulillah #dhikr #tasbih #gratitude #islam",
+      "duration": 60.0,
+      "set": "alhamdulillah",
+      "title": "33× Alhamdulillah",
+      "cover": true,
+      "size_mb": 4.8,
+      "mean_volume_db": -40.6,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_60s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-26T02:49:49+00:00"
+    },
+    {
+      "id": "20261226-025145-quiz",
+      "kind": "quiz",
+      "caption": "Guess the surah 🤍 5 questions, level: medium.\n\nListen to the ayah and pick before the timer ends. How many did you get? Comment your score!\n\nAnswers: 1) Al-Waqi'ah · 2) Ya-Sin · 3) Nuh · 4) Ar-Rahman · 5) Luqman\n\nFollow for a new quiz every night.\n\n#quranquiz #guessthesurah #quran #islamicquiz #islam",
+      "duration": 104.7,
+      "level": "medium",
+      "questions": [
+        [
+          56,
+          54,
+          55
+        ],
+        [
+          36,
+          58,
+          59
+        ],
+        [
+          71,
+          18,
+          19
+        ],
+        [
+          55,
+          6,
+          7
+        ],
+        [
+          31,
+          1,
+          2
+        ]
+      ],
+      "reciter": "Mishary Alafasy",
+      "title": "Guess the surah · medium · Al-Waqi'ah, Ya-Sin, Nuh, Ar-Rahman, Luqman",
+      "cover": true,
+      "size_mb": 3.5,
+      "mean_volume_db": -24.2,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_50_150s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-26T02:51:55+00:00"
     }
   ],
   "slots": {
@@ -12289,5 +12438,5 @@
       "late_min": 4
     }
   },
-  "last_auto": "2026-12-25"
+  "last_auto": "2026-12-26"
 }
