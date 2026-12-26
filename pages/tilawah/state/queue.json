@@ -10186,10 +10186,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: misty forest background, Arabic and ayah numbers fine",
       "created": "2026-12-25T02:48:53+00:00",
-      "reviewed": "2026-12-25T03:33:42+00:00"
+      "reviewed": "2026-12-25T03:33:42+00:00",
+      "posted": "2026-12-26T23:04:35+00:00",
+      "ig_media_id": "17919923571475917",
+      "permalink": "https://www.instagram.com/reel/DhbfOBIi1OS/"
     },
     {
       "id": "20261225-025317-ayah",
@@ -12455,6 +12458,18 @@
       "reason": null,
       "posted": "2026-12-26T20:05:03+00:00",
       "late_min": 5
+    },
+    "2026-12-27 00:00": {
+      "kind": "ayah",
+      "status": "posted",
+      "id": "20261225-024826-ayah",
+      "title": "Surah An-Nur 24:35-36 · Ahmed Al-Ajamy",
+      "tries": 1,
+      "started": "2026-12-26T23:00:32+00:00",
+      "at": "2026-12-27T00:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-26T23:04:35+00:00",
+      "late_min": 4
     }
   },
   "last_auto": "2026-12-26"
