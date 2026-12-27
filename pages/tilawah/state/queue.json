@@ -10722,66 +10722,6 @@
     }
   ],
   "slots": {
-    "2026-11-27 00:00": {
-      "kind": "ayah",
-      "status": "posted",
-      "id": "20261124-235529-ayah",
-      "title": "Surah Al-Ma'arij 70:4-20 · Maher Al-Muaiqly",
-      "tries": 1,
-      "started": "2026-11-26T23:09:04+00:00",
-      "at": "2026-11-27T00:00:00+01:00",
-      "reason": null,
-      "posted": "2026-11-26T23:12:14+00:00",
-      "late_min": 12
-    },
-    "2026-11-27 06:00": {
-      "kind": "dua",
-      "status": "posted",
-      "id": "20261124-210958-dua",
-      "title": "Morning adhkar · In the name of Allah with whose name nothing…",
-      "tries": 1,
-      "started": "2026-11-27T05:58:17+00:00",
-      "at": "2026-11-27T06:00:00+01:00",
-      "reason": null,
-      "posted": "2026-11-27T06:00:53+00:00",
-      "late_min": 60
-    },
-    "2026-11-27 12:00": {
-      "kind": "asma",
-      "status": "posted",
-      "id": "20261125-110145-asma",
-      "title": "Name 3 of 99 · Al Malik · The King / Eternal Lord",
-      "tries": 1,
-      "started": "2026-11-27T11:40:13+00:00",
-      "at": "2026-11-27T12:00:00+01:00",
-      "reason": null,
-      "posted": "2026-11-27T11:42:23+00:00",
-      "late_min": 42
-    },
-    "2026-11-27 18:00": {
-      "kind": "tasbih",
-      "status": "posted",
-      "id": "20261124-213136-tasbih",
-      "title": "33× SubhanAllahi wa bihamdihi",
-      "tries": 1,
-      "started": "2026-11-27T17:04:29+00:00",
-      "at": "2026-11-27T18:00:00+01:00",
-      "reason": null,
-      "posted": "2026-11-27T17:07:10+00:00",
-      "late_min": 7
-    },
-    "2026-11-27 21:00": {
-      "kind": "quiz",
-      "status": "posted",
-      "id": "20261126-025317-quiz",
-      "title": "Guess the surah · hard · Al-Masad, An-Nazi'at, Ad-Duhaa, Al-Insan, Al-Layl",
-      "tries": 1,
-      "started": "2026-11-27T20:11:43+00:00",
-      "at": "2026-11-27T21:00:00+01:00",
-      "reason": null,
-      "posted": "2026-11-27T20:14:18+00:00",
-      "late_min": 14
-    },
     "2026-11-28 00:00": {
       "kind": "ayah",
       "status": "posted",
