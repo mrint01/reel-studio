@@ -10352,10 +10352,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: 4 options per frame, Arabic clean, timer ok",
       "created": "2026-12-25T02:56:39+00:00",
-      "reviewed": "2026-12-25T03:33:42+00:00"
+      "reviewed": "2026-12-25T03:33:42+00:00",
+      "posted": "2026-12-27T20:03:33+00:00",
+      "ig_media_id": "18128494378976789",
+      "permalink": "https://www.instagram.com/reel/DhdvTPXqj_l/"
     },
     {
       "id": "20261226-024820-ayah",
@@ -12721,6 +12724,18 @@
       "at": "2026-12-27T18:00:00+01:00",
       "reason": null,
       "posted": "2026-12-27T17:03:04+00:00",
+      "late_min": 3
+    },
+    "2026-12-27 21:00": {
+      "kind": "quiz",
+      "status": "posted",
+      "id": "20261225-025621-quiz",
+      "title": "Guess the surah · hard · Al-Buruj, Ad-Duhaa, Al-Ikhlas, Al-Ghashiyah, Quraysh",
+      "tries": 1,
+      "started": "2026-12-27T20:00:28+00:00",
+      "at": "2026-12-27T21:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-27T20:03:33+00:00",
       "late_min": 3
     }
   },
