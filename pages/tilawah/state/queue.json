@@ -10220,10 +10220,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: leaf background, no people, text clean",
       "created": "2026-12-25T02:53:34+00:00",
-      "reviewed": "2026-12-25T03:33:42+00:00"
+      "reviewed": "2026-12-25T03:33:42+00:00",
+      "posted": "2026-12-27T23:04:09+00:00",
+      "ig_media_id": "18408791806200770",
+      "permalink": "https://www.instagram.com/reel/DheD_X3hLbe/"
     },
     {
       "id": "20261225-025352-dua",
@@ -12677,6 +12680,18 @@
       "reason": null,
       "posted": "2026-12-27T20:03:33+00:00",
       "late_min": 3
+    },
+    "2026-12-28 00:00": {
+      "kind": "ayah",
+      "status": "posted",
+      "id": "20261225-025317-ayah",
+      "title": "Surah Ar-Rahman 55:1-18 · Maher Al-Muaiqly",
+      "tries": 1,
+      "started": "2026-12-27T23:00:31+00:00",
+      "at": "2026-12-28T00:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-27T23:04:09+00:00",
+      "late_min": 4
     }
   },
   "last_auto": "2026-12-27"
