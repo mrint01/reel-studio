@@ -10272,10 +10272,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: dark green design, 33/99 and dots correct",
       "created": "2026-12-25T02:54:15+00:00",
-      "reviewed": "2026-12-25T03:33:42+00:00"
+      "reviewed": "2026-12-25T03:33:42+00:00",
+      "posted": "2026-12-27T11:02:30+00:00",
+      "ig_media_id": "18036711905919243",
+      "permalink": "https://www.instagram.com/reel/Dhcxdn-BuV2/"
     },
     {
       "id": "20261225-025503-tasbih",
@@ -12691,6 +12694,18 @@
       "at": "2026-12-27T06:00:00+01:00",
       "reason": null,
       "posted": "2026-12-27T05:02:45+00:00",
+      "late_min": 2
+    },
+    "2026-12-27 12:00": {
+      "kind": "asma",
+      "status": "posted",
+      "id": "20261225-025410-asma",
+      "title": "Name 33 of 99 · Al 'Azeem · The Maginificent",
+      "tries": 1,
+      "started": "2026-12-27T11:00:31+00:00",
+      "at": "2026-12-27T12:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-27T11:02:30+00:00",
       "late_min": 2
     }
   },
