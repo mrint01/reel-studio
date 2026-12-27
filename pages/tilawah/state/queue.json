@@ -10298,10 +10298,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: countdown 30 to 1, Kaaba scene clean",
       "created": "2026-12-25T02:55:13+00:00",
-      "reviewed": "2026-12-25T03:33:42+00:00"
+      "reviewed": "2026-12-25T03:33:42+00:00",
+      "posted": "2026-12-27T17:03:04+00:00",
+      "ig_media_id": "18089760425650821",
+      "permalink": "https://www.instagram.com/reel/DhdasXxQjNn/"
     },
     {
       "id": "20261225-025621-quiz",
@@ -12707,6 +12710,18 @@
       "reason": null,
       "posted": "2026-12-27T11:02:30+00:00",
       "late_min": 2
+    },
+    "2026-12-27 18:00": {
+      "kind": "tasbih",
+      "status": "posted",
+      "id": "20261225-025503-tasbih",
+      "title": "33× Allahu Akbar",
+      "tries": 1,
+      "started": "2026-12-27T17:00:37+00:00",
+      "at": "2026-12-27T18:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-27T17:03:04+00:00",
+      "late_min": 3
     }
   },
   "last_auto": "2026-12-27"
