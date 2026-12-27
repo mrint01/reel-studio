@@ -10245,10 +10245,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: text inside arch, Arabic joined",
       "created": "2026-12-25T02:54:00+00:00",
-      "reviewed": "2026-12-25T03:33:42+00:00"
+      "reviewed": "2026-12-25T03:33:42+00:00",
+      "posted": "2026-12-27T05:02:45+00:00",
+      "ig_media_id": "18069486791559468",
+      "permalink": "https://www.instagram.com/reel/DhcIRbTKlTI/"
     },
     {
       "id": "20261225-025410-asma",
@@ -12677,6 +12680,18 @@
       "reason": null,
       "posted": "2026-12-26T23:04:35+00:00",
       "late_min": 4
+    },
+    "2026-12-27 06:00": {
+      "kind": "dua",
+      "status": "posted",
+      "id": "20261225-025352-dua",
+      "title": "Dua after salah · O Allah, I have indeed oppressed my soul…",
+      "tries": 1,
+      "started": "2026-12-27T05:00:31+00:00",
+      "at": "2026-12-27T06:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-27T05:02:45+00:00",
+      "late_min": 2
     }
   },
   "last_auto": "2026-12-27"
