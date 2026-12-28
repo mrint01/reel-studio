@@ -10832,10 +10832,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: preview frames render cleanly, checks all true",
       "created": "2026-12-28T03:16:39+00:00",
-      "reviewed": "2026-12-28T03:33:47+00:00"
+      "reviewed": "2026-12-28T03:33:47+00:00",
+      "posted": "2026-12-28T11:02:37+00:00",
+      "ig_media_id": "18280544473305877",
+      "permalink": "https://www.instagram.com/reel/DhfWPRLx7pC/"
     },
     {
       "id": "20261228-031756-asma",
@@ -12916,6 +12919,18 @@
       "reason": null,
       "posted": "2026-12-28T05:03:24+00:00",
       "late_min": 3
+    },
+    "2026-12-28 12:00": {
+      "kind": "asma",
+      "status": "posted",
+      "id": "20261228-031633-asma",
+      "title": "Name 34 of 99 · Al Ghafoor · The Great Forgiver",
+      "tries": 1,
+      "started": "2026-12-28T11:00:29+00:00",
+      "at": "2026-12-28T12:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-28T11:02:37+00:00",
+      "late_min": 2
     }
   },
   "last_auto": "2026-12-28"
