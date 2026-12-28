@@ -10749,9 +10749,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-28T03:04:24+00:00"
+      "status": "rejected",
+      "review": "Claude routine: last 2 frames (31:14) show dark bird/animal-like silhouettes in the video background overlapping the reciter name at the bottom",
+      "created": "2026-12-28T03:04:24+00:00",
+      "reviewed": "2026-12-28T03:33:47+00:00"
     },
     {
       "id": "20261228-031514-ayah",
@@ -10779,9 +10780,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-28T03:15:44+00:00"
+      "status": "approved",
+      "review": "Claude routine: preview frames render cleanly, checks all true",
+      "created": "2026-12-28T03:15:44+00:00",
+      "reviewed": "2026-12-28T03:33:47+00:00"
     },
     {
       "id": "20261228-031617-dua",
@@ -10803,9 +10805,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-28T03:16:25+00:00"
+      "status": "approved",
+      "review": "Claude routine: preview frames render cleanly, checks all true",
+      "created": "2026-12-28T03:16:25+00:00",
+      "reviewed": "2026-12-28T03:33:47+00:00"
     },
     {
       "id": "20261228-031633-asma",
@@ -10826,9 +10829,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-28T03:16:39+00:00"
+      "status": "approved",
+      "review": "Claude routine: preview frames render cleanly, checks all true",
+      "created": "2026-12-28T03:16:39+00:00",
+      "reviewed": "2026-12-28T03:33:47+00:00"
     },
     {
       "id": "20261228-031756-asma",
@@ -10849,9 +10853,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-28T03:18:03+00:00"
+      "status": "approved",
+      "review": "Claude routine: preview frames render cleanly, checks all true",
+      "created": "2026-12-28T03:18:03+00:00",
+      "reviewed": "2026-12-28T03:33:47+00:00"
     },
     {
       "id": "20261228-031848-tasbih",
@@ -10871,9 +10876,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-28T03:18:58+00:00"
+      "status": "approved",
+      "review": "Claude routine: preview frames render cleanly, checks all true",
+      "created": "2026-12-28T03:18:58+00:00",
+      "reviewed": "2026-12-28T03:33:47+00:00"
     },
     {
       "id": "20261228-032001-quiz",
@@ -10921,9 +10927,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-28T03:20:13+00:00"
+      "status": "approved",
+      "review": "Claude routine: preview frames render cleanly, checks all true",
+      "created": "2026-12-28T03:20:13+00:00",
+      "reviewed": "2026-12-28T03:33:47+00:00"
     }
   ],
   "slots": {
