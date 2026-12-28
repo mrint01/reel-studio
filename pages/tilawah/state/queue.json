@@ -10520,10 +10520,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: Arabic and answer boxes clean, timer and dots fine",
       "created": "2026-12-26T02:51:55+00:00",
-      "reviewed": "2026-12-26T03:33:42+00:00"
+      "reviewed": "2026-12-26T03:33:42+00:00",
+      "posted": "2026-12-28T20:04:07+00:00",
+      "ig_media_id": "18028083362955074",
+      "permalink": "https://www.instagram.com/reel/DhgUGQwKk7R/"
     },
     {
       "id": "20261227-025515-ayah",
@@ -12961,6 +12964,18 @@
       "reason": null,
       "posted": "2026-12-28T17:03:00+00:00",
       "late_min": 3
+    },
+    "2026-12-28 21:00": {
+      "kind": "quiz",
+      "status": "posted",
+      "id": "20261226-025145-quiz",
+      "title": "Guess the surah · medium · Al-Waqi'ah, Ya-Sin, Nuh, Ar-Rahman, Luqman",
+      "tries": 1,
+      "started": "2026-12-28T20:00:30+00:00",
+      "at": "2026-12-28T21:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-28T20:04:07+00:00",
+      "late_min": 4
     }
   },
   "last_auto": "2026-12-28"
