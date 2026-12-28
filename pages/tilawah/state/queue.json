@@ -10722,6 +10722,208 @@
       "review": "Claude routine: quiz layout, Arabic and answer options render correctly",
       "created": "2026-12-27T03:01:11+00:00",
       "reviewed": "2026-12-27T03:33:41+00:00"
+    },
+    {
+      "id": "20261228-030408-ayah",
+      "kind": "ayah",
+      "caption": "And We had certainly given Luqmān wisdom [and said], Be grateful to Allāh.\n\nSurah Luqman (Luqman) · 31:12-14\nRecited by Ahmed Al-Ajamy\n\nListen till the end and share it with someone who needs it today 🤍\n\n#quran #quranrecitation #islam #luqman #alajamy",
+      "duration": 61.5,
+      "passage": [
+        31,
+        12
+      ],
+      "ref": "31:12-14",
+      "whole_surah": false,
+      "surah": "Luqman",
+      "reciter": "Ahmed Al-Ajamy",
+      "title": "Surah Luqman 31:12-14 · Ahmed Al-Ajamy",
+      "background": "lake reflection",
+      "cover": true,
+      "size_mb": 21.5,
+      "mean_volume_db": -16.3,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_60_90s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-28T03:04:24+00:00"
+    },
+    {
+      "id": "20261228-031514-ayah",
+      "kind": "ayah",
+      "caption": "Allāh - there is no deity except Him, the Ever-Living, the Self-Sustaining.\n\nSurah Al-Baqarah (The Cow) · 2:255-256\nRecited by Maher Al-Muaiqly\n\nListen till the end and share it with someone who needs it today 🤍\n\n#quran #quranrecitation #islam #albaqarah #almuaiqly",
+      "duration": 64.9,
+      "passage": [
+        2,
+        255
+      ],
+      "ref": "2:255-256",
+      "whole_surah": false,
+      "surah": "Al-Baqarah",
+      "reciter": "Maher Al-Muaiqly",
+      "title": "Surah Al-Baqarah 2:255-256 · Maher Al-Muaiqly",
+      "background": "snow mountains",
+      "cover": true,
+      "size_mb": 36.0,
+      "mean_volume_db": -19.0,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_60_90s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-28T03:15:44+00:00"
+    },
+    {
+      "id": "20261228-031617-dua",
+      "kind": "dua",
+      "caption": "Say this after your salah 🤍\n\nO Allah, I ask You as unto You is all praise, none has the right to be worshipped except You, alone, without partner. You are the Benefactor. O Originator of the heavens and the Earth, O Possessor of majesty and honour, O Ever Living, O Self-Subsisting and Supporter of all, verily I ask You for Paradise and I take refuge with You from the Fire.\n\nHisn al-Muslim\n\nSave it and send it to someone you love 🤍\n\n#afterSalah #dua #adhkar #salah #islam",
+      "duration": 30.8,
+      "category": "after_salah",
+      "dua_id": 64,
+      "source": "Hisn al-Muslim",
+      "title": "Dua after salah · O Allah, I ask You as unto You is all praise,…",
+      "cover": true,
+      "size_mb": 1.9,
+      "mean_volume_db": -20.0,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_10_60s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-28T03:16:25+00:00"
+    },
+    {
+      "id": "20261228-031633-asma",
+      "kind": "asma",
+      "caption": "الْغَفُورُ · Al Ghafoor\nThe Great Forgiver\n\nName 34 of 99. Follow so you don't miss the next one 🤍\n\n\"And He is the Forgiving, the Affectionate,\" (Al-Buruj 85:14)\n\nThe Prophet ﷺ said: Allah has ninety-nine names; whoever learns them will enter Paradise (Bukhari & Muslim).\n\n#asmaulhusna #99namesofallah #allah #islam #quran",
+      "duration": 8.9,
+      "number": 34,
+      "reciter": "Mishary Alafasy",
+      "title": "Name 34 of 99 · Al Ghafoor · The Great Forgiver",
+      "cover": true,
+      "size_mb": 0.6,
+      "mean_volume_db": -22.4,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_8_75s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-28T03:16:39+00:00"
+    },
+    {
+      "id": "20261228-031756-asma",
+      "kind": "asma",
+      "caption": "الشَّكُورُ · Ash Shakoor\nThe Rewarder of Thankfulness\n\nName 35 of 99. Follow so you don't miss the next one 🤍\n\n\"And they will say, \"Praise to Allāh, who has removed from us [all] sorrow. Indeed, our Lord is Forgiving and Appreciative -\" (Fatir 35:34)\n\nThe Prophet ﷺ said: Allah has ninety-nine names; whoever learns them will enter Paradise (Bukhari & Muslim).\n\n#asmaulhusna #99namesofallah #allah #islam #quran",
+      "duration": 22.2,
+      "number": 35,
+      "reciter": "Maher Al-Muaiqly",
+      "title": "Name 35 of 99 · Ash Shakoor · The Rewarder of Thankfulness",
+      "cover": true,
+      "size_mb": 1.4,
+      "mean_volume_db": -20.0,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_8_75s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-28T03:18:03+00:00"
+    },
+    {
+      "id": "20261228-031848-tasbih",
+      "kind": "tasbih",
+      "caption": "Alhamdulillah fills the scale (Muslim). 33 times, one minute 🤍\n\n33× Alhamdulillah. Count along with the beads and send it to someone you love.\n\nComment \"الحمد لله\" when you finish 🤍\n\n#alhamdulillah #dhikr #tasbih #gratitude #islam",
+      "duration": 60.0,
+      "set": "alhamdulillah",
+      "title": "33× Alhamdulillah",
+      "cover": true,
+      "size_mb": 4.9,
+      "mean_volume_db": -40.6,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_60s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-28T03:18:58+00:00"
+    },
+    {
+      "id": "20261228-032001-quiz",
+      "kind": "quiz",
+      "caption": "Guess the surah 🤍 5 questions, level: easy.\n\nListen to the ayah and pick before the timer ends. How many did you get? Comment your score!\n\nAnswers: 1) Ad-Duhaa · 2) Al-A'la · 3) An-Nazi'at · 4) Ash-Shams · 5) Al-Inshiqaq\n\nFollow for a new quiz every night.\n\n#quranquiz #guessthesurah #quran #islamicquiz #islam",
+      "duration": 87.4,
+      "level": "easy",
+      "questions": [
+        [
+          93,
+          7,
+          8
+        ],
+        [
+          87,
+          4,
+          5
+        ],
+        [
+          79,
+          21,
+          23
+        ],
+        [
+          91,
+          6,
+          7
+        ],
+        [
+          84,
+          16,
+          18
+        ]
+      ],
+      "reciter": "Mishary Alafasy",
+      "title": "Guess the surah · easy · Ad-Duhaa, Al-A'la, An-Nazi'at, Ash-Shams, Al-Inshiqaq",
+      "cover": true,
+      "size_mb": 3.0,
+      "mean_volume_db": -23.2,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_50_150s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-28T03:20:13+00:00"
     }
   ],
   "slots": {
@@ -12694,5 +12896,5 @@
       "late_min": 4
     }
   },
-  "last_auto": "2026-12-27"
+  "last_auto": "2026-12-28"
 }
