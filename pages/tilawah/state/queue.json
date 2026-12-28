@@ -3553,10 +3553,13 @@
       },
       "cover": true,
       "reciter": "Mishary Alafasy",
-      "status": "approved",
+      "status": "posted",
       "review": "approved by owner",
       "created": "2026-11-27T15:28:53+00:00",
-      "reviewed": "2026-11-27T18:38:47+00:00"
+      "reviewed": "2026-11-27T18:38:47+00:00",
+      "posted": "2026-12-28T14:05:40+00:00",
+      "ig_media_id": "17954378619367198",
+      "permalink": "https://www.instagram.com/reel/DhfrDxNMWjP/"
     },
     {
       "id": "20261127-153012-story",
@@ -12931,6 +12934,18 @@
       "reason": null,
       "posted": "2026-12-28T11:02:37+00:00",
       "late_min": 2
+    },
+    "2026-12-28 15:00": {
+      "kind": "story",
+      "status": "posted",
+      "id": "20261127-152824-story",
+      "title": "Stories of the Prophets 6/25 · Ibrahim · Part 4 of 5 · The valley",
+      "tries": 1,
+      "started": "2026-12-28T14:00:52+00:00",
+      "at": "2026-12-28T15:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-28T14:05:40+00:00",
+      "late_min": 5
     }
   },
   "last_auto": "2026-12-28"
