@@ -10739,10 +10739,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: quiz layout, Arabic and answer options render correctly",
       "created": "2026-12-27T03:01:11+00:00",
-      "reviewed": "2026-12-27T03:33:41+00:00"
+      "reviewed": "2026-12-27T03:33:41+00:00",
+      "posted": "2026-12-29T20:04:23+00:00",
+      "ig_media_id": "18353900098255251",
+      "permalink": "https://www.instagram.com/reel/Dhi47ZftNxh/"
     },
     {
       "id": "20261228-030408-ayah",
@@ -13173,6 +13176,18 @@
       "reason": null,
       "posted": "2026-12-29T17:05:11+00:00",
       "late_min": 5
+    },
+    "2026-12-29 21:00": {
+      "kind": "quiz",
+      "status": "posted",
+      "id": "20261227-030100-quiz",
+      "title": "Guess the surah · easy · Ash-Sharh, Az-Zalzalah, An-Naba, Al-Ma'un, Al-Masad",
+      "tries": 1,
+      "started": "2026-12-29T20:00:28+00:00",
+      "at": "2026-12-29T21:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-29T20:04:23+00:00",
+      "late_min": 4
     }
   },
   "last_auto": "2026-12-29"
