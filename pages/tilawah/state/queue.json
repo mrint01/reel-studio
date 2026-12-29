@@ -10976,9 +10976,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-29T02:49:29+00:00"
+      "status": "approved",
+      "review": "Claude routine: ocean background clean, Arabic joined, refs 2:152-156 ok",
+      "created": "2026-12-29T02:49:29+00:00",
+      "reviewed": "2026-12-29T03:33:39+00:00"
     },
     {
       "id": "20261229-025301-ayah",
@@ -11006,9 +11007,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-29T02:53:32+00:00"
+      "status": "approved",
+      "review": "Claude routine: clouds background clean, Arabic ok",
+      "created": "2026-12-29T02:53:32+00:00",
+      "reviewed": "2026-12-29T03:33:39+00:00"
     },
     {
       "id": "20261229-025357-dua",
@@ -11030,9 +11032,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-29T02:54:07+00:00"
+      "status": "approved",
+      "review": "Claude routine: text inside arch, Arabic ok",
+      "created": "2026-12-29T02:54:07+00:00",
+      "reviewed": "2026-12-29T03:33:39+00:00"
     },
     {
       "id": "20261229-025415-asma",
@@ -11053,9 +11056,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-29T02:54:20+00:00"
+      "status": "approved",
+      "review": "Claude routine: dark green design, name 36/99 ok",
+      "created": "2026-12-29T02:54:20+00:00",
+      "reviewed": "2026-12-29T03:33:39+00:00"
     },
     {
       "id": "20261229-025521-asma",
@@ -11076,9 +11080,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-29T02:55:26+00:00"
+      "status": "approved",
+      "review": "Claude routine: dark green design, name 37/99 ok",
+      "created": "2026-12-29T02:55:26+00:00",
+      "reviewed": "2026-12-29T03:33:39+00:00"
     },
     {
       "id": "20261229-025609-tasbih",
@@ -11098,9 +11103,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-29T02:56:25+00:00"
+      "status": "approved",
+      "review": "Claude routine: countdown decreases, Kaaba ok",
+      "created": "2026-12-29T02:56:25+00:00",
+      "reviewed": "2026-12-29T03:33:39+00:00"
     },
     {
       "id": "20261229-025718-quiz",
@@ -11148,9 +11154,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-29T02:57:34+00:00"
+      "status": "approved",
+      "review": "Claude routine: quiz layout and timer ok",
+      "created": "2026-12-29T02:57:34+00:00",
+      "reviewed": "2026-12-29T03:33:39+00:00"
     }
   ],
   "slots": {
