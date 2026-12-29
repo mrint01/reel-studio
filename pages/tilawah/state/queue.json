@@ -10685,10 +10685,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: countdown 30 to 1 decreases, Kaaba and beads render well",
       "created": "2026-12-27T03:00:09+00:00",
-      "reviewed": "2026-12-27T03:33:41+00:00"
+      "reviewed": "2026-12-27T03:33:41+00:00",
+      "posted": "2026-12-29T17:05:11+00:00",
+      "ig_media_id": "18125198758767079",
+      "permalink": "https://www.instagram.com/reel/DhikZdNtjav/"
     },
     {
       "id": "20261227-030100-quiz",
@@ -13158,6 +13161,18 @@
       "reason": null,
       "posted": "2026-12-29T11:17:51+00:00",
       "late_min": 17
+    },
+    "2026-12-29 18:00": {
+      "kind": "tasbih",
+      "status": "posted",
+      "id": "20261227-025954-tasbih",
+      "title": "33× SubhanAllahi wa bihamdihi",
+      "tries": 1,
+      "started": "2026-12-29T17:00:33+00:00",
+      "at": "2026-12-29T18:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-29T17:05:11+00:00",
+      "late_min": 5
     }
   },
   "last_auto": "2026-12-29"
