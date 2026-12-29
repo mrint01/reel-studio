@@ -10949,6 +10949,208 @@
       "review": "Claude routine: preview frames render cleanly, checks all true",
       "created": "2026-12-28T03:20:13+00:00",
       "reviewed": "2026-12-28T03:33:47+00:00"
+    },
+    {
+      "id": "20261229-024909-ayah",
+      "kind": "ayah",
+      "caption": "So remember Me; I will remember you.\n\nSurah Al-Baqarah (The Cow) · 2:152-156\nRecited by Mishary Alafasy\n\nListen till the end and share it with someone who needs it today 🤍\n\n#quran #quranrecitation #islam #albaqarah #alafasy",
+      "duration": 81.7,
+      "passage": [
+        2,
+        152
+      ],
+      "ref": "2:152-156",
+      "whole_surah": false,
+      "surah": "Al-Baqarah",
+      "reciter": "Mishary Alafasy",
+      "title": "Surah Al-Baqarah 2:152-156 · Mishary Alafasy",
+      "background": "ocean waves",
+      "cover": true,
+      "size_mb": 49.4,
+      "mean_volume_db": -18.4,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_60_90s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-29T02:49:29+00:00"
+    },
+    {
+      "id": "20261229-025301-ayah",
+      "kind": "ayah",
+      "caption": "Blessed is He in whose hand is dominion, and He is over all things competent.\n\nSurah Al-Mulk (The Sovereignty) · 67:1-7\nRecited by Yasser Al-Dosari\n\nListen till the end and share it with someone who needs it today 🤍\n\n#quran #quranrecitation #islam #almulk #aldosari",
+      "duration": 77.6,
+      "passage": [
+        67,
+        1
+      ],
+      "ref": "67:1-7",
+      "whole_surah": false,
+      "surah": "Al-Mulk",
+      "reciter": "Yasser Al-Dosari",
+      "title": "Surah Al-Mulk 67:1-7 · Yasser Al-Dosari",
+      "background": "clouds sky",
+      "cover": true,
+      "size_mb": 25.6,
+      "mean_volume_db": -16.4,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_60_90s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-29T02:53:32+00:00"
+    },
+    {
+      "id": "20261229-025357-dua",
+      "kind": "dua",
+      "caption": "Start your morning with this dhikr 🤍\n\nO Allah, You are my Lord, none has the right to be worshipped except You, You created me and I am Your servant and I abide to Your covenant and promise as best I can, I take refuge in You from the evil of which I have committed. I acknowledge Your favour upon me and I acknowledge my sin, so forgive me, for verily none can forgive sin except You.\n\nSahih al-Bukhari\n\nSave it and send it to someone you love 🤍\n\n#morningadhkar #adhkar #dua #dhikr #islam",
+      "duration": 29.8,
+      "category": "morning",
+      "dua_id": 79,
+      "source": "Sahih al-Bukhari",
+      "title": "Morning adhkar · O Allah, You are my Lord, none has the right…",
+      "cover": true,
+      "size_mb": 1.9,
+      "mean_volume_db": -22.0,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_10_60s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-29T02:54:07+00:00"
+    },
+    {
+      "id": "20261229-025415-asma",
+      "kind": "asma",
+      "caption": "الْعَلِيُّ · Al 'Aliyy\nThe Highest\n\nName 36 of 99. Follow so you don't miss the next one 🤍\n\n\"To Him belongs whatever is in the heavens and whatever is in the earth, and He is the Most High, the Most Great.\" (Ash-Shuraa 42:4)\n\nThe Prophet ﷺ said: Allah has ninety-nine names; whoever learns them will enter Paradise (Bukhari & Muslim).\n\n#asmaulhusna #99namesofallah #allah #islam #quran",
+      "duration": 11.3,
+      "number": 36,
+      "reciter": "Yasser Al-Dosari",
+      "title": "Name 36 of 99 · Al 'Aliyy · The Highest",
+      "cover": true,
+      "size_mb": 0.9,
+      "mean_volume_db": -16.3,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_8_75s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-29T02:54:20+00:00"
+    },
+    {
+      "id": "20261229-025521-asma",
+      "kind": "asma",
+      "caption": "الْكَبِيرُ · Al Kabeer\nThe Greatest\n\nName 37 of 99. Follow so you don't miss the next one 🤍\n\n\"[He is] Knower of the unseen and the witnessed, the Grand, the Exalted.\" (Ar-Ra'd 13:9)\n\nThe Prophet ﷺ said: Allah has ninety-nine names; whoever learns them will enter Paradise (Bukhari & Muslim).\n\n#asmaulhusna #99namesofallah #allah #islam #quran",
+      "duration": 9.4,
+      "number": 37,
+      "reciter": "Maher Al-Muaiqly",
+      "title": "Name 37 of 99 · Al Kabeer · The Greatest",
+      "cover": true,
+      "size_mb": 0.7,
+      "mean_volume_db": -19.0,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_8_75s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-29T02:55:26+00:00"
+    },
+    {
+      "id": "20261229-025609-tasbih",
+      "kind": "tasbih",
+      "caption": "The Prophet ﷺ sought forgiveness more than 70 times a day. Repeat this 3 times for 100 🤍\n\n33× Astaghfirullah. Count along with the beads and send it to someone you love.\n\nComment \"الحمد لله\" when you finish 🤍\n\n#astaghfirullah #istighfar #dhikr #tasbih #islam",
+      "duration": 60.0,
+      "set": "astaghfirullah",
+      "title": "33× Astaghfirullah",
+      "cover": true,
+      "size_mb": 4.9,
+      "mean_volume_db": -40.6,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_60s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-29T02:56:25+00:00"
+    },
+    {
+      "id": "20261229-025718-quiz",
+      "kind": "quiz",
+      "caption": "Guess the surah 🤍 5 questions, level: easy.\n\nListen to the ayah and pick before the timer ends. How many did you get? Comment your score!\n\nAnswers: 1) At-Takwir · 2) Ad-Duhaa · 3) Al-Bayyinah · 4) Al-Qari'ah · 5) Al-A'la\n\nFollow for a new quiz every night.\n\n#quranquiz #guessthesurah #quran #islamicquiz #islam",
+      "duration": 85.1,
+      "level": "easy",
+      "questions": [
+        [
+          81,
+          26,
+          27
+        ],
+        [
+          93,
+          3,
+          4
+        ],
+        [
+          98,
+          2,
+          3
+        ],
+        [
+          101,
+          9,
+          10
+        ],
+        [
+          87,
+          5,
+          6
+        ]
+      ],
+      "reciter": "Mishary Alafasy",
+      "title": "Guess the surah · easy · At-Takwir, Ad-Duhaa, Al-Bayyinah, Al-Qari'ah, Al-A'la",
+      "cover": true,
+      "size_mb": 2.9,
+      "mean_volume_db": -21.9,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_50_150s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-29T02:57:34+00:00"
     }
   ],
   "slots": {
@@ -12921,5 +13123,5 @@
       "late_min": 5
     }
   },
-  "last_auto": "2026-12-28"
+  "last_auto": "2026-12-29"
 }
