@@ -10874,10 +10874,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: preview frames render cleanly, checks all true",
       "created": "2026-12-28T03:18:03+00:00",
-      "reviewed": "2026-12-28T03:33:47+00:00"
+      "reviewed": "2026-12-28T03:33:47+00:00",
+      "posted": "2026-12-29T11:17:51+00:00",
+      "ig_media_id": "18151162741592918",
+      "permalink": "https://www.instagram.com/reel/Dhh8xQ9zHGX/"
     },
     {
       "id": "20261228-031848-tasbih",
@@ -13143,6 +13146,18 @@
       "reason": null,
       "posted": "2026-12-29T05:02:59+00:00",
       "late_min": 2
+    },
+    "2026-12-29 12:00": {
+      "kind": "asma",
+      "status": "posted",
+      "id": "20261228-031756-asma",
+      "title": "Name 35 of 99 · Ash Shakoor · The Rewarder of Thankfulness",
+      "tries": 1,
+      "started": "2026-12-29T11:00:30+00:00",
+      "at": "2026-12-29T12:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-29T11:17:51+00:00",
+      "late_min": 17
     }
   },
   "last_auto": "2026-12-29"
