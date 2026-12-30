@@ -11173,6 +11173,155 @@
       "review": "Claude routine: quiz layout and timer ok",
       "created": "2026-12-29T02:57:34+00:00",
       "reviewed": "2026-12-29T03:33:39+00:00"
+    },
+    {
+      "id": "20261230-024803-ayah",
+      "kind": "ayah",
+      "caption": "And [mention] the man of the fish [i.e., Jonah], when he went off in anger and thought that We would not decree [anything] upon him.\n\nSurah Al-Anbya (The Prophets) · 21:87-90\nRecited by Yasser Al-Dosari\n\nListen till the end and share it with someone who needs it today 🤍\n\n#quran #quranrecitation #islam #alanbya #aldosari",
+      "duration": 79.2,
+      "passage": [
+        21,
+        87
+      ],
+      "ref": "21:87-90",
+      "whole_surah": false,
+      "surah": "Al-Anbya",
+      "reciter": "Yasser Al-Dosari",
+      "title": "Surah Al-Anbya 21:87-90 · Yasser Al-Dosari",
+      "background": "misty forest",
+      "cover": true,
+      "size_mb": 35.8,
+      "mean_volume_db": -14.6,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_60_90s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-30T02:48:22+00:00"
+    },
+    {
+      "id": "20261230-024904-dua",
+      "kind": "dua",
+      "caption": "Start your morning with this dhikr 🤍\n\nI am pleased with Allah as a Lord, and Islam as a religion and Muhammad as a Prophet.\n\nSay it 3 times.\n\nHisn al-Muslim\n\nSave it and send it to someone you love 🤍\n\n#morningadhkar #adhkar #dua #dhikr #islam",
+      "duration": 44.3,
+      "category": "morning",
+      "dua_id": 87,
+      "source": "Hisn al-Muslim",
+      "title": "Morning adhkar · I am pleased with Allah as a Lord, and Islam…",
+      "cover": true,
+      "size_mb": 2.4,
+      "mean_volume_db": -19.9,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_10_60s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-30T02:49:16+00:00"
+    },
+    {
+      "id": "20261230-025140-asma",
+      "kind": "asma",
+      "caption": "الْحَفِيظُ · Al Hafeez\nThe Preserver\n\nName 38 of 99. Follow so you don't miss the next one 🤍\n\n\"He said, \"Should I entrust you with him except [under coercion] as I entrusted you with his brother before? But Allāh is the best guardian, and He is the most merciful of the merciful.\"\" (Yusuf 12:64)\n\nThe Prophet ﷺ said: Allah has ninety-nine names; whoever learns them will enter Paradise (Bukhari & Muslim).\n\n#asmaulhusna #99namesofallah #allah #islam #quran",
+      "duration": 18.6,
+      "number": 38,
+      "reciter": "Maher Al-Muaiqly",
+      "title": "Name 38 of 99 · Al Hafeez · The Preserver",
+      "cover": true,
+      "size_mb": 1.4,
+      "mean_volume_db": -22.3,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_8_75s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-30T02:51:48+00:00"
+    },
+    {
+      "id": "20261230-025234-tasbih",
+      "kind": "tasbih",
+      "caption": "Send one salawat and Allah sends ten blessings upon you (Muslim). Here are 33 🤍\n\n33× Salawat upon the Prophet ﷺ. Count along with the beads and send it to someone you love.\n\nComment \"الحمد لله\" when you finish 🤍\n\n#salawat #durood #dhikr #prophetmuhammad #islam",
+      "duration": 60.0,
+      "set": "salawat",
+      "title": "33× Salawat upon the Prophet ﷺ",
+      "cover": true,
+      "size_mb": 5.0,
+      "mean_volume_db": -40.6,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_60s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-30T02:52:50+00:00"
+    },
+    {
+      "id": "20261230-025355-quiz",
+      "kind": "quiz",
+      "caption": "Guess the surah 🤍 5 questions, level: easy.\n\nListen to the ayah and pick before the timer ends. How many did you get? Comment your score!\n\nAnswers: 1) Al-Infitar · 2) An-Naba · 3) Al-Layl · 4) Al-Qari'ah · 5) Al-Ikhlas\n\nFollow for a new quiz every night.\n\n#quranquiz #guessthesurah #quran #islamicquiz #islam",
+      "duration": 94.9,
+      "level": "easy",
+      "questions": [
+        [
+          82,
+          9,
+          10
+        ],
+        [
+          78,
+          14,
+          15
+        ],
+        [
+          92,
+          8,
+          9
+        ],
+        [
+          101,
+          4,
+          5
+        ],
+        [
+          112,
+          3,
+          4
+        ]
+      ],
+      "reciter": "Mishary Alafasy",
+      "title": "Guess the surah · easy · Al-Infitar, An-Naba, Al-Layl, Al-Qari'ah, Al-Ikhlas",
+      "cover": true,
+      "size_mb": 3.2,
+      "mean_volume_db": -20.8,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_50_150s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-30T02:54:10+00:00"
     }
   ],
   "slots": {
@@ -13145,5 +13294,5 @@
       "late_min": 4
     }
   },
-  "last_auto": "2026-12-29"
+  "last_auto": "2026-12-30"
 }
