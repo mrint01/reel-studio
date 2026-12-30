@@ -11200,9 +11200,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-30T02:48:22+00:00"
+      "status": "approved",
+      "review": "Claude routine: Al-Anbya card clean, forest bg, no people",
+      "created": "2026-12-30T02:48:22+00:00",
+      "reviewed": "2026-12-30T03:33:48+00:00"
     },
     {
       "id": "20261230-024904-dua",
@@ -11224,9 +11225,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-30T02:49:16+00:00"
+      "status": "approved",
+      "review": "Claude routine: arch text inside, Arabic joined",
+      "created": "2026-12-30T02:49:16+00:00",
+      "reviewed": "2026-12-30T03:33:48+00:00"
     },
     {
       "id": "20261230-025140-asma",
@@ -11247,9 +11249,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-30T02:51:48+00:00"
+      "status": "approved",
+      "review": "Claude routine: dark green design, 38/99 dots, Arabic OK",
+      "created": "2026-12-30T02:51:48+00:00",
+      "reviewed": "2026-12-30T03:33:48+00:00"
     },
     {
       "id": "20261230-025234-tasbih",
@@ -11269,9 +11272,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-30T02:52:50+00:00"
+      "status": "approved",
+      "review": "Claude routine: countdown 30->1, Kaaba, no tofu",
+      "created": "2026-12-30T02:52:50+00:00",
+      "reviewed": "2026-12-30T03:33:48+00:00"
     },
     {
       "id": "20261230-025355-quiz",
@@ -11319,9 +11323,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2026-12-30T02:54:10+00:00"
+      "status": "approved",
+      "review": "Claude routine: 4 answers, timer and green answer frame OK",
+      "created": "2026-12-30T02:54:10+00:00",
+      "reviewed": "2026-12-30T03:33:48+00:00"
     }
   ],
   "slots": {
