@@ -3520,10 +3520,13 @@
       },
       "cover": true,
       "reciter": "Mishary Alafasy",
-      "status": "approved",
+      "status": "posted",
       "review": "approved by owner",
       "created": "2026-11-27T15:27:52+00:00",
-      "reviewed": "2026-11-27T18:38:47+00:00"
+      "reviewed": "2026-11-27T18:38:47+00:00",
+      "posted": "2026-12-30T14:04:31+00:00",
+      "ig_media_id": "18430554139152590",
+      "permalink": "https://www.instagram.com/reel/Dhk0jzgQf6s/"
     },
     {
       "id": "20261127-152824-story",
@@ -13327,6 +13330,18 @@
       "reason": null,
       "posted": "2026-12-30T11:02:35+00:00",
       "late_min": 2
+    },
+    "2026-12-30 15:00": {
+      "kind": "story",
+      "status": "posted",
+      "id": "20261127-152724-story",
+      "title": "Stories of the Prophets 6/25 · Ibrahim · Part 5 of 5 · The sacrifice",
+      "tries": 1,
+      "started": "2026-12-30T14:00:30+00:00",
+      "at": "2026-12-30T15:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-30T14:04:31+00:00",
+      "late_min": 4
     }
   },
   "last_auto": "2026-12-30"
