@@ -10966,10 +10966,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: preview frames render cleanly, checks all true",
       "created": "2026-12-28T03:20:13+00:00",
-      "reviewed": "2026-12-28T03:33:47+00:00"
+      "reviewed": "2026-12-28T03:33:47+00:00",
+      "posted": "2026-12-30T20:03:52+00:00",
+      "ig_media_id": "18186584296438292",
+      "permalink": "https://www.instagram.com/reel/Dhldv4WP6Xg/"
     },
     {
       "id": "20261229-024909-ayah",
@@ -13357,6 +13360,18 @@
       "reason": null,
       "posted": "2026-12-30T17:02:55+00:00",
       "late_min": 2
+    },
+    "2026-12-30 21:00": {
+      "kind": "quiz",
+      "status": "posted",
+      "id": "20261228-032001-quiz",
+      "title": "Guess the surah · easy · Ad-Duhaa, Al-A'la, An-Nazi'at, Ash-Shams, Al-Inshiqaq",
+      "tries": 1,
+      "started": "2026-12-30T20:00:33+00:00",
+      "at": "2026-12-30T21:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-30T20:03:52+00:00",
+      "late_min": 3
     }
   },
   "last_auto": "2026-12-30"
