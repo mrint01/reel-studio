@@ -11047,10 +11047,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: text inside arch, Arabic ok",
       "created": "2026-12-29T02:54:07+00:00",
-      "reviewed": "2026-12-29T03:33:39+00:00"
+      "reviewed": "2026-12-29T03:33:39+00:00",
+      "posted": "2026-12-30T05:03:07+00:00",
+      "ig_media_id": "18678377164036970",
+      "permalink": "https://www.instagram.com/reel/Dhj2rn6PWK7/"
     },
     {
       "id": "20261229-025415-asma",
@@ -13297,6 +13300,18 @@
       "reason": null,
       "posted": "2026-12-29T23:04:29+00:00",
       "late_min": 4
+    },
+    "2026-12-30 06:00": {
+      "kind": "dua",
+      "status": "posted",
+      "id": "20261229-025357-dua",
+      "title": "Morning adhkar · O Allah, You are my Lord, none has the right…",
+      "tries": 1,
+      "started": "2026-12-30T05:00:29+00:00",
+      "at": "2026-12-30T06:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-30T05:03:07+00:00",
+      "late_min": 3
     }
   },
   "last_auto": "2026-12-30"
