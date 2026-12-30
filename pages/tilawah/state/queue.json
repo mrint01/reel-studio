@@ -11000,10 +11000,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: ocean background clean, Arabic joined, refs 2:152-156 ok",
       "created": "2026-12-29T02:49:29+00:00",
-      "reviewed": "2026-12-29T03:33:39+00:00"
+      "reviewed": "2026-12-29T03:33:39+00:00",
+      "posted": "2026-12-30T23:04:01+00:00",
+      "ig_media_id": "18114710759110264",
+      "permalink": "https://www.instagram.com/reel/DhlyZiHx6Ba/"
     },
     {
       "id": "20261229-025301-ayah",
@@ -13300,6 +13303,18 @@
       "reason": null,
       "posted": "2026-12-30T20:03:52+00:00",
       "late_min": 3
+    },
+    "2026-12-31 00:00": {
+      "kind": "ayah",
+      "status": "posted",
+      "id": "20261229-024909-ayah",
+      "title": "Surah Al-Baqarah 2:152-156 · Mishary Alafasy",
+      "tries": 1,
+      "started": "2026-12-30T23:00:30+00:00",
+      "at": "2026-12-31T00:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-30T23:04:01+00:00",
+      "late_min": 4
     }
   },
   "last_auto": "2026-12-30"
