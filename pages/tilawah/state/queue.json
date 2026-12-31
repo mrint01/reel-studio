@@ -11116,10 +11116,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: dark green design, name 37/99 ok",
       "created": "2026-12-29T02:55:26+00:00",
-      "reviewed": "2026-12-29T03:33:39+00:00"
+      "reviewed": "2026-12-29T03:33:39+00:00",
+      "posted": "2026-12-31T11:02:35+00:00",
+      "ig_media_id": "17897525214620575",
+      "permalink": "https://www.instagram.com/reel/DhnEoLJTspA/"
     },
     {
       "id": "20261229-025609-tasbih",
@@ -13484,6 +13487,18 @@
       "reason": null,
       "posted": "2026-12-31T05:03:09+00:00",
       "late_min": 3
+    },
+    "2026-12-31 12:00": {
+      "kind": "asma",
+      "status": "posted",
+      "id": "20261229-025521-asma",
+      "title": "Name 37 of 99 · Al Kabeer · The Greatest",
+      "tries": 1,
+      "started": "2026-12-31T11:00:24+00:00",
+      "at": "2026-12-31T12:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-31T11:02:35+00:00",
+      "late_min": 2
     }
   },
   "last_auto": "2026-12-31"
