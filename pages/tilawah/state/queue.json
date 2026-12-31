@@ -11142,10 +11142,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: countdown decreases, Kaaba ok",
       "created": "2026-12-29T02:56:25+00:00",
-      "reviewed": "2026-12-29T03:33:39+00:00"
+      "reviewed": "2026-12-29T03:33:39+00:00",
+      "posted": "2026-12-31T17:03:56+00:00",
+      "ig_media_id": "18425035861086443",
+      "permalink": "https://www.instagram.com/reel/Dhnt4bIN7l3/"
     },
     {
       "id": "20261229-025718-quiz",
@@ -13499,6 +13502,18 @@
       "reason": null,
       "posted": "2026-12-31T11:02:35+00:00",
       "late_min": 2
+    },
+    "2026-12-31 18:00": {
+      "kind": "tasbih",
+      "status": "posted",
+      "id": "20261229-025609-tasbih",
+      "title": "33× Astaghfirullah",
+      "tries": 1,
+      "started": "2026-12-31T17:00:37+00:00",
+      "at": "2026-12-31T18:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-31T17:03:56+00:00",
+      "late_min": 3
     }
   },
   "last_auto": "2026-12-31"
