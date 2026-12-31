@@ -11345,6 +11345,155 @@
       "review": "Claude routine: 4 answers, timer and green answer frame OK",
       "created": "2026-12-30T02:54:10+00:00",
       "reviewed": "2026-12-30T03:33:48+00:00"
+    },
+    {
+      "id": "20261231-024841-ayah",
+      "kind": "ayah",
+      "caption": "And [remember] when your Lord proclaimed, 'If you are grateful, I will surely increase you [in favor]; but if you deny, indeed, My punishment is severe.'.\n\nSurah Ibrahim (Abraham) · 14:7-9\nRecited by Ahmed Al-Ajamy\n\nListen till the end and share it with someone who needs it today 🤍\n\n#quran #quranrecitation #islam #ibrahim #alajamy",
+      "duration": 80.1,
+      "passage": [
+        14,
+        7
+      ],
+      "ref": "14:7-9",
+      "whole_surah": false,
+      "surah": "Ibrahim",
+      "reciter": "Ahmed Al-Ajamy",
+      "title": "Surah Ibrahim 14:7-9 · Ahmed Al-Ajamy",
+      "background": "ocean waves",
+      "cover": true,
+      "size_mb": 38.2,
+      "mean_volume_db": -15.5,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_60_90s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-31T02:48:59+00:00"
+    },
+    {
+      "id": "20261231-024923-dua",
+      "kind": "dua",
+      "caption": "Start your morning with this dhikr 🤍\n\nWe rise upon the fitrah of Islam, and the word of pure faith, and upon the religion of our Prophet Muhammad and the religion of our forefather Ibraheem, who was a Muslim and of true faith and was not of those who associate others with Allah.\n\nHisn al-Muslim\n\nSave it and send it to someone you love 🤍\n\n#morningadhkar #adhkar #dua #dhikr #islam",
+      "duration": 25.8,
+      "category": "morning",
+      "dua_id": 90,
+      "source": "Hisn al-Muslim",
+      "title": "Morning adhkar · We rise upon the fitrah of Islam, and the…",
+      "cover": true,
+      "size_mb": 1.9,
+      "mean_volume_db": -20.7,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_10_60s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-31T02:49:31+00:00"
+    },
+    {
+      "id": "20261231-025312-asma",
+      "kind": "asma",
+      "caption": "المُقيِت · Al Muqeet\nThe Nourisher\n\nName 39 of 99. Follow so you don't miss the next one 🤍\n\n\"Whoever intercedes for a good cause will have a share [i.e., reward] therefrom; and whoever intercedes for an evil cause will have a portion [i.e., burden] therefrom. And ever is Allāh, over all things, a Keeper.\" (An-Nisa 4:85)\n\nThe Prophet ﷺ said: Allah has ninety-nine names; whoever learns them will enter Paradise (Bukhari & Muslim).\n\n#asmaulhusna #99namesofallah #allah #islam #quran",
+      "duration": 22.6,
+      "number": 39,
+      "reciter": "Maher Al-Muaiqly",
+      "title": "Name 39 of 99 · Al Muqeet · The Nourisher",
+      "cover": true,
+      "size_mb": 1.5,
+      "mean_volume_db": -20.2,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_8_75s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-31T02:53:20+00:00"
+    },
+    {
+      "id": "20261231-025400-tasbih",
+      "kind": "tasbih",
+      "caption": "33 SubhanAllah after every salah. Count down with the beads 🤍\n\n33× SubhanAllah. Count along with the beads and send it to someone you love.\n\nComment \"الحمد لله\" when you finish 🤍\n\n#tasbih #dhikr #subhanallah #aftersalah #islam",
+      "duration": 60.0,
+      "set": "subhanallah",
+      "title": "33× SubhanAllah",
+      "cover": true,
+      "size_mb": 4.8,
+      "mean_volume_db": -40.7,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_60s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-31T02:54:09+00:00"
+    },
+    {
+      "id": "20261231-025501-quiz",
+      "kind": "quiz",
+      "caption": "Guess the surah 🤍 5 questions, level: easy.\n\nListen to the ayah and pick before the timer ends. How many did you get? Comment your score!\n\nAnswers: 1) Al-Humazah · 2) 'Abasa · 3) An-Nazi'at · 4) Al-Fatihah · 5) Al-Layl\n\nFollow for a new quiz every night.\n\n#quranquiz #guessthesurah #quran #islamicquiz #islam",
+      "duration": 93.9,
+      "level": "easy",
+      "questions": [
+        [
+          104,
+          4,
+          5
+        ],
+        [
+          80,
+          5,
+          7
+        ],
+        [
+          79,
+          14,
+          15
+        ],
+        [
+          1,
+          5,
+          6
+        ],
+        [
+          92,
+          6,
+          8
+        ]
+      ],
+      "reciter": "Mishary Alafasy",
+      "title": "Guess the surah · easy · Al-Humazah, 'Abasa, An-Nazi'at, Al-Fatihah, Al-Layl",
+      "cover": true,
+      "size_mb": 3.2,
+      "mean_volume_db": -23.8,
+      "checks": {
+        "size_1080x1920": true,
+        "video_h264": true,
+        "audio_aac": true,
+        "length_50_150s": true,
+        "audio_not_silent": true,
+        "file_under_100mb": true
+      },
+      "status": "pending",
+      "review": null,
+      "created": "2026-12-31T02:55:17+00:00"
     }
   ],
   "slots": {
@@ -13317,5 +13466,5 @@
       "late_min": 4
     }
   },
-  "last_auto": "2026-12-30"
+  "last_auto": "2026-12-31"
 }
