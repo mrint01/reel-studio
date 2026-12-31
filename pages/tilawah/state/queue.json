@@ -10835,10 +10835,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: preview frames render cleanly, checks all true",
       "created": "2026-12-28T03:16:25+00:00",
-      "reviewed": "2026-12-28T03:33:47+00:00"
+      "reviewed": "2026-12-28T03:33:47+00:00",
+      "posted": "2026-12-31T05:03:09+00:00",
+      "ig_media_id": "18151771228592066",
+      "permalink": "https://www.instagram.com/reel/DhmbdPROlkW/"
     },
     {
       "id": "20261228-031633-asma",
@@ -13469,6 +13472,18 @@
       "reason": null,
       "posted": "2026-12-30T23:04:01+00:00",
       "late_min": 4
+    },
+    "2026-12-31 06:00": {
+      "kind": "dua",
+      "status": "posted",
+      "id": "20261228-031617-dua",
+      "title": "Dua after salah · O Allah, I ask You as unto You is all praise,…",
+      "tries": 1,
+      "started": "2026-12-31T05:00:33+00:00",
+      "at": "2026-12-31T06:00:00+01:00",
+      "reason": null,
+      "posted": "2026-12-31T05:03:09+00:00",
+      "late_min": 3
     }
   },
   "last_auto": "2026-12-31"
