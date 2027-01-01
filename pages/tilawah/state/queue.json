@@ -11285,10 +11285,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: dark green design, 38/99 dots, Arabic OK",
       "created": "2026-12-30T02:51:48+00:00",
-      "reviewed": "2026-12-30T03:33:48+00:00"
+      "reviewed": "2026-12-30T03:33:48+00:00",
+      "posted": "2027-01-01T11:02:50+00:00",
+      "ig_media_id": "18592351123079406",
+      "permalink": "https://www.instagram.com/reel/Dhppa8iInDu/"
     },
     {
       "id": "20261230-025234-tasbih",
@@ -13653,6 +13656,18 @@
       "reason": null,
       "posted": "2027-01-01T05:03:17+00:00",
       "late_min": 3
+    },
+    "2027-01-01 12:00": {
+      "kind": "asma",
+      "status": "posted",
+      "id": "20261230-025140-asma",
+      "title": "Name 38 of 99 · Al Hafeez · The Preserver",
+      "tries": 1,
+      "started": "2027-01-01T11:00:20+00:00",
+      "at": "2027-01-01T12:00:00+01:00",
+      "reason": null,
+      "posted": "2027-01-01T11:02:50+00:00",
+      "late_min": 2
     }
   },
   "last_auto": "2027-01-01"
