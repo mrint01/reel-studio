@@ -11233,10 +11233,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: Al-Anbya card clean, forest bg, no people",
       "created": "2026-12-30T02:48:22+00:00",
-      "reviewed": "2026-12-30T03:33:48+00:00"
+      "reviewed": "2026-12-30T03:33:48+00:00",
+      "posted": "2027-01-01T23:04:50+00:00",
+      "ig_media_id": "17937371793430705",
+      "permalink": "https://www.instagram.com/reel/Dhq7-RBPhzi/"
     },
     {
       "id": "20261230-024904-dua",
@@ -13626,6 +13629,18 @@
       "reason": null,
       "posted": "2027-01-01T20:02:50+00:00",
       "late_min": 2
+    },
+    "2027-01-02 00:00": {
+      "kind": "ayah",
+      "status": "posted",
+      "id": "20261230-024803-ayah",
+      "title": "Surah Al-Anbya 21:87-90 · Yasser Al-Dosari",
+      "tries": 1,
+      "started": "2027-01-01T23:00:20+00:00",
+      "at": "2027-01-02T00:00:00+01:00",
+      "reason": null,
+      "posted": "2027-01-01T23:04:50+00:00",
+      "late_min": 4
     }
   },
   "last_auto": "2027-01-01"
