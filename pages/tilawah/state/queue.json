@@ -11541,9 +11541,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2027-01-01T02:48:37+00:00"
+      "status": "rejected",
+      "review": "Claude routine: frames 4-6 show a bird in the background video (animal), not allowed",
+      "created": "2027-01-01T02:48:37+00:00",
+      "reviewed": "2027-01-01T03:33:46+00:00"
     },
     {
       "id": "20270101-024859-dua",
@@ -11565,9 +11566,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2027-01-01T02:49:06+00:00"
+      "status": "approved",
+      "review": "Claude routine: arch, Arabic and English render cleanly, text inside arch",
+      "created": "2027-01-01T02:49:06+00:00",
+      "reviewed": "2027-01-01T03:33:46+00:00"
     },
     {
       "id": "20270101-024917-asma",
@@ -11588,9 +11590,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2027-01-01T02:49:23+00:00"
+      "status": "approved",
+      "review": "Claude routine: dark green design, Arabic/English clean, dots grid OK",
+      "created": "2027-01-01T02:49:23+00:00",
+      "reviewed": "2027-01-01T03:33:46+00:00"
     },
     {
       "id": "20270101-025002-tasbih",
@@ -11610,9 +11613,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2027-01-01T02:50:12+00:00"
+      "status": "approved",
+      "review": "Claude routine: countdown decreases, Kaaba and text render cleanly",
+      "created": "2027-01-01T02:50:12+00:00",
+      "reviewed": "2027-01-01T03:33:46+00:00"
     },
     {
       "id": "20270101-025428-quiz",
@@ -11660,9 +11664,10 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "pending",
-      "review": null,
-      "created": "2027-01-01T02:54:46+00:00"
+      "status": "approved",
+      "review": "Claude routine: Arabic clean, 4 answer boxes, green answer frames correct",
+      "created": "2027-01-01T02:54:46+00:00",
+      "reviewed": "2027-01-01T03:33:46+00:00"
     }
   ],
   "slots": {
