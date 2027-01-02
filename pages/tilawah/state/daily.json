@@ -1220,14 +1220,18 @@
     "2027-01-01": {
       "followers": 137,
       "posts_total": 235,
-      "views": 180,
-      "reach": 122,
-      "likes": 36,
+      "views": 617,
+      "reach": 470,
+      "likes": 98,
       "comments": 0,
-      "shares": 0,
-      "saves": 1,
-      "total_interactions": 36
+      "shares": 5,
+      "saves": 3,
+      "total_interactions": 106
+    },
+    "2027-01-02": {
+      "followers": 137,
+      "posts_total": 237
     }
   },
-  "updated": "2027-01-01T20:30:35+00:00"
+  "updated": "2027-01-02T07:09:48+00:00"
 }
