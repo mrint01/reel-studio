@@ -11427,10 +11427,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: text inside arch, Arabic joined",
       "created": "2026-12-31T02:49:31+00:00",
-      "reviewed": "2026-12-31T03:34:07+00:00"
+      "reviewed": "2026-12-31T03:34:07+00:00",
+      "posted": "2027-01-02T05:09:10+00:00",
+      "ig_media_id": "17985700659159320",
+      "permalink": "https://www.instagram.com/reel/DhrlxPBzMcD/"
     },
     {
       "id": "20261231-025312-asma",
@@ -13826,6 +13829,18 @@
       "reason": null,
       "posted": "2027-01-01T23:04:50+00:00",
       "late_min": 4
+    },
+    "2027-01-02 06:00": {
+      "kind": "dua",
+      "status": "posted",
+      "id": "20261231-024923-dua",
+      "title": "Morning adhkar · We rise upon the fitrah of Islam, and the…",
+      "tries": 1,
+      "started": "2027-01-02T05:00:35+00:00",
+      "at": "2027-01-02T06:00:00+01:00",
+      "reason": null,
+      "posted": "2027-01-02T05:09:10+00:00",
+      "late_min": 9
     }
   },
   "last_auto": "2027-01-02"
