@@ -11483,10 +11483,13 @@
         "audio_not_silent": true,
         "file_under_100mb": true
       },
-      "status": "approved",
+      "status": "posted",
       "review": "Claude routine: countdown 30 to 1, Kaaba, no tofu",
       "created": "2026-12-31T02:54:09+00:00",
-      "reviewed": "2026-12-31T03:34:07+00:00"
+      "reviewed": "2026-12-31T03:34:07+00:00",
+      "posted": "2027-01-02T17:03:17+00:00",
+      "ig_media_id": "18157438795553386",
+      "permalink": "https://www.instagram.com/reel/Dhs3c6sI8xN/"
     },
     {
       "id": "20261231-025501-quiz",
@@ -13871,6 +13874,18 @@
       "reason": null,
       "posted": "2027-01-02T14:04:45+00:00",
       "late_min": 4
+    },
+    "2027-01-02 18:00": {
+      "kind": "tasbih",
+      "status": "posted",
+      "id": "20261231-025400-tasbih",
+      "title": "33× SubhanAllah",
+      "tries": 1,
+      "started": "2027-01-02T17:00:19+00:00",
+      "at": "2027-01-02T18:00:00+01:00",
+      "reason": null,
+      "posted": "2027-01-02T17:03:17+00:00",
+      "late_min": 3
     }
   },
   "last_auto": "2027-01-02"
