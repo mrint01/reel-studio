@@ -3592,10 +3592,13 @@
       },
       "cover": true,
       "reciter": "Mishary Alafasy",
-      "status": "approved",
+      "status": "posted",
       "review": "approved by owner",
       "created": "2026-11-27T15:30:39+00:00",
-      "reviewed": "2026-11-27T18:38:47+00:00"
+      "reviewed": "2026-11-27T18:38:47+00:00",
+      "posted": "2027-01-02T14:04:45+00:00",
+      "ig_media_id": "18108825161379093",
+      "permalink": "https://www.instagram.com/reel/DhsjBGHTDdk/"
     },
     {
       "id": "20261127-153243-story",
@@ -13856,6 +13859,18 @@
       "reason": null,
       "posted": "2027-01-02T11:02:26+00:00",
       "late_min": 2
+    },
+    "2027-01-02 15:00": {
+      "kind": "story",
+      "status": "posted",
+      "id": "20261127-153012-story",
+      "title": "Stories of the Prophets 7/25 · Lut · Part 1 of 2 · The city",
+      "tries": 1,
+      "started": "2027-01-02T14:00:17+00:00",
+      "at": "2027-01-02T15:00:00+01:00",
+      "reason": null,
+      "posted": "2027-01-02T14:04:45+00:00",
+      "late_min": 4
     }
   },
   "last_auto": "2027-01-02"
